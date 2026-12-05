@@ -743,6 +743,11 @@
   镜像 : https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
   镜像 : https://ghproxy.net/https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
 
+# CCTV-1 HD (1080p)
+  原始 : http://69.30.245.50/live/cctv1.m3u8
+  镜像 : http://69.30.245.50/live/cctv1.m3u8
+  镜像 : https://ghproxy.net/http://69.30.245.50/live/cctv1.m3u8
+
 # CCTV-15
   原始 : http://74.91.26.218:82/live/cctv15hd.m3u8
   镜像 : http://74.91.26.218:82/live/cctv15hd.m3u8
@@ -767,11 +772,6 @@
   原始 : http://74.91.26.218:82/live/cctv7hd.m3u8
   镜像 : http://74.91.26.218:82/live/cctv7hd.m3u8
   镜像 : https://ghproxy.net/http://74.91.26.218:82/live/cctv7hd.m3u8
-
-# CCTV-1 HD (1080p)
-  原始 : http://69.30.245.50/live/cctv1.m3u8
-  镜像 : http://69.30.245.50/live/cctv1.m3u8
-  镜像 : https://ghproxy.net/http://69.30.245.50/live/cctv1.m3u8
 
 # CCTV-17
   原始 : http://74.91.26.218:82/live/cctv17hd.m3u8
@@ -878,15 +878,15 @@
   镜像 : http://213.91.179.28:8000/play/a04n
   镜像 : https://ghproxy.net/http://213.91.179.28:8000/play/a04n
 
-# CCTV-5+
-  原始 : http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-  镜像 : http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-  镜像 : https://ghproxy.net/http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-
 # CCTV-4 America (576p)
   原始 : https://cdnbarinas.tvzamora.com/cctv/index.m3u8
   镜像 : https://cdnbarinas.tvzamora.com/cctv/index.m3u8
   镜像 : https://ghproxy.net/https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+
+# CCTV-5+
+  原始 : http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+  镜像 : http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+  镜像 : https://ghproxy.net/http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 # Lamore Rock Show WebTV (720p)
   原始 : https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
@@ -903,16 +903,6 @@
   镜像 : https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
   镜像 : https://ghproxy.net/https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
 
-# Beach TV Panama City (720p)
-  原始 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-  镜像 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-
-# Beach TV Myrtle Beach & The Grand Strand (720p)
-  原始 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
-  镜像 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
-  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
-
 # Canal 5 Santa Fe (240p)
   原始 : https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
   镜像 : https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
@@ -922,6 +912,16 @@
   原始 : http://15.204.246.24:8080/elnueveHD/index.m3u8
   镜像 : http://15.204.246.24:8080/elnueveHD/index.m3u8
   镜像 : https://ghproxy.net/http://15.204.246.24:8080/elnueveHD/index.m3u8
+
+# Beach TV Panama City (720p)
+  原始 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+  镜像 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+
+# Beach TV Myrtle Beach & The Grand Strand (720p)
+  原始 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+  镜像 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
 
 # Hola! TV Latin America (1080p)
   原始 : http://15.204.246.24:8080/HOLATVHD/index.m3u8
@@ -938,20 +938,20 @@
   镜像 : https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
   镜像 : https://ghproxy.net/https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
 
-# Canal 7 TV (720p)
-  原始 : https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-  镜像 : https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-  镜像 : https://ghproxy.net/https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+# Disney Channel Latin America (1080p)
+  原始 : http://15.204.246.24:8080/DisneyHD/index.m3u8
+  镜像 : http://15.204.246.24:8080/DisneyHD/index.m3u8
+  镜像 : https://ghproxy.net/http://15.204.246.24:8080/DisneyHD/index.m3u8
 
 # Discovery World Brazil (720p) [Geo-blocked]
   原始 : http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
   镜像 : http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
   镜像 : https://ghproxy.net/http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 
-# Disney Channel Latin America (1080p)
-  原始 : http://15.204.246.24:8080/DisneyHD/index.m3u8
-  镜像 : http://15.204.246.24:8080/DisneyHD/index.m3u8
-  镜像 : https://ghproxy.net/http://15.204.246.24:8080/DisneyHD/index.m3u8
+# Canal 7 TV (720p)
+  原始 : https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+  镜像 : https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+  镜像 : https://ghproxy.net/https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 
 # Mega Ficcion (1080p)
   原始 : http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
@@ -978,15 +978,15 @@
   镜像 : https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
   镜像 : https://ghproxy.net/https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
 
-# Cinecanal (1080p)
-  原始 : http://15.204.246.24:8080/CinecanalHD/index.m3u8
-  镜像 : http://15.204.246.24:8080/CinecanalHD/index.m3u8
-  镜像 : https://ghproxy.net/http://15.204.246.24:8080/CinecanalHD/index.m3u8
-
 # City TV Channel 3/41 (360p)
   原始 : https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
   镜像 : https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
   镜像 : https://ghproxy.net/https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
+
+# Cinecanal (1080p)
+  原始 : http://15.204.246.24:8080/CinecanalHD/index.m3u8
+  镜像 : http://15.204.246.24:8080/CinecanalHD/index.m3u8
+  镜像 : https://ghproxy.net/http://15.204.246.24:8080/CinecanalHD/index.m3u8
 
 # Rai Italia (1080p)
   原始 : https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
@@ -1083,10 +1083,10 @@
   镜像 : https://s.emisoras.tv:8081/radiomaya/index.m3u8
   镜像 : https://ghproxy.net/https://s.emisoras.tv:8081/radiomaya/index.m3u8
 
-# Canal 13 (Chile) (1080p)
-  原始 : http://15.204.246.24:8080/Canal13HD/index.m3u8
-  镜像 : http://15.204.246.24:8080/Canal13HD/index.m3u8
-  镜像 : https://ghproxy.net/http://15.204.246.24:8080/Canal13HD/index.m3u8
+# FX Latin America (1080p)
+  原始 : http://15.204.246.24:8080/FXHD/index.m3u8
+  镜像 : http://15.204.246.24:8080/FXHD/index.m3u8
+  镜像 : https://ghproxy.net/http://15.204.246.24:8080/FXHD/index.m3u8
 
 # ChileVision (1080p)
   原始 : http://15.204.246.24:8080/CHVHD/index.m3u8
@@ -1098,10 +1098,10 @@
   镜像 : http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
   镜像 : https://ghproxy.net/http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 
-# FX Latin America (1080p)
-  原始 : http://15.204.246.24:8080/FXHD/index.m3u8
-  镜像 : http://15.204.246.24:8080/FXHD/index.m3u8
-  镜像 : https://ghproxy.net/http://15.204.246.24:8080/FXHD/index.m3u8
+# Canal 13 (Chile) (1080p)
+  原始 : http://15.204.246.24:8080/Canal13HD/index.m3u8
+  镜像 : http://15.204.246.24:8080/Canal13HD/index.m3u8
+  镜像 : https://ghproxy.net/http://15.204.246.24:8080/Canal13HD/index.m3u8
 
 # History Latin America (1080p)
   原始 : http://15.204.246.24:8080/HistoryHD/index.m3u8
@@ -1133,15 +1133,15 @@
   镜像 : http://15.204.246.24:8080/NatGeoHD/index.m3u8
   镜像 : https://ghproxy.net/http://15.204.246.24:8080/NatGeoHD/index.m3u8
 
-# El Gourmet (1080p)
-  原始 : http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-  镜像 : http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-  镜像 : https://ghproxy.net/http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-
 # Golf Channel Latin America (1080p)
   原始 : http://15.204.246.24:8080/GolfChannelHD/index.m3u8
   镜像 : http://15.204.246.24:8080/GolfChannelHD/index.m3u8
   镜像 : https://ghproxy.net/http://15.204.246.24:8080/GolfChannelHD/index.m3u8
+
+# El Gourmet (1080p)
+  原始 : http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+  镜像 : http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+  镜像 : https://ghproxy.net/http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 
 # TNT Latin America Brazil (720p) [Geo-blocked]
   原始 : http://15.204.246.24:8080/TNTHD/index.m3u8
@@ -1173,15 +1173,15 @@
   镜像 : https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
   镜像 : https://ghproxy.net/https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
 
-# CAN TV21 (1080p)
-  原始 : https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-  镜像 : https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-  镜像 : https://ghproxy.net/https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-
 # CAN TV36 (1080p)
   原始 : https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
   镜像 : https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
   镜像 : https://ghproxy.net/https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
+
+# CAN TV21 (1080p)
+  原始 : https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
+  镜像 : https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
+  镜像 : https://ghproxy.net/https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
 
 # MTV Latin America (1080p)
   原始 : http://15.204.246.24:8080/MTVHD/index.m3u8
