@@ -10882,21 +10882,14 @@
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179777712.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179782352.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179777713.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
-  },
-  {
-    "name": "未知",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179777714.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179782353.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "00s Replay",
@@ -33138,6 +33131,13 @@
     "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8"
   },
   {
+    "name": "E! Latin America Andes (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8"
+  },
+  {
     "name": "E! Latin America Colombia (1080p)",
     "logo": "",
     "group": "其他",
@@ -35852,6 +35852,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://31.148.48.15/Fan/index.m3u8"
+  },
+  {
+    "name": "FanDuel TV (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8"
   },
   {
     "name": "Fann (1080p)",
@@ -41692,11 +41699,11 @@
     "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194"
   },
   {
-    "name": "HTV (720p)",
+    "name": "HTV (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://45.171.64.30:6060/play/a012/index.m3u8"
+    "url": "http://190.121.140.222:8081/HTV/index.m3u8"
   },
   {
     "name": "HTV Live (1080p) [Not 24/7]",
@@ -65938,13 +65945,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR="
-  },
-  {
-    "name": "Radio Ticino Channel (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://radioticino.com/tv.m3u8"
   },
   {
     "name": "Radio Tropical (480p) [Not 24/7]",
