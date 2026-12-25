@@ -10882,21 +10882,21 @@
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179816737.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179820443.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179816738.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179820444.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179816739.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179820445.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "00s Replay",
@@ -12600,7 +12600,7 @@
     "url": "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8"
   },
   {
-    "name": "Abante TV (1080p)",
+    "name": "Abante News TV (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
@@ -23240,11 +23240,18 @@
     "url": "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8"
   },
   {
-    "name": "Canal 8 (720p) [Not 24/7]",
+    "name": "Canal 8 (Costa Rica) (720p) [Not 24/7]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8"
+  },
+  {
+    "name": "Canal 8 (Honduras) (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://streaming.onnethn.com/TNH/index.m3u8"
   },
   {
     "name": "Canal 8 C&C Producciones",
@@ -26045,6 +26052,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8"
+  },
+  {
+    "name": "Celestial Classic Movies",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acccm"
   },
   {
     "name": "Celestial Movies (576i)",
@@ -32618,6 +32632,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
+  },
+  {
+    "name": "DTV (Honduras) (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://streaming.onnethn.com/DTV/index.m3u8"
   },
   {
     "name": "DTV (Hungary) (720p) [Not 24/7]",
@@ -79485,6 +79506,20 @@
     "url": "http://88.212.7.14/live/tlc_hungary/index.m3u8"
   },
   {
+    "name": "TLC (India) (576p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://45.251.32.131:8096/TLC/index.m3u8"
+  },
+  {
+    "name": "TLC (India) HD (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://45.251.32.131:8096/TLC_HD/index.m3u8"
+  },
+  {
     "name": "TLC (Romania) (576i)",
     "logo": "",
     "group": "其他",
@@ -80976,11 +81011,11 @@
     "url": "https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8"
   },
   {
-    "name": "TSi",
+    "name": "TSi (720p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8"
+    "url": "https://streaming.onnethn.com/TSI/index.m3u8"
   },
   {
     "name": "TSN TeleSondrio News (480p) [Not 24/7]",
@@ -82332,6 +82367,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8"
+  },
+  {
+    "name": "TV Chile (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://streaming.onnethn.com/TV_CHILE/index.m3u8"
   },
   {
     "name": "TV Chosun 2 (720p)",
@@ -88571,11 +88613,11 @@
     "url": "https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8"
   },
   {
-    "name": "Waffi TV (240p)",
+    "name": "Waffi TV (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8"
+    "url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8"
   },
   {
     "name": "Wah Punjabi (720p)",
