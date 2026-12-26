@@ -178,6 +178,11 @@
   镜像 : http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
   镜像 : https://ghproxy.net/http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 
+# 浙江国际
+  原始 : https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+  镜像 : https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+  镜像 : https://ghproxy.net/https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+
 # 浙江经济
   原始 : http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
   镜像 : http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
@@ -187,11 +192,6 @@
   原始 : http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
   镜像 : http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
   镜像 : https://ghproxy.net/http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-
-# 浙江国际
-  原始 : https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-  镜像 : https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-  镜像 : https://ghproxy.net/https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 
 # 浙江少儿
   原始 : https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
@@ -468,15 +468,15 @@
   镜像 : http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd
   镜像 : https://ghproxy.net/http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd
 
-# 滦平新闻
-  原始 : http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-  镜像 : http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-  镜像 : https://ghproxy.net/http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-
 # 清河经济综艺
   原始 : https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
   镜像 : https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
   镜像 : https://ghproxy.net/https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
+
+# 滦平新闻
+  原始 : http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+  镜像 : http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+  镜像 : https://ghproxy.net/http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 
 # 武义新闻综合
   原始 : http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
@@ -653,6 +653,16 @@
   镜像 : https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
   镜像 : https://ghproxy.net/https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
 
+# Probashi TV News (1080p)
+  原始 : http://158.69.24.53:8080/probashi_tv/index.m3u8
+  镜像 : http://158.69.24.53:8080/probashi_tv/index.m3u8
+  镜像 : https://ghproxy.net/http://158.69.24.53:8080/probashi_tv/index.m3u8
+
+# A News (1080p)
+  原始 : https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+  镜像 : https://cdn.jsdelivr.net/gh/yaskar661-lgtm/stream@main/filbox/anewshd.m3u8
+  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+
 # Sky News Arabia Vertical SD (1280p) [Not 24/7]
   原始 : https://stream.skynewsarabia.com/vertical/vertical.m3u8
   镜像 : https://stream.skynewsarabia.com/vertical/vertical.m3u8
@@ -718,6 +728,11 @@
   镜像 : https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
   镜像 : https://ghproxy.net/https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 
+# Yahoo! Finance (1080p)
+  原始 : https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+  镜像 : https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+  镜像 : https://ghproxy.net/https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+
 # CCTV-16 HD (1080p)
   原始 : http://74.91.26.218:82/live/cctv16hd.m3u8
   镜像 : http://74.91.26.218:82/live/cctv16hd.m3u8
@@ -728,25 +743,30 @@
   镜像 : https://xykt-fix.github.io/Y77.m3u8
   镜像 : https://ghproxy.net/https://xykt-fix.github.io/Y77.m3u8
 
+# WBTV 64.1 (720p)
+  原始 : https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
+  镜像 : https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
+  镜像 : https://ghproxy.net/https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
+
 # CCTV-1 HD (1080p)
   原始 : http://69.30.245.50/live/cctv1.m3u8
   镜像 : http://69.30.245.50/live/cctv1.m3u8
   镜像 : https://ghproxy.net/http://69.30.245.50/live/cctv1.m3u8
 
-# CCTV-17
-  原始 : http://74.91.26.218:82/live/cctv17hd.m3u8
-  镜像 : http://74.91.26.218:82/live/cctv17hd.m3u8
-  镜像 : https://ghproxy.net/http://74.91.26.218:82/live/cctv17hd.m3u8
+# CCTV-12
+  原始 : http://74.91.26.218:82/live/cctv12hd.m3u8
+  镜像 : http://74.91.26.218:82/live/cctv12hd.m3u8
+  镜像 : https://ghproxy.net/http://74.91.26.218:82/live/cctv12hd.m3u8
 
 # CCTV-15
   原始 : http://198.204.228.26/live/cctv15hd.m3u8
   镜像 : http://198.204.228.26/live/cctv15hd.m3u8
   镜像 : https://ghproxy.net/http://198.204.228.26/live/cctv15hd.m3u8
 
-# CCTV-12
-  原始 : http://74.91.26.218:82/live/cctv12hd.m3u8
-  镜像 : http://74.91.26.218:82/live/cctv12hd.m3u8
-  镜像 : https://ghproxy.net/http://74.91.26.218:82/live/cctv12hd.m3u8
+# CCTV-17
+  原始 : http://74.91.26.218:82/live/cctv17hd.m3u8
+  镜像 : http://74.91.26.218:82/live/cctv17hd.m3u8
+  镜像 : https://ghproxy.net/http://74.91.26.218:82/live/cctv17hd.m3u8
 
 # CCTV-9
   原始 : http://198.204.228.26/live/cctv9hd.m3u8
@@ -793,11 +813,6 @@
   镜像 : http://198.204.240.250:82/live/cctv4k.m3u8
   镜像 : https://ghproxy.net/http://198.204.240.250:82/live/cctv4k.m3u8
 
-# CCTV-4 America
-  原始 : https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-  镜像 : https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-  镜像 : https://ghproxy.net/https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-
 # CCTV-5
   原始 : http://107.150.60.122/live/cctv5hd.m3u8
   镜像 : http://107.150.60.122/live/cctv5hd.m3u8
@@ -817,6 +832,11 @@
   原始 : http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
   镜像 : http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
   镜像 : https://ghproxy.net/http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+
+# CCTV-4 America
+  原始 : https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+  镜像 : https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+  镜像 : https://ghproxy.net/https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 
 # CCTV-6
   原始 : http://74.91.26.218:82/live/cctv6hd.m3u8
@@ -873,25 +893,20 @@
   镜像 : http://213.91.179.28:8000/play/a04k
   镜像 : https://ghproxy.net/http://213.91.179.28:8000/play/a04k
 
-# WBTV 64.1 (720p)
-  原始 : https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
-  镜像 : https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
-  镜像 : https://ghproxy.net/https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
-
 # NRBTV (720p)
   原始 : https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
   镜像 : https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
   镜像 : https://ghproxy.net/https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
 
-# Beach TV Panama City (720p)
-  原始 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-  镜像 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
-
 # Beach TV Myrtle Beach & The Grand Strand (720p)
   原始 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
   镜像 : http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
   镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+
+# Beach TV Panama City (720p)
+  原始 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+  镜像 : http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+  镜像 : https://ghproxy.net/http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 
 # Canal 4 Esquel (720p)
   原始 : https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
@@ -1298,6 +1313,11 @@
   镜像 : https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
   镜像 : https://ghproxy.net/https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
 
+# World of Freesports (1080p)
+  原始 : https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+  镜像 : https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+  镜像 : https://ghproxy.net/https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+
 # Mireasa+ (480p)
   原始 : https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
   镜像 : https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
@@ -1378,6 +1398,16 @@
   镜像 : https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
   镜像 : https://ghproxy.net/https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
 
+# Stingray Nothin' But 90s (1080p)
+  原始 : https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+  镜像 : https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+  镜像 : https://ghproxy.net/https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+
+# 5AAB TV (720p) [Not 24/7]
+  原始 : http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
+  镜像 : http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
+  镜像 : https://ghproxy.net/http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
+
 # Colors Tamil HD (720p)
   原始 : https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
   镜像 : https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
@@ -1387,16 +1417,6 @@
   原始 : https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
   镜像 : https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
   镜像 : https://ghproxy.net/https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-
-# Zee Telugu HD (576p)
-  原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
-  镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/in/YuppTV/ZeeTeluguHD.m3u8
-  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
-
-# Zee TV Asia Pacific (720p)
-  原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
-  镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
-  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 
 # Colors Cineplex (576p)
   原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
@@ -1408,11 +1428,6 @@
   镜像 : https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
   镜像 : https://ghproxy.net/https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
-# Zee Bihar Jharkhand (720p)
-  原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
-  镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
-  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
-
 # Colors (576p)
   原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
   镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/sg/YuppTV/ColorsAPAC.m3u8
@@ -1423,20 +1438,10 @@
   镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/in/YuppTV/ColorsGujarati.m3u8
   镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
 
-# Zee Bangla HD (720p)
-  原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-  镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-
 # CETV-3
   原始 : http://198.204.228.26/live/cetv3.m3u8
   镜像 : http://198.204.228.26/live/cetv3.m3u8
   镜像 : https://ghproxy.net/http://198.204.228.26/live/cetv3.m3u8
-
-# Zee Marathi HD (720p)
-  原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
-  镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/in/YuppTV/ZeeMarathiHD.m3u8
-  镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
 
 # UniMas WFUT-DT (720p) [Geo-blocked]
   原始 : https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
@@ -1472,11 +1477,6 @@
   原始 : https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
   镜像 : https://cdn.jsdelivr.net/gh/amazeyourself/adaptive-streams@main/streams/gb/YuppTV/UtsavPlus.m3u8
   镜像 : https://ghproxy.net/https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
-
-# WVVH-CD 18.1 (720p)
-  原始 : https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
-  镜像 : https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
-  镜像 : https://ghproxy.net/https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
 
 # TVI Reality (720p) [Not 24/7]
   原始 : https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
