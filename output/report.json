@@ -1,154 +1,18 @@
 [
   {
-    "name": "重庆新闻",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 119.6,
-    "error": null
-  },
-  {
-    "name": "广东珠江",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 119.0,
-    "error": null
-  },
-  {
-    "name": "广东民生",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 119.1,
-    "error": null
-  },
-  {
     "name": "云南卫视",
     "url": "http://192.151.150.154/live/ynwshd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 147.5,
+    "time_ms": 81.0,
     "error": null
   },
   {
-    "name": "重庆卫视",
-    "url": "http://107.150.60.122/live/cqwshd.m3u8",
+    "name": "重庆新闻",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 145.3,
-    "error": null
-  },
-  {
-    "name": "吉林卫视",
-    "url": "http://107.150.60.122/live/jlwshd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 149.3,
-    "error": null
-  },
-  {
-    "name": "东方卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.6,
-    "error": null
-  },
-  {
-    "name": "北京卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.7,
-    "error": null
-  },
-  {
-    "name": "山东卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 188.3,
-    "error": null
-  },
-  {
-    "name": "天津卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 195.8,
-    "error": null
-  },
-  {
-    "name": "广西新闻",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 188.3,
-    "error": null
-  },
-  {
-    "name": "CHC动作电影",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 202.2,
-    "error": null
-  },
-  {
-    "name": "广东新闻",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.6,
-    "error": null
-  },
-  {
-    "name": "广东卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.2,
-    "error": null
-  },
-  {
-    "name": "大湾区卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 193.2,
-    "error": null
-  },
-  {
-    "name": "广西卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 193.8,
-    "error": null
-  },
-  {
-    "name": "深圳卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 194.3,
-    "error": null
-  },
-  {
-    "name": "广西国际",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 194.1,
-    "error": null
-  },
-  {
-    "name": "CHC家庭影院",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 205.9,
+    "time_ms": 86.7,
     "error": null
   },
   {
@@ -156,111 +20,39 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
     "ok": true,
     "status": 200,
-    "time_ms": 224.1,
+    "time_ms": 105.1,
     "error": null
   },
   {
-    "name": "江苏卫视",
-    "url": "http://107.150.60.122/live/jswshd.m3u8",
+    "name": "山东卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 141.0,
+    "time_ms": 120.4,
     "error": null
   },
   {
-    "name": "浙江卫视",
-    "url": "http://107.150.60.122/live/zjwshd.m3u8",
+    "name": "CHC动作电影",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 143.3,
+    "time_ms": 128.2,
     "error": null
   },
   {
-    "name": "河北卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+    "name": "广东新闻",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 190.9,
+    "time_ms": 122.1,
     "error": null
   },
   {
-    "name": "河南卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+    "name": "北京卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 198.3,
-    "error": null
-  },
-  {
-    "name": "广东体育",
-    "url": "http://cdn2.163189.xyz/live/gdty/stream.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 400.2,
-    "error": null
-  },
-  {
-    "name": "湖北卫视",
-    "url": "http://107.150.60.122/live/hbwshd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 150.4,
-    "error": null
-  },
-  {
-    "name": "湖南卫视",
-    "url": "http://107.150.60.122/live/hnwshd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 143.7,
-    "error": null
-  },
-  {
-    "name": "北京科教",
-    "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 493.6,
-    "error": null
-  },
-  {
-    "name": "甘肃卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 196.8,
-    "error": null
-  },
-  {
-    "name": "天津体育",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 686.4,
-    "error": null
-  },
-  {
-    "name": "东南卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.8,
-    "error": null
-  },
-  {
-    "name": "厦门卫视",
-    "url": "http://198.204.228.26/live/xmws.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 144.6,
-    "error": null
-  },
-  {
-    "name": "海南卫视",
-    "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 509.9,
+    "time_ms": 136.5,
     "error": null
   },
   {
@@ -268,207 +60,183 @@
     "url": "https://m.italkbbtv.com/live/6a3a3784260d0d240f66a62c",
     "ok": true,
     "status": 200,
-    "time_ms": 777.9,
+    "time_ms": 391.0,
     "error": null
   },
   {
-    "name": "辽宁卫视",
-    "url": "http://107.150.60.122/live/lnwshd.m3u8",
+    "name": "北京科教",
+    "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 143.1,
+    "time_ms": 442.2,
     "error": null
   },
   {
-    "name": "甘肃都市",
-    "url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8",
+    "name": "广东体育",
+    "url": "http://cdn2.163189.xyz/live/gdty/stream.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 550.7,
+    "time_ms": 552.5,
     "error": null
   },
   {
-    "name": "辽宁影视剧",
-    "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
+    "name": "广东珠江",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 500.1,
+    "time_ms": 573.6,
     "error": null
   },
   {
-    "name": "辽宁生活",
-    "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+    "name": "广东民生",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 504.0,
+    "time_ms": 581.0,
     "error": null
   },
   {
-    "name": "江西卫视",
-    "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "天津体育",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1184.3,
+    "time_ms": 595.7,
     "error": null
   },
   {
-    "name": "西藏卫视",
-    "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "东方卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 626.9,
+    "time_ms": 598.4,
     "error": null
   },
   {
-    "name": "宁夏卫视",
-    "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "CHC家庭影院",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1314.0,
+    "time_ms": 598.8,
     "error": null
   },
   {
-    "name": "新疆卫视",
-    "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "广西卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1317.1,
+    "time_ms": 584.4,
     "error": null
   },
   {
-    "name": "吉林乡村",
-    "url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
+    "name": "广西新闻",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1357.0,
+    "time_ms": 585.0,
     "error": null
   },
   {
-    "name": "辽宁教育青少",
-    "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
+    "name": "广东卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 486.9,
+    "time_ms": 587.0,
     "error": null
   },
   {
-    "name": "河北农民",
-    "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
+    "name": "深圳卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1307.9,
+    "time_ms": 589.0,
     "error": null
   },
   {
-    "name": "青海卫视",
-    "url": "http://107.150.60.122/live/qhws.m3u8",
+    "name": "天津卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 149.1,
+    "time_ms": 606.8,
     "error": null
   },
   {
-    "name": "贵州卫视",
-    "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "大湾区卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 813.6,
+    "time_ms": 597.1,
     "error": null
   },
   {
-    "name": "三沙卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub",
+    "name": "广西国际",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 191.1,
+    "time_ms": 597.0,
     "error": null
   },
   {
-    "name": "甘肃经济",
-    "url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8",
+    "name": "河南卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1020.0,
+    "time_ms": 568.8,
     "error": null
   },
   {
-    "name": "浙江公共新闻",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+    "name": "河北卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 1306.3,
+    "time_ms": 591.4,
     "error": null
   },
   {
-    "name": "辽宁经济",
-    "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+    "name": "吉林卫视",
+    "url": "http://107.150.60.122/live/jlwshd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 497.8,
+    "time_ms": 966.3,
     "error": null
   },
   {
-    "name": "内蒙古卫视",
-    "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "重庆卫视",
+    "url": "http://107.150.60.122/live/cqwshd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1525.2,
+    "time_ms": 979.2,
     "error": null
   },
   {
-    "name": "黑龙江卫视",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
+    "name": "海南卫视",
+    "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 205.6,
+    "time_ms": 447.5,
     "error": null
   },
   {
-    "name": "浙江教科影视",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+    "name": "江苏卫视",
+    "url": "http://107.150.60.122/live/jswshd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1332.1,
+    "time_ms": 980.0,
     "error": null
   },
   {
-    "name": "四川卫视",
-    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "name": "浙江卫视",
+    "url": "http://107.150.60.122/live/zjwshd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1538.8,
+    "time_ms": 953.3,
     "error": null
   },
   {
-    "name": "浙江数码时代",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
+    "name": "厦门卫视",
+    "url": "http://198.204.228.26/live/xmws.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1336.4,
-    "error": null
-  },
-  {
-    "name": "山西卫视",
-    "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1542.2,
-    "error": null
-  },
-  {
-    "name": "浙江经视",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1345.9,
-    "error": null
-  },
-  {
-    "name": "浙江休闲台",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1348.0,
+    "time_ms": 61.8,
     "error": null
   },
   {
@@ -476,7 +244,47 @@
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1356.6,
+    "time_ms": 593.1,
+    "error": null
+  },
+  {
+    "name": "浙江数码时代",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
+    "ok": true,
+    "status": 200,
+    "time_ms": 594.9,
+    "error": null
+  },
+  {
+    "name": "浙江教科影视",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 595.7,
+    "error": null
+  },
+  {
+    "name": "浙江经视",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 598.9,
+    "error": null
+  },
+  {
+    "name": "浙江公共新闻",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 608.1,
+    "error": null
+  },
+  {
+    "name": "浙江休闲台",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 612.9,
     "error": null
   },
   {
@@ -484,71 +292,7 @@
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1383.5,
-    "error": null
-  },
-  {
-    "name": "精品体育",
-    "url": "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 160.8,
-    "error": null
-  },
-  {
-    "name": "陕西卫视",
-    "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ok": true,
-    "status": 200,
-    "time_ms": 344.5,
-    "error": null
-  },
-  {
-    "name": "无线新闻",
-    "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 132.0,
-    "error": null
-  },
-  {
-    "name": "浙江新闻",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1529.1,
-    "error": null
-  },
-  {
-    "name": "浙江教科",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1524.3,
-    "error": null
-  },
-  {
-    "name": "浙江国际",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1543.8,
-    "error": null
-  },
-  {
-    "name": "浙江钱江",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1565.3,
-    "error": null
-  },
-  {
-    "name": "浙江经济生活",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1561.8,
+    "time_ms": 656.4,
     "error": null
   },
   {
@@ -556,7 +300,47 @@
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
     "ok": true,
     "status": 200,
-    "time_ms": 1570.9,
+    "time_ms": 913.9,
+    "error": null
+  },
+  {
+    "name": "浙江新闻",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
+    "ok": true,
+    "status": 200,
+    "time_ms": 799.4,
+    "error": null
+  },
+  {
+    "name": "浙江国际",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1226.9,
+    "error": null
+  },
+  {
+    "name": "浙江钱江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+    "ok": true,
+    "status": 200,
+    "time_ms": 977.3,
+    "error": null
+  },
+  {
+    "name": "浙江经济生活",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 795.8,
+    "error": null
+  },
+  {
+    "name": "浙江教科",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 822.9,
     "error": null
   },
   {
@@ -564,7 +348,151 @@
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
     "ok": true,
     "status": 200,
-    "time_ms": 1584.8,
+    "time_ms": 839.9,
+    "error": null
+  },
+  {
+    "name": "四川卫视",
+    "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1433.2,
+    "error": null
+  },
+  {
+    "name": "内蒙古卫视",
+    "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1441.7,
+    "error": null
+  },
+  {
+    "name": "西藏卫视",
+    "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 297.7,
+    "error": null
+  },
+  {
+    "name": "贵州卫视",
+    "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 262.4,
+    "error": null
+  },
+  {
+    "name": "宁夏卫视",
+    "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1451.3,
+    "error": null
+  },
+  {
+    "name": "山西卫视",
+    "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1458.8,
+    "error": null
+  },
+  {
+    "name": "江西卫视",
+    "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1381.6,
+    "error": null
+  },
+  {
+    "name": "新疆卫视",
+    "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1473.5,
+    "error": null
+  },
+  {
+    "name": "陕西卫视",
+    "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 134.6,
+    "error": null
+  },
+  {
+    "name": "甘肃卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
+    "ok": true,
+    "status": 200,
+    "time_ms": 587.6,
+    "error": null
+  },
+  {
+    "name": "东南卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub",
+    "ok": true,
+    "status": 200,
+    "time_ms": 576.5,
+    "error": null
+  },
+  {
+    "name": "精品体育",
+    "url": "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 206.3,
+    "error": null
+  },
+  {
+    "name": "辽宁教育青少",
+    "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 443.2,
+    "error": null
+  },
+  {
+    "name": "辽宁生活",
+    "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 448.7,
+    "error": null
+  },
+  {
+    "name": "湖南卫视",
+    "url": "http://107.150.60.122/live/hnwshd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 951.6,
+    "error": null
+  },
+  {
+    "name": "湖北卫视",
+    "url": "http://107.150.60.122/live/hbwshd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 964.2,
+    "error": null
+  },
+  {
+    "name": "辽宁经济",
+    "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 448.6,
+    "error": null
+  },
+  {
+    "name": "无线新闻",
+    "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 265.0,
     "error": null
   },
   {
@@ -572,335 +500,47 @@
     "url": "http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8",
     "ok": false,
     "status": null,
-    "time_ms": 285.9,
+    "time_ms": 231.6,
     "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   {
-    "name": "黑龙江少儿",
-    "url": "https://ls.qingting.fm/live/4972/64k.m3u8",
+    "name": "辽宁影视剧",
+    "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 471.2,
+    "time_ms": 570.2,
     "error": null
   },
   {
-    "name": "铜陵新闻综合",
-    "url": "https://ls.qingting.fm/live/21303/64k.m3u8",
+    "name": "河北农民",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
     "ok": true,
     "status": 200,
-    "time_ms": 412.1,
+    "time_ms": 1702.5,
     "error": null
   },
   {
-    "name": "涟水综合",
-    "url": "http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8",
-    "ok": false,
-    "status": null,
-    "time_ms": 308.1,
-    "error": "HTTPError: HTTP Error 400: Bad Request"
-  },
-  {
-    "name": "涟水电视台综合",
-    "url": "http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd",
-    "ok": false,
-    "status": null,
-    "time_ms": 292.5,
-    "error": "HTTPError: HTTP Error 400: Bad Request"
-  },
-  {
-    "name": "三立新闻",
-    "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8",
+    "name": "吉林乡村",
+    "url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 69.3,
+    "time_ms": 1832.8,
     "error": null
   },
   {
-    "name": "辽宁都市",
-    "url": "https://ls.qingting.fm/live/1099/64k.m3u8",
+    "name": "三沙卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 786.3,
+    "time_ms": 570.6,
     "error": null
   },
   {
-    "name": "黑龙江新闻",
-    "url": "https://ls.qingting.fm/live/4974/64k.m3u8",
+    "name": "黑龙江卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
     "ok": true,
     "status": 200,
-    "time_ms": 694.5,
-    "error": null
-  },
-  {
-    "name": "六安新闻综合",
-    "url": "http://ls.qingting.fm/live/267.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 566.8,
-    "error": null
-  },
-  {
-    "name": "金川新闻综合",
-    "url": "http://139.203.180.9:90/live/zhxw.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 563.1,
-    "error": null
-  },
-  {
-    "name": "纬来体育",
-    "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 127.3,
-    "error": null
-  },
-  {
-    "name": "陕西公共",
-    "url": "http://ls.qingting.fm/live/1222.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 814.6,
-    "error": null
-  },
-  {
-    "name": "靖江新闻综合",
-    "url": "http://ls.qingting.fm/live/23797.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 592.0,
-    "error": null
-  },
-  {
-    "name": "东森超视",
-    "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 120.0,
-    "error": null
-  },
-  {
-    "name": "松潘新闻综合",
-    "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
-    "ok": true,
-    "status": 200,
-    "time_ms": 634.0,
-    "error": null
-  },
-  {
-    "name": "TVBS亚洲",
-    "url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 121.2,
-    "error": null
-  },
-  {
-    "name": "福建旅游",
-    "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ok": true,
-    "status": 200,
-    "time_ms": 151.9,
-    "error": null
-  },
-  {
-    "name": "福建公共",
-    "url": "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-    "ok": true,
-    "status": 200,
-    "time_ms": 154.4,
-    "error": null
-  },
-  {
-    "name": "邯郸新闻",
-    "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 776.0,
-    "error": null
-  },
-  {
-    "name": "Kashish News (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 100.2,
-    "error": null
-  },
-  {
-    "name": "CNEWS PRIME (1080p)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 25.0,
-    "error": null
-  },
-  {
-    "name": "Mantavya News (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 25.4,
-    "error": null
-  },
-  {
-    "name": "Argus News (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 24.4,
-    "error": null
-  },
-  {
-    "name": "新沂新闻",
-    "url": "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\"",
-    "ok": true,
-    "status": 200,
-    "time_ms": 779.2,
-    "error": null
-  },
-  {
-    "name": "CNews (1080p)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 29.9,
-    "error": null
-  },
-  {
-    "name": "龙祥电影",
-    "url": "http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825",
-    "ok": true,
-    "status": 200,
-    "time_ms": 177.6,
-    "error": null
-  },
-  {
-    "name": "Rai News 24 HD (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 122.2,
-    "error": null
-  },
-  {
-    "name": "Prag News (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.2,
-    "error": null
-  },
-  {
-    "name": "Kanak News (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 30.5,
-    "error": null
-  },
-  {
-    "name": "黑莓电影",
-    "url": "https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 219.3,
-    "error": null
-  },
-  {
-    "name": "清河经济综艺",
-    "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 781.8,
-    "error": null
-  },
-  {
-    "name": "CCTV-9 (576i)",
-    "url": "https://xykt-fix.github.io/Y77.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 87.5,
-    "error": null
-  },
-  {
-    "name": "CCTV-16 HD (1080p)",
-    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 75.0,
-    "error": null
-  },
-  {
-    "name": "CBS News New York (720p)",
-    "url": "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 163.4,
-    "error": null
-  },
-  {
-    "name": "苏州生活资讯",
-    "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 893.0,
-    "error": null
-  },
-  {
-    "name": "Estrella News (1080p)",
-    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 194.1,
-    "error": null
-  },
-  {
-    "name": "All Weddings WE tv (1080p)",
-    "url": "https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 142.3,
-    "error": null
-  },
-  {
-    "name": "苏州社会经济",
-    "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1028.0,
-    "error": null
-  },
-  {
-    "name": "CCTV-1 HD (1080p)",
-    "url": "http://69.30.245.50/live/cctv1.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 71.1,
-    "error": null
-  },
-  {
-    "name": "中国蓝新闻",
-    "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 682.9,
-    "error": null
-  },
-  {
-    "name": "bTV Cinema",
-    "url": "http://213.91.179.28:8000/play/a04i",
-    "ok": true,
-    "status": 200,
-    "time_ms": 261.8,
-    "error": null
-  },
-  {
-    "name": "Televida (Dominican Republic) (1080p) [Not 24/7]",
-    "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 268.6,
+    "time_ms": 580.3,
     "error": null
   },
   {
@@ -908,23 +548,303 @@
     "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1200.5,
+    "time_ms": 549.8,
     "error": null
   },
   {
-    "name": "CCTV-8",
-    "url": "http://69.30.245.50/live/cctv8.m3u8",
+    "name": "涟水电视台综合",
+    "url": "http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd",
+    "ok": false,
+    "status": null,
+    "time_ms": 307.9,
+    "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  {
+    "name": "涟水综合",
+    "url": "http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8",
+    "ok": false,
+    "status": null,
+    "time_ms": 358.3,
+    "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  {
+    "name": "海南新闻",
+    "url": "http://ls.qingting.fm/live/1861.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 154.7,
+    "time_ms": 1424.4,
     "error": null
   },
   {
-    "name": "CCTV-12",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
+    "name": "铜陵新闻综合",
+    "url": "https://ls.qingting.fm/live/21303/64k.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 188.4,
+    "time_ms": 624.1,
+    "error": null
+  },
+  {
+    "name": "辽宁卫视",
+    "url": "http://107.150.60.122/live/lnwshd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 964.2,
+    "error": null
+  },
+  {
+    "name": "金川新闻综合",
+    "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 523.2,
+    "error": null
+  },
+  {
+    "name": "邯郸新闻",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 798.1,
+    "error": null
+  },
+  {
+    "name": "陕西公共",
+    "url": "http://ls.qingting.fm/live/1222.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 926.8,
+    "error": null
+  },
+  {
+    "name": "六安新闻综合",
+    "url": "http://ls.qingting.fm/live/267.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 838.5,
+    "error": null
+  },
+  {
+    "name": "三立新闻",
+    "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 131.8,
+    "error": null
+  },
+  {
+    "name": "靖江新闻综合",
+    "url": "http://ls.qingting.fm/live/23797.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 644.5,
+    "error": null
+  },
+  {
+    "name": "黑龙江新闻",
+    "url": "https://ls.qingting.fm/live/4974/64k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 879.9,
+    "error": null
+  },
+  {
+    "name": "松潘新闻综合",
+    "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+    "ok": true,
+    "status": 200,
+    "time_ms": 659.3,
+    "error": null
+  },
+  {
+    "name": "黑龙江少儿",
+    "url": "https://ls.qingting.fm/live/4972/64k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 893.0,
+    "error": null
+  },
+  {
+    "name": "甘肃经济",
+    "url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1257.5,
+    "error": null
+  },
+  {
+    "name": "青海卫视",
+    "url": "http://107.150.60.122/live/qhws.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 959.7,
+    "error": null
+  },
+  {
+    "name": "辽宁都市",
+    "url": "https://ls.qingting.fm/live/1099/64k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1078.7,
+    "error": null
+  },
+  {
+    "name": "甘肃都市",
+    "url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1363.9,
+    "error": null
+  },
+  {
+    "name": "三明新闻综合",
+    "url": "https://ls.qingting.fm/live/5022100/64k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 896.8,
+    "error": null
+  },
+  {
+    "name": "东森超视",
+    "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 87.0,
+    "error": null
+  },
+  {
+    "name": "纬来体育",
+    "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 163.0,
+    "error": null
+  },
+  {
+    "name": "CNEWS PRIME (1080p)",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 67.6,
+    "error": null
+  },
+  {
+    "name": "福建旅游",
+    "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 143.5,
+    "error": null
+  },
+  {
+    "name": "Rai News 24 HD (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 118.4,
+    "error": null
+  },
+  {
+    "name": "Mantavya News (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 91.9,
+    "error": null
+  },
+  {
+    "name": "Argus News (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 60.7,
+    "error": null
+  },
+  {
+    "name": "Kashish News (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 144.0,
+    "error": null
+  },
+  {
+    "name": "福建公共",
+    "url": "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "ok": true,
+    "status": 200,
+    "time_ms": 183.4,
+    "error": null
+  },
+  {
+    "name": "CNews (1080p)",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 51.6,
+    "error": null
+  },
+  {
+    "name": "黑莓电影",
+    "url": "https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 181.1,
+    "error": null
+  },
+  {
+    "name": "清河经济综艺",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 785.0,
+    "error": null
+  },
+  {
+    "name": "Prag News (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 42.7,
+    "error": null
+  },
+  {
+    "name": "Kanak News (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 57.0,
+    "error": null
+  },
+  {
+    "name": "龙祥电影",
+    "url": "http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825",
+    "ok": true,
+    "status": 200,
+    "time_ms": 223.1,
+    "error": null
+  },
+  {
+    "name": "CCTV-16 HD (1080p)",
+    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 38.1,
+    "error": null
+  },
+  {
+    "name": "CCTV-9 (576i)",
+    "url": "https://xykt-fix.github.io/Y77.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 87.7,
+    "error": null
+  },
+  {
+    "name": "Yahoo! Finance (1080p)",
+    "url": "https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 104.9,
     "error": null
   },
   {
@@ -932,23 +852,23 @@
     "url": "https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 404.6,
+    "time_ms": 253.2,
     "error": null
   },
   {
-    "name": "CCTV-11",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009",
+    "name": "苏州社会经济",
+    "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 193.3,
+    "time_ms": 990.4,
     "error": null
   },
   {
-    "name": "海南新闻",
-    "url": "http://ls.qingting.fm/live/1861.m3u8",
+    "name": "CCTV-12",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 2390.0,
+    "time_ms": 120.4,
     "error": null
   },
   {
@@ -956,7 +876,63 @@
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 193.7,
+    "time_ms": 128.0,
+    "error": null
+  },
+  {
+    "name": "CCTV-1 HD (1080p)",
+    "url": "http://69.30.245.50/live/cctv1.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 41.0,
+    "error": null
+  },
+  {
+    "name": "CBS News New York (720p)",
+    "url": "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 225.1,
+    "error": null
+  },
+  {
+    "name": "Estrella News (1080p)",
+    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 271.2,
+    "error": null
+  },
+  {
+    "name": "CCTV-8",
+    "url": "http://69.30.245.50/live/cctv8.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 75.9,
+    "error": null
+  },
+  {
+    "name": "Televida (Dominican Republic) (1080p) [Not 24/7]",
+    "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 220.4,
+    "error": null
+  },
+  {
+    "name": "All Weddings WE tv (1080p)",
+    "url": "https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 223.8,
+    "error": null
+  },
+  {
+    "name": "CCTV-11",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009",
+    "ok": true,
+    "status": 200,
+    "time_ms": 121.1,
     "error": null
   },
   {
@@ -964,7 +940,7 @@
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 203.6,
+    "time_ms": 130.7,
     "error": null
   },
   {
@@ -972,55 +948,15 @@
     "url": "http://107.150.60.122/live/cctv5hd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 145.9,
+    "time_ms": 71.9,
     "error": null
   },
   {
-    "name": "MBTV (720p)",
-    "url": "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8",
+    "name": "bTV Cinema",
+    "url": "http://213.91.179.28:8000/play/a04i",
     "ok": true,
     "status": 200,
-    "time_ms": 103.6,
-    "error": null
-  },
-  {
-    "name": "CCTV-16",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
-    "ok": true,
-    "status": 200,
-    "time_ms": 190.7,
-    "error": null
-  },
-  {
-    "name": "CCTV-4K HD (1080p)",
-    "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 141.4,
-    "error": null
-  },
-  {
-    "name": "CCTV-9",
-    "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 144.6,
-    "error": null
-  },
-  {
-    "name": "CCTV-14",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
-    "ok": true,
-    "status": 200,
-    "time_ms": 193.3,
-    "error": null
-  },
-  {
-    "name": "CCTV-5+",
-    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
-    "ok": true,
-    "status": 200,
-    "time_ms": 192.7,
+    "time_ms": 293.2,
     "error": null
   },
   {
@@ -1028,7 +964,63 @@
     "url": "http://69.30.245.50/live/cctv7.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 144.9,
+    "time_ms": 62.8,
+    "error": null
+  },
+  {
+    "name": "CCTV-16",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+    "ok": true,
+    "status": 200,
+    "time_ms": 118.2,
+    "error": null
+  },
+  {
+    "name": "CCTV-4K HD (1080p)",
+    "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 77.2,
+    "error": null
+  },
+  {
+    "name": "CCTV-5+",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
+    "ok": true,
+    "status": 200,
+    "time_ms": 119.9,
+    "error": null
+  },
+  {
+    "name": "CCTV-9",
+    "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 82.7,
+    "error": null
+  },
+  {
+    "name": "WBTV 64.1 (720p)",
+    "url": "https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 276.3,
+    "error": null
+  },
+  {
+    "name": "CCTV-14",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+    "ok": true,
+    "status": 200,
+    "time_ms": 130.1,
+    "error": null
+  },
+  {
+    "name": "中国蓝新闻",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 665.6,
     "error": null
   },
   {
@@ -1036,7 +1028,7 @@
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 193.1,
+    "time_ms": 129.9,
     "error": null
   },
   {
@@ -1044,63 +1036,31 @@
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
     "ok": true,
     "status": 200,
-    "time_ms": 188.6,
+    "time_ms": 116.2,
     "error": null
   },
   {
-    "name": "CCTV-Health (1080p)",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+    "name": "MBTV (720p)",
+    "url": "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 194.6,
+    "time_ms": 163.6,
     "error": null
   },
   {
-    "name": "渭源新闻",
-    "url": "http://play.kankanlive.com/live/1720408280309109.m3u8",
-    "ok": false,
-    "status": null,
-    "time_ms": 1336.4,
-    "error": "HTTPError: HTTP Error 405: Not Allowed"
-  },
-  {
-    "name": "CCTV-4 America",
-    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+    "name": "长沙新闻综合",
+    "url": "http://ls.qingting.fm/live/4877.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 278.7,
-    "error": null
-  },
-  {
-    "name": "Red CCTV (480p)",
-    "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 190.7,
+    "time_ms": 566.4,
     "error": null
   },
   {
     "name": "CCTV-6",
-    "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+    "url": "http://198.204.228.26/live/cctv6hd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 158.2,
-    "error": null
-  },
-  {
-    "name": "CCTV-8K HD (1080p)",
-    "url": "http://192.151.150.154/live/cctv8k.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 144.9,
-    "error": null
-  },
-  {
-    "name": "CCTV-2 (720p)",
-    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 143.9,
+    "time_ms": 69.2,
     "error": null
   },
   {
@@ -1108,7 +1068,31 @@
     "url": "http://69.30.245.50/live/cctv3.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 146.2,
+    "time_ms": 63.4,
+    "error": null
+  },
+  {
+    "name": "CCTV-2 (720p)",
+    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 64.9,
+    "error": null
+  },
+  {
+    "name": "CCTV-8K HD (1080p)",
+    "url": "http://192.151.150.154/live/cctv8k.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 68.9,
+    "error": null
+  },
+  {
+    "name": "CCTV-1",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 72.1,
     "error": null
   },
   {
@@ -1116,7 +1100,15 @@
     "url": "http://198.204.228.26/live/cctv2hd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 147.6,
+    "time_ms": 73.9,
+    "error": null
+  },
+  {
+    "name": "新沂新闻",
+    "url": "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\"",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1236.1,
     "error": null
   },
   {
@@ -1124,15 +1116,7 @@
     "url": "https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 28.7,
-    "error": null
-  },
-  {
-    "name": "CCTV-4",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
-    "ok": true,
-    "status": 200,
-    "time_ms": 294.0,
+    "time_ms": 48.8,
     "error": null
   },
   {
@@ -1140,23 +1124,15 @@
     "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 30.7,
+    "time_ms": 59.5,
     "error": null
   },
   {
-    "name": "ABTV Bariloche",
-    "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
+    "name": "CCTV-4 America",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 164.8,
-    "error": null
-  },
-  {
-    "name": "Swaraj Express SMBC (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.1,
+    "time_ms": 170.9,
     "error": null
   },
   {
@@ -1164,95 +1140,15 @@
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 25.1,
+    "time_ms": 39.1,
     "error": null
   },
   {
-    "name": "Mediaset Italia (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8",
+    "name": "Swaraj Express SMBC (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 27.6,
-    "error": null
-  },
-  {
-    "name": "滦平新闻",
-    "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1351.6,
-    "error": null
-  },
-  {
-    "name": "Mediaset Italia Australia (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 31.1,
-    "error": null
-  },
-  {
-    "name": "APN (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 29.4,
-    "error": null
-  },
-  {
-    "name": "张掖新闻综合",
-    "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
-    "ok": false,
-    "status": null,
-    "time_ms": 1575.6,
-    "error": "HTTPError: HTTP Error 405: Not Allowed"
-  },
-  {
-    "name": "bTV (576p)",
-    "url": "http://85.11.189.178:8080/bTV/index.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 250.4,
-    "error": null
-  },
-  {
-    "name": "bTV Action",
-    "url": "http://213.91.179.28:8000/play/a04n",
-    "ok": true,
-    "status": 200,
-    "time_ms": 254.5,
-    "error": null
-  },
-  {
-    "name": "bTV Comedy",
-    "url": "http://213.91.179.28:8000/play/a04k",
-    "ok": true,
-    "status": 200,
-    "time_ms": 255.2,
-    "error": null
-  },
-  {
-    "name": "bTV Lady",
-    "url": "http://213.91.179.28:8000/play/a05i",
-    "ok": true,
-    "status": 200,
-    "time_ms": 257.3,
-    "error": null
-  },
-  {
-    "name": "Sharnam TV (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.4,
-    "error": null
-  },
-  {
-    "name": "Europe 1 TV (1080p)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 51.1,
+    "time_ms": 51.0,
     "error": null
   },
   {
@@ -1260,15 +1156,47 @@
     "url": "https://canal.mediaserver.com.co/live/cinedios.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 236.9,
+    "time_ms": 205.6,
     "error": null
   },
   {
-    "name": "福建新闻",
-    "url": "http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8",
+    "name": "Red CCTV (480p)",
+    "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 1049.3,
+    "time_ms": 217.4,
+    "error": null
+  },
+  {
+    "name": "ABTV Bariloche",
+    "url": "https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 267.7,
+    "error": null
+  },
+  {
+    "name": "bTV (576p)",
+    "url": "http://85.11.189.178:8080/bTV/index.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 282.4,
+    "error": null
+  },
+  {
+    "name": "滦平新闻",
+    "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1361.1,
+    "error": null
+  },
+  {
+    "name": "Mediaset Italia (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 44.8,
     "error": null
   },
   {
@@ -1276,175 +1204,63 @@
     "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 197.5,
+    "time_ms": 204.8,
     "error": null
   },
   {
-    "name": "Insync (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8",
+    "name": "bTV Action",
+    "url": "http://213.91.179.28:8000/play/a04n",
     "ok": true,
     "status": 200,
-    "time_ms": 26.1,
+    "time_ms": 299.8,
     "error": null
   },
   {
-    "name": "Joel Osteen Network (1080p)",
-    "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8",
+    "name": "Mediaset Italia Australia (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 83.7,
+    "time_ms": 62.8,
     "error": null
   },
   {
-    "name": "Kappa TV (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
+    "name": "APN (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 29.8,
+    "time_ms": 41.4,
     "error": null
   },
   {
-    "name": "KRT (1080p)",
-    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+    "name": "bTV Comedy",
+    "url": "http://213.91.179.28:8000/play/a04k",
     "ok": true,
     "status": 200,
-    "time_ms": 54.5,
+    "time_ms": 306.3,
     "error": null
   },
   {
-    "name": "安顺新闻",
-    "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
-    "ok": false,
-    "status": null,
-    "time_ms": 1695.6,
-    "error": "HTTPError: HTTP Error 405: Not Allowed"
-  },
-  {
-    "name": "Italiana (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8",
+    "name": "bTV Lady",
+    "url": "http://213.91.179.28:8000/play/a05i",
     "ok": true,
     "status": 200,
-    "time_ms": 33.0,
+    "time_ms": 311.5,
     "error": null
   },
   {
-    "name": "Equidia (1080p)",
-    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+    "name": "Europe 1 TV (1080p)",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 24.5,
+    "time_ms": 42.6,
     "error": null
   },
   {
-    "name": "DD Sports (1080p)",
-    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+    "name": "Sharnam TV (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 126.0,
-    "error": null
-  },
-  {
-    "name": "Kalaignar TV (396p)",
-    "url": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 99.3,
-    "error": null
-  },
-  {
-    "name": "Jai Maharashtra (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 25.7,
-    "error": null
-  },
-  {
-    "name": "Swerve Combat (1080p)",
-    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 40.1,
-    "error": null
-  },
-  {
-    "name": "Kalaignar Seithigal (576p)",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 24.2,
-    "error": null
-  },
-  {
-    "name": "Sozcu TV (1080p)",
-    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 32.0,
-    "error": null
-  },
-  {
-    "name": "LA7 HD (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.3,
-    "error": null
-  },
-  {
-    "name": "Telemundo Corpus Christi (720p)",
-    "url": "https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 322.3,
-    "error": null
-  },
-  {
-    "name": "CBS KZTV (720p)",
-    "url": "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 326.3,
-    "error": null
-  },
-  {
-    "name": "Canal Oracion Con Son (1080p)",
-    "url": "https://canal.mediaserver.com.co/live/oracionconson.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 248.3,
-    "error": null
-  },
-  {
-    "name": "SPEEDVISION (1080p)",
-    "url": "https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 227.8,
-    "error": null
-  },
-  {
-    "name": "Surya Samachar (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 29.5,
-    "error": null
-  },
-  {
-    "name": "ABC KMGH-TV (720p)",
-    "url": "https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 323.6,
-    "error": null
-  },
-  {
-    "name": "Pasand TV (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 27.0,
+    "time_ms": 50.7,
     "error": null
   },
   {
@@ -1452,7 +1268,207 @@
     "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811",
     "ok": true,
     "status": 200,
-    "time_ms": 505.1,
+    "time_ms": 410.3,
+    "error": null
+  },
+  {
+    "name": "安顺新闻",
+    "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+    "ok": false,
+    "status": null,
+    "time_ms": 1629.0,
+    "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  {
+    "name": "渭源新闻",
+    "url": "http://play.kankanlive.com/live/1720408280309109.m3u8",
+    "ok": false,
+    "status": null,
+    "time_ms": 1711.6,
+    "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  {
+    "name": "Insync (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 47.1,
+    "error": null
+  },
+  {
+    "name": "CCTV-Health (1080p)",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+    "ok": true,
+    "status": 200,
+    "time_ms": 590.7,
+    "error": null
+  },
+  {
+    "name": "CBS KZTV (720p)",
+    "url": "https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 307.7,
+    "error": null
+  },
+  {
+    "name": "Telemundo Corpus Christi (720p)",
+    "url": "https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 306.0,
+    "error": null
+  },
+  {
+    "name": "ABC KMGH-TV (720p)",
+    "url": "https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 238.8,
+    "error": null
+  },
+  {
+    "name": "Kappa TV (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 62.2,
+    "error": null
+  },
+  {
+    "name": "Italiana (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 46.1,
+    "error": null
+  },
+  {
+    "name": "Joel Osteen Network (1080p)",
+    "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 187.2,
+    "error": null
+  },
+  {
+    "name": "KRT (1080p)",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 134.5,
+    "error": null
+  },
+  {
+    "name": "Canal Oracion Con Son (1080p)",
+    "url": "https://canal.mediaserver.com.co/live/oracionconson.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 218.3,
+    "error": null
+  },
+  {
+    "name": "Kalaignar TV (396p)",
+    "url": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 170.4,
+    "error": null
+  },
+  {
+    "name": "CCTV-4",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
+    "ok": true,
+    "status": 200,
+    "time_ms": 584.4,
+    "error": null
+  },
+  {
+    "name": "SPEEDVISION (1080p)",
+    "url": "https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 244.5,
+    "error": null
+  },
+  {
+    "name": "Jai Maharashtra (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 50.2,
+    "error": null
+  },
+  {
+    "name": "Equidia (1080p)",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 104.4,
+    "error": null
+  },
+  {
+    "name": "福建经济",
+    "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1088.5,
+    "error": null
+  },
+  {
+    "name": "Kalaignar Seithigal (576p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 60.3,
+    "error": null
+  },
+  {
+    "name": "LA7 HD (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 49.6,
+    "error": null
+  },
+  {
+    "name": "福建新闻",
+    "url": "http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 1100.1,
+    "error": null
+  },
+  {
+    "name": "America's Voice (720p)",
+    "url": "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 232.4,
+    "error": null
+  },
+  {
+    "name": "Surya Samachar (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 40.3,
+    "error": null
+  },
+  {
+    "name": "Sozcu TV (1080p)",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 96.0,
+    "error": null
+  },
+  {
+    "name": "Telecontacto",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 271.0,
     "error": null
   },
   {
@@ -1460,15 +1476,31 @@
     "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 28.3,
+    "time_ms": 52.0,
     "error": null
   },
   {
-    "name": "Tivibu Spor (1080p)",
-    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
+    "name": "张掖新闻综合",
+    "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
+    "ok": false,
+    "status": null,
+    "time_ms": 1960.9,
+    "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  {
+    "name": "Pasand TV (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 69.5,
+    "time_ms": 62.2,
+    "error": null
+  },
+  {
+    "name": "Swerve Combat (1080p)",
+    "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 148.5,
     "error": null
   },
   {
@@ -1476,15 +1508,15 @@
     "url": "http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 14.0,
+    "time_ms": 31.7,
     "error": null
   },
   {
-    "name": "BBC Drama US (1080p)",
-    "url": "https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8",
+    "name": "Tivibu Spor (1080p)",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 158.6,
+    "time_ms": 95.8,
     "error": null
   },
   {
@@ -1492,15 +1524,15 @@
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 25.9,
+    "time_ms": 53.5,
     "error": null
   },
   {
-    "name": "Pure Flix TV (1080p) [Geo-blocked]",
-    "url": "https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "Dhool TV (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 132.2,
+    "time_ms": 48.5,
     "error": null
   },
   {
@@ -1512,35 +1544,27 @@
     "error": null
   },
   {
-    "name": "Hell's Kitchen (1080p)",
-    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
+    "name": "BBC Drama US (1080p)",
+    "url": "https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 170.4,
+    "time_ms": 187.5,
     "error": null
   },
   {
-    "name": "Dhool TV (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8",
+    "name": "Pure Flix TV (1080p) [Geo-blocked]",
+    "url": "https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 25.2,
+    "time_ms": 141.3,
     "error": null
   },
   {
-    "name": "America's Voice (720p)",
-    "url": "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
+    "name": "DD Sports (1080p)",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 329.9,
-    "error": null
-  },
-  {
-    "name": "Telecontacto",
-    "url": "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 344.3,
+    "time_ms": 385.7,
     "error": null
   },
   {
@@ -1548,47 +1572,7 @@
     "url": "https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 227.1,
-    "error": null
-  },
-  {
-    "name": "NBC LX Home (1080p)",
-    "url": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 97.0,
-    "error": null
-  },
-  {
-    "name": "Reelz Famous & Infamous (1080p)",
-    "url": "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 367.1,
-    "error": null
-  },
-  {
-    "name": "La 2 (720p)",
-    "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 345.8,
-    "error": null
-  },
-  {
-    "name": "B15 Zacatecas (1080p)",
-    "url": "https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 340.5,
-    "error": null
-  },
-  {
-    "name": "India Voice (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.3,
+    "time_ms": 165.4,
     "error": null
   },
   {
@@ -1596,23 +1580,23 @@
     "url": "https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 154.2,
+    "time_ms": 121.2,
     "error": null
   },
   {
-    "name": "Nandighosha TV (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8",
+    "name": "World of Freesports (1080p)",
+    "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 26.0,
+    "time_ms": 146.4,
     "error": null
   },
   {
-    "name": "LRT Opus (1080p)",
-    "url": "https://stream-live.lrt.lt/opus/master.m3u8",
+    "name": "India Voice (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 233.2,
+    "time_ms": 46.6,
     "error": null
   },
   {
@@ -1620,23 +1604,15 @@
     "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 369.7,
+    "time_ms": 266.8,
     "error": null
   },
   {
-    "name": "Estrella TV (1080p)",
-    "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8",
+    "name": "Reelz Famous & Infamous (1080p)",
+    "url": "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 134.5,
-    "error": null
-  },
-  {
-    "name": "FloRacing (1080p)",
-    "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 137.3,
+    "time_ms": 347.5,
     "error": null
   },
   {
@@ -1644,55 +1620,31 @@
     "url": "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 258.5,
+    "time_ms": 178.6,
     "error": null
   },
   {
-    "name": "Estrella Games (1080p)",
-    "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+    "name": "B15 Zacatecas (1080p)",
+    "url": "https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 165.5,
+    "time_ms": 303.4,
     "error": null
   },
   {
-    "name": "AKC TV (1080p)",
-    "url": "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8",
+    "name": "Nandighosha TV (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 67.8,
+    "time_ms": 48.7,
     "error": null
   },
   {
-    "name": "TCM (United States) West (720p) [Geo-blocked]",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
+    "name": "NBC LX Home (1080p)",
+    "url": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 92.8,
-    "error": null
-  },
-  {
-    "name": "福建经济",
-    "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1531.2,
-    "error": null
-  },
-  {
-    "name": "BTV (Uganda) (480p)",
-    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 770.1,
-    "error": null
-  },
-  {
-    "name": "Deadly Women (1080p)",
-    "url": "https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 208.8,
+    "time_ms": 144.4,
     "error": null
   },
   {
@@ -1700,215 +1652,15 @@
     "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 763.3,
+    "time_ms": 759.1,
     "error": null
   },
   {
-    "name": "ABC KAAL (1080p)",
-    "url": "https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "BTV (Uganda) (480p)",
+    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 144.6,
-    "error": null
-  },
-  {
-    "name": "Love Thy Neighbor (1080p) [Geo-blocked]",
-    "url": "https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 124.9,
-    "error": null
-  },
-  {
-    "name": "Aspire TV Life (1080p)",
-    "url": "https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 260.6,
-    "error": null
-  },
-  {
-    "name": "NBC KOAA-TV (1080p)",
-    "url": "https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 165.9,
-    "error": null
-  },
-  {
-    "name": "Bark TV (1080p)",
-    "url": "https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 117.2,
-    "error": null
-  },
-  {
-    "name": "True Crime Network (1080p) [Geo-blocked]",
-    "url": "https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 123.8,
-    "error": null
-  },
-  {
-    "name": "bon appetit (1080p)",
-    "url": "https://bonappetit-samsung.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 170.0,
-    "error": null
-  },
-  {
-    "name": "Inter TV (Italy) (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 31.5,
-    "error": null
-  },
-  {
-    "name": "Pac-12 Insider (1080p)",
-    "url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 130.8,
-    "error": null
-  },
-  {
-    "name": "Charge! (1080p)",
-    "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 170.4,
-    "error": null
-  },
-  {
-    "name": "Entertainment Tonight (1080p)",
-    "url": "https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 124.1,
-    "error": null
-  },
-  {
-    "name": "三明新闻综合",
-    "url": "https://ls.qingting.fm/live/5022100/64k.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 2349.7,
-    "error": null
-  },
-  {
-    "name": "AfroLandTV (1080p)",
-    "url": "https://alt-al.otteravision.com/alt/al/al.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 190.4,
-    "error": null
-  },
-  {
-    "name": "Comedy Dynamics (1080p)",
-    "url": "https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 144.4,
-    "error": null
-  },
-  {
-    "name": "Santvani Channel (720p)",
-    "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 541.5,
-    "error": null
-  },
-  {
-    "name": "Hmong TV Network (720p)",
-    "url": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 194.2,
-    "error": null
-  },
-  {
-    "name": "Don't Tell The Bride (1080p)",
-    "url": "https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 233.5,
-    "error": null
-  },
-  {
-    "name": "Elevation Church Network (1080p)",
-    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 157.9,
-    "error": null
-  },
-  {
-    "name": "Sarv Dharm Sangam (576p)",
-    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.1,
-    "error": null
-  },
-  {
-    "name": "TGCom24 (720p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.5,
-    "error": null
-  },
-  {
-    "name": "ABC WDIO-DT (1080p)",
-    "url": "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 221.3,
-    "error": null
-  },
-  {
-    "name": "The Hill TV (1080p)",
-    "url": "https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 305.8,
-    "error": null
-  },
-  {
-    "name": "At Home with Family Handyman (720p)",
-    "url": "https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 238.7,
-    "error": null
-  },
-  {
-    "name": "Dove Channel (1080p)",
-    "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 168.8,
-    "error": null
-  },
-  {
-    "name": "Rainbow Ruby (720p)",
-    "url": "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 175.3,
-    "error": null
-  },
-  {
-    "name": "CBS KTVQ (1080p)",
-    "url": "https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 114.3,
+    "time_ms": 800.9,
     "error": null
   },
   {
@@ -1916,31 +1668,247 @@
     "url": "https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 426.0,
+    "time_ms": 143.2,
     "error": null
   },
   {
-    "name": "Circle (1080p)",
-    "url": "https://circle-roku.amagi.tv/playlist.m3u8",
+    "name": "Aspire TV Life (1080p)",
+    "url": "https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 125.1,
+    "time_ms": 184.1,
     "error": null
   },
   {
-    "name": "Rai Italia (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8",
+    "name": "FloRacing (1080p)",
+    "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 27.9,
+    "time_ms": 160.9,
     "error": null
   },
   {
-    "name": "ABC KIVI-TV (1080p)",
-    "url": "https://amg01438-amg01438c5-vizio-us-10929.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "Hell's Kitchen (1080p)",
+    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 273.0,
+    "time_ms": 344.4,
+    "error": null
+  },
+  {
+    "name": "AKC TV (1080p)",
+    "url": "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 122.8,
+    "error": null
+  },
+  {
+    "name": "Estrella TV (1080p)",
+    "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 185.3,
+    "error": null
+  },
+  {
+    "name": "ABC KAAL (1080p)",
+    "url": "https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 133.1,
+    "error": null
+  },
+  {
+    "name": "Deadly Women (1080p)",
+    "url": "https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 230.6,
+    "error": null
+  },
+  {
+    "name": "Love Thy Neighbor (1080p) [Geo-blocked]",
+    "url": "https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 163.9,
+    "error": null
+  },
+  {
+    "name": "NBC KOAA-TV (1080p)",
+    "url": "https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 200.4,
+    "error": null
+  },
+  {
+    "name": "Bark TV (1080p)",
+    "url": "https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 159.5,
+    "error": null
+  },
+  {
+    "name": "TCM (United States) West (720p) [Geo-blocked]",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 215.1,
+    "error": null
+  },
+  {
+    "name": "La 2 (720p)",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 492.8,
+    "error": null
+  },
+  {
+    "name": "The Hill TV (1080p)",
+    "url": "https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 185.9,
+    "error": null
+  },
+  {
+    "name": "True Crime Network (1080p) [Geo-blocked]",
+    "url": "https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 188.4,
+    "error": null
+  },
+  {
+    "name": "Don't Tell The Bride (1080p)",
+    "url": "https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 130.9,
+    "error": null
+  },
+  {
+    "name": "Estrella Games (1080p)",
+    "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 296.3,
+    "error": null
+  },
+  {
+    "name": "bon appetit (1080p)",
+    "url": "https://bonappetit-samsung.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 209.6,
+    "error": null
+  },
+  {
+    "name": "Charge! (1080p)",
+    "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 156.2,
+    "error": null
+  },
+  {
+    "name": "World Channel WGTV (1080p)",
+    "url": "https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 329.1,
+    "error": null
+  },
+  {
+    "name": "AfroLandTV (1080p)",
+    "url": "https://alt-al.otteravision.com/alt/al/al.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 120.4,
+    "error": null
+  },
+  {
+    "name": "LRT Opus (1080p)",
+    "url": "https://stream-live.lrt.lt/opus/master.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 424.6,
+    "error": null
+  },
+  {
+    "name": "Inter TV (Italy) (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 42.8,
+    "error": null
+  },
+  {
+    "name": "Elevation Church Network (1080p)",
+    "url": "https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 95.1,
+    "error": null
+  },
+  {
+    "name": "Pac-12 Insider (1080p)",
+    "url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 198.7,
+    "error": null
+  },
+  {
+    "name": "ABC WDIO-DT (1080p)",
+    "url": "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 155.1,
+    "error": null
+  },
+  {
+    "name": "WeatherSpy (United States) (720p)",
+    "url": "https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 223.4,
+    "error": null
+  },
+  {
+    "name": "Hmong TV Network (720p)",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 207.8,
+    "error": null
+  },
+  {
+    "name": "Sarv Dharm Sangam (576p)",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 50.1,
+    "error": null
+  },
+  {
+    "name": "TGCom24 (720p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 49.7,
+    "error": null
+  },
+  {
+    "name": "Comedy Dynamics (1080p)",
+    "url": "https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 185.3,
     "error": null
   },
   {
@@ -1948,63 +1916,55 @@
     "url": "https://cdn.qd.je/163189/chu",
     "ok": true,
     "status": 200,
-    "time_ms": 352.7,
+    "time_ms": 292.4,
     "error": null
   },
   {
-    "name": "History Hit (1080p)",
-    "url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
+    "name": "Santvani Channel (720p)",
+    "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 122.6,
+    "time_ms": 602.0,
     "error": null
   },
   {
-    "name": "BBC Home & Garden (1080p)",
-    "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8",
+    "name": "Rainbow Ruby (720p)",
+    "url": "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 144.8,
+    "time_ms": 182.3,
     "error": null
   },
   {
-    "name": "RetroCrush (1080p)",
-    "url": "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8",
+    "name": "Unsolved Mysteries (720p)",
+    "url": "https://d31z96rdrmwfsp.cloudfront.net/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 176.2,
+    "time_ms": 266.1,
     "error": null
   },
   {
-    "name": "NHRA TV (1080p)",
-    "url": "https://d265y4sk8257lt.cloudfront.net/nh.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 97.1,
-    "error": null
-  },
-  {
-    "name": "ABC KERO-TV (1080p)",
-    "url": "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "Circle (1080p)",
+    "url": "https://circle-roku.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
     "time_ms": 183.5,
     "error": null
   },
   {
-    "name": "Fox (United States) KTTV (1080p)",
-    "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
+    "name": "ABC KIVI-TV (1080p)",
+    "url": "https://amg01438-amg01438c5-vizio-us-10929.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 292.7,
+    "time_ms": 209.8,
     "error": null
   },
   {
-    "name": "ABC WTXL-TV (1080p)",
-    "url": "https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "At Home with Family Handyman (720p)",
+    "url": "https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 161.4,
+    "time_ms": 252.6,
     "error": null
   },
   {
@@ -2012,127 +1972,23 @@
     "url": "https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 292.7,
+    "time_ms": 207.9,
     "error": null
   },
   {
-    "name": "Fox (United States) WTTG (1080p)",
-    "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
+    "name": "Unitel (Bolivia) Tarija (1080p)",
+    "url": "https://edge.enhdtv.com/global/index.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 353.9,
+    "time_ms": 125.3,
     "error": null
   },
   {
-    "name": "AFV (1080p)",
-    "url": "https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8",
+    "name": "CBS KTVQ (1080p)",
+    "url": "https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 71.6,
-    "error": null
-  },
-  {
-    "name": "Ryan and Friends (1080p)",
-    "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 123.4,
-    "error": null
-  },
-  {
-    "name": "FloHockey (1080p)",
-    "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 187.6,
-    "error": null
-  },
-  {
-    "name": "CCTV-1",
-    "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 1282.1,
-    "error": null
-  },
-  {
-    "name": "Al Shallal TV (1080p)",
-    "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 139.7,
-    "error": null
-  },
-  {
-    "name": "Fox (United States) KCPQ (1080p)",
-    "url": "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 272.3,
-    "error": null
-  },
-  {
-    "name": "JEMR TV (1080p) [Geo-blocked]",
-    "url": "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 271.1,
-    "error": null
-  },
-  {
-    "name": "ABC WMAR-TV (1080p)",
-    "url": "https://amg01438-amg01438c22-vizio-us-10908.playouts.now.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 177.1,
-    "error": null
-  },
-  {
-    "name": "La 1 Catalunya (720p) [Geo-blocked]",
-    "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 337.9,
-    "error": null
-  },
-  {
-    "name": "Localish (1080p)",
-    "url": "https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 189.7,
-    "error": null
-  },
-  {
-    "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-    "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 161.2,
-    "error": null
-  },
-  {
-    "name": "Nosey (1080p)",
-    "url": "https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 97.7,
-    "error": null
-  },
-  {
-    "name": "L!ke (1080p)",
-    "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 285.8,
-    "error": null
-  },
-  {
-    "name": "Esport3 Originals (1080p) [Not 24/7]",
-    "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 124.3,
+    "time_ms": 213.3,
     "error": null
   },
   {
@@ -2140,47 +1996,15 @@
     "url": "http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 206.6,
+    "time_ms": 156.1,
     "error": null
   },
   {
-    "name": "CSat TV (1080p) [Not 24/7]",
-    "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8",
+    "name": "ABC KERO-TV (1080p)",
+    "url": "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 178.7,
-    "error": null
-  },
-  {
-    "name": "Star Vijay UK (396p)",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 44.5,
-    "error": null
-  },
-  {
-    "name": "Colors MENA HD (720p)",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 29.6,
-    "error": null
-  },
-  {
-    "name": "Colors Tamil HD (720p)",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 63.1,
-    "error": null
-  },
-  {
-    "name": "Colors Marathi HD (720p)",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 26.7,
+    "time_ms": 186.7,
     "error": null
   },
   {
@@ -2188,63 +2012,55 @@
     "url": "http://66.242.170.53/hls/live/temp/index.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 133.8,
+    "time_ms": 101.7,
     "error": null
   },
   {
-    "name": "Colors Kannada HD (1080i)",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8",
+    "name": "Entertainment Tonight (1080p)",
+    "url": "https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 29.1,
+    "time_ms": 341.9,
     "error": null
   },
   {
-    "name": "Mediaset Italia USA (1080p)",
-    "url": "https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8",
+    "name": "BBC Home & Garden (1080p)",
+    "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 26.5,
+    "time_ms": 222.6,
     "error": null
   },
   {
-    "name": "Star Bharat (576p)",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8",
+    "name": "Star Vijay UK (396p)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 34.6,
+    "time_ms": 48.2,
     "error": null
   },
   {
-    "name": "Codigo TV (1080p) [Not 24/7]",
-    "url": "https://edge.essastream.com/codigotv/playlist.m3u8",
+    "name": "CSat TV (1080p) [Not 24/7]",
+    "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 209.8,
+    "time_ms": 191.6,
     "error": null
   },
   {
-    "name": "Telecanal 28 (1080p) [Not 24/7]",
-    "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
+    "name": "Colors Tamil HD (720p)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 219.1,
+    "time_ms": 91.7,
     "error": null
   },
   {
-    "name": "TeleCibaoHD (720p) [Not 24/7]",
-    "url": "https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8",
+    "name": "Fox (United States) WTTG (1080p)",
+    "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 210.1,
-    "error": null
-  },
-  {
-    "name": "Colors (576p)",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 75.3,
+    "time_ms": 381.7,
     "error": null
   },
   {
@@ -2252,87 +2068,103 @@
     "url": "https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 185.2,
+    "time_ms": 159.2,
     "error": null
   },
   {
-    "name": "CETV-3",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+    "name": "Zee Bangla HD (720p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 119.7,
+    "time_ms": 43.2,
     "error": null
   },
   {
-    "name": "Frequence Novelas (1080p)",
-    "url": "https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
+    "name": "TeleCibaoHD (720p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 163.9,
+    "time_ms": 198.7,
     "error": null
   },
   {
-    "name": "ABC WSB-TV (1080p) [Geo-blocked]",
-    "url": "https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8",
+    "name": "Codigo TV (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/codigotv/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 420.6,
+    "time_ms": 208.4,
     "error": null
   },
   {
-    "name": "ETV Plus (396p)",
-    "url": "https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "name": "Telecanal 28 (1080p) [Not 24/7]",
+    "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 213.1,
+    "time_ms": 220.2,
     "error": null
   },
   {
-    "name": "El 33 Originals (1080p) [Not 24/7]",
-    "url": "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+    "name": "Dove Channel (1080p)",
+    "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 335.1,
+    "time_ms": 393.1,
     "error": null
   },
   {
-    "name": "SIPSE TVCUN 8.1 (1080p) [Not 24/7]",
-    "url": "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8",
+    "name": "Colors MENA HD (720p)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 367.1,
+    "time_ms": 51.9,
     "error": null
   },
   {
-    "name": "JPD TV [Not 24/7]",
-    "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
+    "name": "Zee Marathi HD (720p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 383.7,
+    "time_ms": 94.6,
     "error": null
   },
   {
-    "name": "Daystar TV WSLF-LD (720p)",
-    "url": "https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8",
+    "name": "Colors Marathi HD (720p)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 328.8,
+    "time_ms": 45.7,
     "error": null
   },
   {
-    "name": "长沙新闻综合",
-    "url": "http://ls.qingting.fm/live/4877.m3u8",
+    "name": "Colors Kannada HD (1080i)",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 3555.1,
+    "time_ms": 51.7,
     "error": null
   },
   {
-    "name": "嵊州新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+    "name": "Fox (United States) KTTV (1080p)",
+    "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 4458.9,
+    "time_ms": 436.0,
+    "error": null
+  },
+  {
+    "name": "Nosey (1080p)",
+    "url": "https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 224.9,
+    "error": null
+  },
+  {
+    "name": "Star Bharat (576p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 54.4,
     "error": null
   },
   {
@@ -2340,31 +2172,7 @@
     "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
     "ok": true,
     "status": 200,
-    "time_ms": 4517.1,
-    "error": null
-  },
-  {
-    "name": "文成新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 4547.4,
-    "error": null
-  },
-  {
-    "name": "武义新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-    "ok": true,
-    "status": 200,
-    "time_ms": 4590.0,
-    "error": null
-  },
-  {
-    "name": "云和新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
-    "ok": true,
-    "status": 200,
-    "time_ms": 4529.9,
+    "time_ms": 2330.4,
     "error": null
   },
   {
@@ -2372,23 +2180,31 @@
     "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=",
     "ok": true,
     "status": 200,
-    "time_ms": 5286.9,
+    "time_ms": 2248.4,
     "error": null
   },
   {
-    "name": "上虞新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+    "name": "SIPSE TVCUN 8.1 (1080p) [Not 24/7]",
+    "url": "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 5605.9,
+    "time_ms": 248.2,
     "error": null
   },
   {
-    "name": "兰溪新闻综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+    "name": "文成新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
     "ok": true,
     "status": 200,
-    "time_ms": 5473.6,
+    "time_ms": 2311.6,
+    "error": null
+  },
+  {
+    "name": "JPD TV [Not 24/7]",
+    "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 278.7,
     "error": null
   },
   {
@@ -2396,7 +2212,191 @@
     "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
     "ok": true,
     "status": 200,
-    "time_ms": 6640.2,
+    "time_ms": 2308.4,
+    "error": null
+  },
+  {
+    "name": "上虞新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+    "ok": true,
+    "status": 200,
+    "time_ms": 2467.9,
+    "error": null
+  },
+  {
+    "name": "Zee Bihar Jharkhand (720p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 167.5,
+    "error": null
+  },
+  {
+    "name": "Mediaset Italia USA (1080p)",
+    "url": "https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 49.3,
+    "error": null
+  },
+  {
+    "name": "嵊州新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 2283.8,
+    "error": null
+  },
+  {
+    "name": "武义新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 2480.8,
+    "error": null
+  },
+  {
+    "name": "V+ TVI (720p)",
+    "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 68.3,
+    "error": null
+  },
+  {
+    "name": "Zee Telugu HD (576p)",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 126.3,
+    "error": null
+  },
+  {
+    "name": "La 1 Catalunya (720p) [Geo-blocked]",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 497.7,
+    "error": null
+  },
+  {
+    "name": "兰溪新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 2253.6,
+    "error": null
+  },
+  {
+    "name": "ETV Plus (396p)",
+    "url": "https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "ok": true,
+    "status": 200,
+    "time_ms": 196.8,
+    "error": null
+  },
+  {
+    "name": "Utsav Bharat (720p)",
+    "url": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "ok": true,
+    "status": 200,
+    "time_ms": 138.4,
+    "error": null
+  },
+  {
+    "name": "Daystar TV WSLF-LD (720p)",
+    "url": "https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 219.5,
+    "error": null
+  },
+  {
+    "name": "云和新闻综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
+    "ok": true,
+    "status": 200,
+    "time_ms": 2378.1,
+    "error": null
+  },
+  {
+    "name": "Univision West (1080p) [Geo-blocked]",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 185.5,
+    "error": null
+  },
+  {
+    "name": "Univision KMEX-DT (1080p) [Geo-blocked]",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 214.2,
+    "error": null
+  },
+  {
+    "name": "Univision (1080p) [Geo-blocked]",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 186.2,
+    "error": null
+  },
+  {
+    "name": "RetroCrush (1080p)",
+    "url": "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 573.7,
+    "error": null
+  },
+  {
+    "name": "UniMas WXTV-DT (1080p)",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 217.4,
+    "error": null
+  },
+  {
+    "name": "UniMas WFUT-DT (720p) [Geo-blocked]",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 183.8,
+    "error": null
+  },
+  {
+    "name": "Esport3 Originals (1080p) [Not 24/7]",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 472.1,
+    "error": null
+  },
+  {
+    "name": "El 33 Originals (1080p) [Not 24/7]",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 489.1,
+    "error": null
+  },
+  {
+    "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+    "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+    "ok": true,
+    "status": 200,
+    "time_ms": 666.1,
+    "error": null
+  },
+  {
+    "name": "CETV-3",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+    "ok": true,
+    "status": 200,
+    "time_ms": 576.1,
     "error": null
   }
 ]
