@@ -3108,11 +3108,11 @@ http://cdn.jdshipin.com:8880/huya.php?id=23824164
 #EXTINF:-1 tvg-name="射雕英雄传" group-title="其他",射雕英雄传
 https://live.ottiptv.cc/huya/23824164
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179839974.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179844661.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179839975.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179844662.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179839976.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179844663.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="00s Replay" group-title="其他",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 tvg-name="1+1 International HD (720p)" group-title="其他",1+1 International HD (720p)
@@ -4159,8 +4159,6 @@ https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-name="Al-Souriya TV (1080p)" group-title="其他",Al-Souriya TV (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-#EXTINF:-1 tvg-name="Al-Zahra TV Turkic (720p)" group-title="其他",Al-Zahra TV Turkic (720p)
-https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Ala-Too 24 (480p) [Not 24/7]" group-title="其他",Ala-Too 24 (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
 #EXTINF:-1 tvg-name="Alabbassia TV (1080p)" group-title="其他",Alabbassia TV (1080p)
@@ -4511,6 +4509,10 @@ http://213.91.179.28:8000/play/a05r
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="Animal Planet (Hungary)" group-title="其他",Animal Planet (Hungary)
 http://88.212.7.14/live/animal_hun/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet (India) (576p)" group-title="其他",Animal Planet (India) (576p)
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet (India) HD (1080p)" group-title="其他",Animal Planet (India) HD (1080p)
+http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet (United Kingdom) (720p)" group-title="其他",Animal Planet (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet (United States) (720p)" group-title="其他",Animal Planet (United States) (720p)
@@ -7049,8 +7051,8 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5
 https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
 #EXTINF:-1 tvg-name="CBC Television CBNT-DT (720p) [Geo-blocked]" group-title="其他",CBC Television CBNT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
-#EXTINF:-1 tvg-name="CBC Television CBOT-DT (720p) [Geo-blocked]" group-title="其他",CBC Television CBOT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+#EXTINF:-1 tvg-name="CBC Television CBOT-DT" group-title="其他",CBC Television CBOT-DT
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 tvg-name="CBC Television CBRT-DT (720p) [Geo-blocked]" group-title="其他",CBC Television CBRT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
 #EXTINF:-1 tvg-name="CBC Television CBUT-DT (720p) [Geo-blocked]" group-title="其他",CBC Television CBUT-DT (720p) [Geo-blocked]
@@ -7711,6 +7713,8 @@ https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 tvg-name="CityTV 20 Santa Monica (360p) [Not 24/7]" group-title="其他",CityTV 20 Santa Monica (360p) [Not 24/7]
 https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/santamonica/G0039_002/playlist.m3u8
+#EXTINF:-1 tvg-name="Citytv" group-title="其他",Citytv
+http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 tvg-name="Citytv Bogota (1080p)" group-title="其他",Citytv Bogota (1080p)
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 #EXTINF:-1 tvg-name="CityTV Lakewood (720p)" group-title="其他",CityTV Lakewood (720p)
@@ -7959,8 +7963,8 @@ https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="COM Brasil (720p)" group-title="其他",COM Brasil (720p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
-#EXTINF:-1 tvg-name="Combate (720p)" group-title="其他",Combate (720p)
-http://143.14.134.107/167/index.m3u8
+#EXTINF:-1 tvg-name="Combate (1080p)" group-title="其他",Combate (1080p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 #EXTINF:-1 tvg-name="Comedia a lo bestia de Pluto TV" group-title="其他",Comedia a lo bestia de Pluto TV
 https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
 #EXTINF:-1 tvg-name="Comedy Central (France) (720p)" group-title="其他",Comedy Central (France) (720p)
@@ -8749,6 +8753,8 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-name="Discovery Home & Health Latin America South" group-title="其他",Discovery Home & Health Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids (576p)" group-title="其他",Discovery Kids (576p)
+http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America (1080p)" group-title="其他",Discovery Kids Latin America (1080p)
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Brazil (720p)" group-title="其他",Discovery Kids Latin America Brazil (720p)
@@ -8757,12 +8763,16 @@ https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia (1080p)" group-title="其他",Discovery Kids Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Science (1080p)" group-title="其他",Discovery Science (1080p)
+#EXTINF:-1 tvg-name="Discovery Science (India) (576p)" group-title="其他",Discovery Science (India) (576p)
+http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Science (United States) (1080p)" group-title="其他",Discovery Science (United States) (1080p)
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Science Latin America (720p)" group-title="其他",Discovery Science Latin America (720p)
 http://45.171.64.30:6060/play/a007/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Theater Latin America (1080p)" group-title="其他",Discovery Theater Latin America (1080p)
 http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo (India) (576p)" group-title="其他",Discovery Turbo (India) (576p)
+http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo (Italy) (1080p)" group-title="其他",Discovery Turbo (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo (United States) (720p)" group-title="其他",Discovery Turbo (United States) (720p)
@@ -11695,18 +11705,10 @@ https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 #EXTINF:-1 tvg-name="Imai TV (576i)" group-title="其他",Imai TV (576i)
 https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
-#EXTINF:-1 tvg-name="Imam Hussein TV 2 (1080p)" group-title="其他",Imam Hussein TV 2 (1080p)
-http://ar.imamhossaintv.com/live/ih2.m3u8
-#EXTINF:-1 tvg-name="Imam Hussein TV 3 (1080p)" group-title="其他",Imam Hussein TV 3 (1080p)
-http://en.imamhossaintv.com/live/ih3.m3u8
-#EXTINF:-1 tvg-name="Imam Hussein TV 4 (1080p)" group-title="其他",Imam Hussein TV 4 (1080p)
-http://ur.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein TV 5 (720p)" group-title="其他",Imam Hussein TV 5 (720p)
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein TV 6 (1080p)" group-title="其他",Imam Hussein TV 6 (1080p)
 http://live.imamhossaintv.com/live/ih6.m3u8
-#EXTINF:-1 tvg-name="IMAMHUSSEINTV1 (1080p)" group-title="其他",IMAMHUSSEINTV1 (1080p)
-http://fa.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-name="Iman TV (480p)" group-title="其他",Iman TV (480p)
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
 #EXTINF:-1 tvg-name="Imas TV Ciudad Real (1080p) [Not 24/7]" group-title="其他",Imas TV Ciudad Real (1080p) [Not 24/7]
@@ -11879,6 +11881,10 @@ https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="Investigation Discovery (Hungary)" group-title="其他",Investigation Discovery (Hungary)
 http://88.212.7.14/live/id_hun/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery (India) (576p)" group-title="其他",Investigation Discovery (India) (576p)
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery (India) HD (1080p)" group-title="其他",Investigation Discovery (India) HD (1080p)
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-name="Investigation Discovery (United States) (1080p) [Geo-blocked]" group-title="其他",Investigation Discovery (United States) (1080p) [Geo-blocked]
 http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 tvg-name="Investigation Discovery Latin America (1080p)" group-title="其他",Investigation Discovery Latin America (1080p)
@@ -12301,6 +12307,8 @@ http://103.154.3.101:5001/live/961.m3u8
 http://103.154.3.101:5001/live/959.m3u8
 #EXTINF:-1 tvg-name="Just for Laughs Gags (1080p)" group-title="其他",Just for Laughs Gags (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
+#EXTINF:-1 tvg-name="JustGospel TV (720p)" group-title="其他",JustGospel TV (720p)
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Justice Central.TV (720p)" group-title="其他",Justice Central.TV (720p)
 https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Justicia TV (Mexico) (720p)" group-title="其他",Justicia TV (Mexico) (720p)
@@ -24857,7 +24865,7 @@ https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:-1 tvg-name="World Channel (1080p)" group-title="其他",World Channel (1080p)
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-name="World Channel KOCE-TV" group-title="其他",World Channel KOCE-TV
+#EXTINF:-1 tvg-name="World Channel KOCE-TV (720p)" group-title="其他",World Channel KOCE-TV (720p)
 https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1 tvg-name="World Channel WGTV (1080p)" group-title="其他",World Channel WGTV (1080p)
 https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
