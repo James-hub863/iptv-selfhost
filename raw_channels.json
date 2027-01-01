@@ -10882,21 +10882,21 @@
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179871223.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179875049.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179871224.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179875050.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179871225.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179875051.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "00s Replay",
@@ -12584,13 +12584,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
-  },
-  {
-    "name": "ABC (720p) [Not 24/7]",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8"
   },
   {
     "name": "ABC KAAL (1080p)",
@@ -21481,13 +21474,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
-  },
-  {
-    "name": "BS TV (1080p) [Not 24/7]",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8"
   },
   {
     "name": "BST (1080p)",
@@ -45269,6 +45255,13 @@
     "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
   },
   {
+    "name": "Kurdistan TV (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8"
+  },
+  {
     "name": "Kurdsat (1080p)",
     "logo": "",
     "group": "其他",
@@ -55279,11 +55272,11 @@
     "url": "http://176.61.157.250/NovaTV/index.m3u8"
   },
   {
-    "name": "Nova TV Brasov (576p) [Not 24/7]",
+    "name": "Nova TV Brasov (576p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://novapress.ro:2022/live/nova/playlist.m3u8"
+    "url": "https://xpander.ro:2026/live/nova/playlist.m3u8"
   },
   {
     "name": "Nove (1080p)",
@@ -64715,6 +64708,13 @@
     "url": "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8"
   },
   {
+    "name": "RAINPORT (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://r7ai.xyz/rainport/live.m3u8"
+  },
+  {
     "name": "Raizal TV (1080p)",
     "logo": "",
     "group": "其他",
@@ -67625,6 +67625,41 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8"
+  },
+  {
+    "name": "RTVE Cocina (1080p) [Geo-blocked]",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8"
+  },
+  {
+    "name": "RTVE La Moderna (1080p) [Geo-blocked]",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8"
+  },
+  {
+    "name": "RTVE La Promesa (1080p) [Geo-blocked]",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8"
+  },
+  {
+    "name": "RTVE Saber y Ganar (1080p) [Geo-blocked]",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8"
+  },
+  {
+    "name": "RTVE Somos Cine (1080p) [Geo-blocked]",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8"
   },
   {
     "name": "RTVi (576p)",
@@ -78106,11 +78141,11 @@
     "url": "http://45.153.24.78/TNT/index.m3u8"
   },
   {
-    "name": "TNT (United States) (720p) [Geo-blocked]",
+    "name": "TNT (United States) (480i)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://212.5.144.156/tnt/index.m3u8"
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8"
   },
   {
     "name": "TNT (United States) West (720p) [Geo-blocked]",
@@ -87458,13 +87493,6 @@
     "url": "http://79.120.178.90:1935/williams/williamstv/playlist.m3u8"
   },
   {
-    "name": "Willow (720p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8"
-  },
-  {
     "name": "Willow Sports (1080p)",
     "logo": "",
     "group": "其他",
@@ -88807,6 +88835,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://88.212.7.14/live/zenebutik/index.m3u8"
+  },
+  {
+    "name": "Zenith (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://live.azenagroup.com/zenith/index.ll.m3u8"
   },
   {
     "name": "ZenLIFE by Stingray (1080p)",
