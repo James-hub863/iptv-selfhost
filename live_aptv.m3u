@@ -49,10 +49,10 @@ http://198.204.228.26/live/sdwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="" group-title="卫视频道·山西",山西卫视
 http://107.150.60.122/live/sxwshd.m3u8
 # ---- 广东 (7) ----
-#EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="" group-title="卫视频道·广东",广东珠江
-http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广东民生" tvg-logo="" group-title="卫视频道·广东",广东民生
 http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="" group-title="卫视频道·广东",广东珠江
+http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广东体育" tvg-logo="" group-title="卫视频道·广东",广东体育
 http://cdn2.163189.xyz/live/gdty/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="" group-title="卫视频道·广东",大湾区卫视
@@ -64,10 +64,10 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 #EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="" group-title="卫视频道·广东",广东新闻
 http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 # ---- 广西 (3) ----
-#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="" group-title="卫视频道·广西",广西卫视
-http://198.204.228.26/live/gxwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="" group-title="卫视频道·广西",广西国际
 http://107.150.60.122/live/gxgj.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="" group-title="卫视频道·广西",广西卫视
+http://198.204.228.26/live/gxwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="" group-title="卫视频道·广西",广西新闻
 http://192.151.150.154/live/gxxw.m3u8
 # ---- 新疆 (1) ----
@@ -168,7 +168,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 #EXTINF:-1 tvg-id="" tvg-name="黑龙江卫视" tvg-logo="" group-title="卫视频道·黑龙江",黑龙江卫视
 http://107.150.60.122/live/hljwshd.m3u8
 # --- 地方台 ---
-# ---- 其他 (7) ----
+# ---- 其他 (8) ----
 #EXTINF:-1 tvg-id="" tvg-name="精品体育" tvg-logo="" group-title="地方台",精品体育
 https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="无线新闻" tvg-logo="" group-title="地方台",无线新闻
@@ -183,6 +183,8 @@ https://ls.qingting.fm/live/21303/64k.m3u8
 http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-id="" tvg-name="六安新闻综合" tvg-logo="" group-title="地方台",六安新闻综合
 http://ls.qingting.fm/live/267.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="沭阳综合" tvg-logo="" group-title="地方台",沭阳综合
+http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8
 # ---- 四川 (8) ----
 #EXTINF:-1 tvg-id="" tvg-name="渭源新闻" tvg-logo="" group-title="地方台·四川",渭源新闻
 http://play.kankanlive.com/live/1720408280309109.m3u8
@@ -200,23 +202,27 @@ http://139.203.180.9:90/live/zhxw.m3u8
 http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-id="" tvg-name="太谷新闻综合" tvg-logo="" group-title="地方台·四川",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
-# ---- 江苏 (3) ----
+# ---- 江苏 (5) ----
 #EXTINF:-1 tvg-id="" tvg-name="苏州社会经济" tvg-logo="" group-title="地方台·江苏",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="" group-title="地方台·江苏",南京新闻综合
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="灌阳新闻综合" tvg-logo="" group-title="地方台·江苏",灌阳新闻综合
 https://ls.qingting.fm/live/5043/64k.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="涟水综合" tvg-logo="" group-title="地方台·江苏",涟水综合
+http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="涟水电视台综合" tvg-logo="" group-title="地方台·江苏",涟水电视台综合
+http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd
 # ---- 河北 (2) ----
 #EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="" group-title="地方台·河北",滦平新闻
 http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="清河经济综艺" tvg-logo="" group-title="地方台·河北",清河经济综艺
 https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 # ---- 浙江 (10) ----
-#EXTINF:-1 tvg-id="" tvg-name="余姚新闻综合" tvg-logo="" group-title="地方台·浙江",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="开化新闻综合" tvg-logo="" group-title="地方台·浙江",开化新闻综合
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="余姚新闻综合" tvg-logo="" group-title="地方台·浙江",余姚新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="上虞新闻综合" tvg-logo="" group-title="地方台·浙江",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="" tvg-name="中国蓝新闻" tvg-logo="" group-title="地方台·浙江",中国蓝新闻
@@ -254,15 +260,17 @@ http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
 https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8
 # ===== 国外频道 =====
 # --- 新闻频道 ---
-# ---- 其他境外源 (15) ----
-#EXTINF:-1 tvg-id="" tvg-name="Kashish News (576p)" tvg-logo="" group-title="新闻频道",Kashish News (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
+# ---- 其他境外源 (16) ----
 #EXTINF:-1 tvg-id="" tvg-name="Rai News 24 HD (1080p)" tvg-logo="" group-title="新闻频道",Rai News 24 HD (1080p)
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kashish News (576p)" tvg-logo="" group-title="新闻频道",Kashish News (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNEWS PRIME (1080p)" tvg-logo="" group-title="新闻频道",CNEWS PRIME (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CBS News Sacramento (720p)" tvg-logo="" group-title="新闻频道",CBS News Sacramento (720p)
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News Arabia Vertical (1080p)" tvg-logo="" group-title="新闻频道",Sky News Arabia Vertical (1080p)
+https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Big TV 24x7 (1080p)" tvg-logo="" group-title="新闻频道",Big TV 24x7 (1080p)
 https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="News12+ Long Island (1080p) [Geo-blocked]" tvg-logo="" group-title="新闻频道",News12+ Long Island (1080p) [Geo-blocked]
@@ -273,10 +281,10 @@ https://stream.ottlive.co.in/newsleader/index.m3u8
 https://stream.ottlive.co.in/newsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="News 24 (India) (720p)" tvg-logo="" group-title="新闻频道",News 24 (India) (720p)
 https://stream.ottlive.co.in/news24/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="News 1st (576p)" tvg-logo="" group-title="新闻频道",News 1st (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="A News (1080p)" tvg-logo="" group-title="新闻频道",A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="News 1st (576p)" tvg-logo="" group-title="新闻频道",News 1st (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNews (1080p)" tvg-logo="" group-title="新闻频道",CNews (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Argus News (576p)" tvg-logo="" group-title="新闻频道",Argus News (576p)
@@ -286,28 +294,19 @@ https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CAN TV27 (1080p)" tvg-logo="" group-title="新闻频道",CAN TV27 (1080p)
 https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
 # ---- 北欧 (1) ----
-#EXTINF:-1 tvg-id="" tvg-name="TVCARiB Latino (720p) [Not 24/7]" tvg-logo="" group-title="新闻频道·北欧",TVCARiB Latino (720p) [Not 24/7]
-https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8
-# ---- 拉美 (4) ----
-#EXTINF:-1 tvg-id="" tvg-name="TV Estrella (720p)" tvg-logo="" group-title="新闻频道·拉美",TV Estrella (720p)
-https://s.emisoras.tv:8081/tve/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TVN (Chile) (1080p)" tvg-logo="" group-title="新闻频道·拉美",TVN (Chile) (1080p)
-http://15.204.246.24:8080/TVNHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Curuca (360p)" tvg-logo="" group-title="新闻频道·拉美",TV Curuca (360p)
-https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News Arabia Vertical SD (1280p) [Not 24/7]" tvg-logo="" group-title="新闻频道·北欧",Sky News Arabia Vertical SD (1280p) [Not 24/7]
+https://stream.skynewsarabia.com/vertical/vertical.m3u8
+# ---- 拉美 (3) ----
 #EXTINF:-1 tvg-id="" tvg-name="Televisora de Oriente (406p)" tvg-logo="" group-title="新闻频道·拉美",Televisora de Oriente (406p)
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Estrella (720p)" tvg-logo="" group-title="新闻频道·拉美",TV Estrella (720p)
+https://s.emisoras.tv:8081/tve/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Curuca (360p)" tvg-logo="" group-title="新闻频道·拉美",TV Curuca (360p)
+https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 # --- 电影频道 ---
 # ---- 其他境外源 (1) ----
 #EXTINF:-1 tvg-id="" tvg-name="bTV Cinema" tvg-logo="" group-title="电影频道",bTV Cinema
 http://213.91.179.28:8000/play/a04i
-# ---- 印度 (3) ----
-#EXTINF:-1 tvg-id="" tvg-name="Sony Movies Latin America (720p)" tvg-logo="" group-title="电影频道·印度",Sony Movies Latin America (720p)
-http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sony Channel Andes (1080p)" tvg-logo="" group-title="电影频道·印度",Sony Channel Andes (1080p)
-http://15.204.246.24:8080/SonyHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sony Entertainment Television HD (1080p)" tvg-logo="" group-title="电影频道·印度",Sony Entertainment Television HD (1080p)
-http://38.96.178.205/SONYHD/index.m3u8
 # --- 儿童频道 ---
 # ---- 其他境外源 (3) ----
 #EXTINF:-1 tvg-id="" tvg-name="PBS Kids Pacific (1080p)" tvg-logo="" group-title="儿童频道",PBS Kids Pacific (1080p)
@@ -316,29 +315,26 @@ https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PBS Kids Mountain (1080p)" tvg-logo="" group-title="儿童频道",PBS Kids Mountain (1080p)
 https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
-# ---- 北欧 (1) ----
-#EXTINF:-1 tvg-id="" tvg-name="TVCARiB Kids & Teens (720p) [Not 24/7]" tvg-logo="" group-title="儿童频道·北欧",TVCARiB Kids & Teens (720p) [Not 24/7]
-https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 # --- 娱乐频道 ---
-# ---- 其他境外源 (132) ----
+# ---- 其他境外源 (128) ----
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-9 (576i)" tvg-logo="" group-title="娱乐频道",CCTV-9 (576i)
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-16 HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-16 HD (1080p)
 http://74.91.26.218:82/live/cctv16hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-1 HD (1080p)
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-15" tvg-logo="" group-title="娱乐频道",CCTV-15
-http://74.91.26.218:82/live/cctv15hd.m3u8
+http://198.204.228.26/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-12" tvg-logo="" group-title="娱乐频道",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-11" tvg-logo="" group-title="娱乐频道",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8" tvg-logo="" group-title="娱乐频道",CCTV-8
 http://69.30.245.50/live/cctv8.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-17" tvg-logo="" group-title="娱乐频道",CCTV-17
-http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-1 HD (1080p)
+http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-6" tvg-logo="" group-title="娱乐频道",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-17" tvg-logo="" group-title="娱乐频道",CCTV-17
+http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MBTV (720p)" tvg-logo="" group-title="娱乐频道",MBTV (720p)
 https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14" tvg-logo="" group-title="娱乐频道",CCTV-14
@@ -351,16 +347,18 @@ http://74.91.26.218:82/live/cctv9hd.m3u8
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5" tvg-logo="" group-title="娱乐频道",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-4K HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-4K HD (1080p)
-http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-10" tvg-logo="" group-title="娱乐频道",CCTV-10
 http://204.12.221.218:8181/3m1080p/cctv10.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4K HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-4K HD (1080p)
+http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8K HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-8K HD (1080p)
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-16" tvg-logo="" group-title="娱乐频道",CCTV-16
 http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5+" tvg-logo="" group-title="娱乐频道",CCTV-5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="" tvg-name="WBTV 64.1 (720p)" tvg-logo="" group-title="娱乐频道",WBTV 64.1 (720p)
+https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-2 (720p)" tvg-logo="" group-title="娱乐频道",CCTV-2 (720p)
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-4" tvg-logo="" group-title="娱乐频道",CCTV-4
@@ -371,10 +369,6 @@ http://74.91.26.218:82/live/cctv3hd.m3u8
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-2" tvg-logo="" group-title="娱乐频道",CCTV-2
 http://107.150.60.122/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Red CCTV (480p)" tvg-logo="" group-title="娱乐频道",Red CCTV (480p)
-https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="WBTV 64.1 (720p)" tvg-logo="" group-title="娱乐频道",WBTV 64.1 (720p)
-https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-Health (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-Health (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="NRBTV (720p)" tvg-logo="" group-title="娱乐频道",NRBTV (720p)
@@ -383,6 +377,8 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
 https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="bTV (576p)" tvg-logo="" group-title="娱乐频道",bTV (576p)
 http://85.11.189.178:8080/bTV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Red CCTV (480p)" tvg-logo="" group-title="娱乐频道",Red CCTV (480p)
+https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="bTV Comedy" tvg-logo="" group-title="娱乐频道",bTV Comedy
 http://213.91.179.28:8000/play/a04k
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-4 America" tvg-logo="" group-title="娱乐频道",CCTV-4 America
@@ -401,62 +397,44 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV (Hungary) (360p)" tvg-logo="" group-title="娱乐频道",BTV (Hungary) (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Swaraj Express SMBC (576p)" tvg-logo="" group-title="娱乐频道",Swaraj Express SMBC (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal 3 Las Heras (720p)" tvg-logo="" group-title="娱乐频道",Canal 3 Las Heras (720p)
-https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jantantra TV (576p)" tvg-logo="" group-title="娱乐频道",Jantantra TV (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jan TV (576p)" tvg-logo="" group-title="娱乐频道",Jan TV (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Antena 21 HD (1080p)" tvg-logo="" group-title="娱乐频道",Antena 21 HD (1080p)
-https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Holiday Hits (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Holiday Hits (1080p)
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TAP TV Channel 25 (720p)" tvg-logo="" group-title="娱乐频道",TAP TV Channel 25 (720p)
-https://livestream.telvue.com/lompoccmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal 7 TV (720p)" tvg-logo="" group-title="娱乐频道",Canal 7 TV (720p)
-https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal 5 Santa Fe (240p)" tvg-logo="" group-title="娱乐频道",Canal 5 Santa Fe (240p)
-https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal 4 Esquel (720p)" tvg-logo="" group-title="娱乐频道",Canal 4 Esquel (720p)
-https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TCM (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",TCM (720p) [Geo-blocked]
+https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rai Italia (1080p)" tvg-logo="" group-title="娱乐频道",Rai Italia (1080p)
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rai Italia South Americas (1080p)" tvg-logo="" group-title="娱乐频道",Rai Italia South Americas (1080p)
-https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rai World Premium (1080p)" tvg-logo="" group-title="娱乐频道",Rai World Premium (1080p)
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Mediaset Italia Australia (1080p)" tvg-logo="" group-title="娱乐频道",Mediaset Italia Australia (1080p)
-https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rai Italia South Americas (1080p)" tvg-logo="" group-title="娱乐频道",Rai Italia South Americas (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Antena 21 HD (1080p)" tvg-logo="" group-title="娱乐频道",Antena 21 HD (1080p)
+https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 3 Las Heras (720p)" tvg-logo="" group-title="娱乐频道",Canal 3 Las Heras (720p)
+https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jan TV (576p)" tvg-logo="" group-title="娱乐频道",Jan TV (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jantantra TV (576p)" tvg-logo="" group-title="娱乐频道",Jantantra TV (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 4 Esquel (720p)" tvg-logo="" group-title="娱乐频道",Canal 4 Esquel (720p)
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 5 Santa Fe (240p)" tvg-logo="" group-title="娱乐频道",Canal 5 Santa Fe (240p)
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 7 TV (720p)" tvg-logo="" group-title="娱乐频道",Canal 7 TV (720p)
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Beach TV Panama City (720p)" tvg-logo="" group-title="娱乐频道",Beach TV Panama City (720p)
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 7 Neuquen (1080p)" tvg-logo="" group-title="娱乐频道",Canal 7 Neuquen (1080p)
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="El Nueve (1080p)" tvg-logo="" group-title="娱乐频道",El Nueve (1080p)
 http://15.204.246.24:8080/elnueveHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Beach TV Panama City (720p)" tvg-logo="" group-title="娱乐频道",Beach TV Panama City (720p)
-http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HBO+ Latin America (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",HBO+ Latin America (720p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Smooth Jazz (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Smooth Jazz (1080p)
-https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Mediaset Italia Australia (1080p)" tvg-logo="" group-title="娱乐频道",Mediaset Italia Australia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cinecanal (1080p)" tvg-logo="" group-title="娱乐频道",Cinecanal (1080p)
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio Fx Net (720p)" tvg-logo="" group-title="娱乐频道",Radio Fx Net (720p)
-https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Classica (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Classica (1080p)
-https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray DJAZZ (1080p)" tvg-logo="" group-title="娱乐频道",Stingray DJAZZ (1080p)
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Everything '80s (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Everything '80s (1080p)
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray The Spa (1080p)" tvg-logo="" group-title="娱乐频道",Stingray The Spa (1080p)
-https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABN TV India (540p)" tvg-logo="" group-title="娱乐频道",ABN TV India (540p)
 https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Chine Merveille (1080p)" tvg-logo="" group-title="娱乐频道",Chine Merveille (1080p)
 https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Vision Latina Network (1080p)" tvg-logo="" group-title="娱乐频道",Vision Latina Network (1080p)
-https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABNsat (720p)" tvg-logo="" group-title="娱乐频道",ABNsat (720p)
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABN Urdu (540p)" tvg-logo="" group-title="娱乐频道",ABN Urdu (540p)
@@ -465,197 +443,217 @@ https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Christmas Magic (720p)" tvg-logo="" group-title="娱乐频道",Christmas Magic (720p)
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio America Estereo Quito (1080p)" tvg-logo="" group-title="娱乐频道",Radio America Estereo Quito (1080p)
-https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio America Estereo Tulcan (614p)" tvg-logo="" group-title="娱乐频道",Radio America Estereo Tulcan (614p)
-https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Shalom World Prayer (1080p)" tvg-logo="" group-title="娱乐频道",Shalom World Prayer (1080p)
-https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor (1080p)" tvg-logo="" group-title="娱乐频道",Tivibu Spor (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 13 (Chile) (1080p)" tvg-logo="" group-title="娱乐频道",Canal 13 (Chile) (1080p)
 http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Las Estrellas Latin America (1080p)" tvg-logo="" group-title="娱乐频道",Las Estrellas Latin America (1080p)
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Swastik Stories (1080p)" tvg-logo="" group-title="娱乐频道",Swastik Stories (1080p)
-https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="History Latin America (1080p)" tvg-logo="" group-title="娱乐频道",History Latin America (1080p)
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Golden (1080p)" tvg-logo="" group-title="娱乐频道",Golden (1080p)
 http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Golf Channel Latin America (1080p)" tvg-logo="" group-title="娱乐频道",Golf Channel Latin America (1080p)
-http://15.204.246.24:8080/GolfChannelHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Akaku 54 (1080p)" tvg-logo="" group-title="娱乐频道",Akaku 54 (1080p)
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ChileVision (1080p)" tvg-logo="" group-title="娱乐频道",ChileVision (1080p)
 http://15.204.246.24:8080/CHVHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Golf Channel Latin America (1080p)" tvg-logo="" group-title="娱乐频道",Golf Channel Latin America (1080p)
+http://15.204.246.24:8080/GolfChannelHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HBO Pop Latin America (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",HBO Pop Latin America (1080p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sharnam TV (576p)" tvg-logo="" group-title="娱乐频道",Sharnam TV (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Holiday Hits (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Holiday Hits (1080p)
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Centro HD (720p)" tvg-logo="" group-title="娱乐频道",TV Centro HD (720p)
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="World Channel KOCE-TV (720p)" tvg-logo="" group-title="娱乐频道",World Channel KOCE-TV (720p)
+https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABN Andhra Jyoti (1080p)" tvg-logo="" group-title="娱乐频道",ABN Andhra Jyoti (1080p)
 https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Pasiones Latin America (1080p)" tvg-logo="" group-title="娱乐频道",Pasiones Latin America (1080p)
-http://15.204.246.24:8080/PasionesHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="El Gourmet (1080p)" tvg-logo="" group-title="娱乐频道",El Gourmet (1080p)
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Hot Country (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Hot Country (1080p)
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cascara TV (720p)" tvg-logo="" group-title="娱乐频道",Cascara TV (720p)
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Gourmet (1080p)" tvg-logo="" group-title="娱乐频道",El Gourmet (1080p)
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="National Geographic Latin America (1080p)" tvg-logo="" group-title="娱乐频道",National Geographic Latin America (1080p)
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Discovery World Brazil (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",Discovery World Brazil (720p) [Geo-blocked]
-http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pasiones Latin America (1080p)" tvg-logo="" group-title="娱乐频道",Pasiones Latin America (1080p)
+http://15.204.246.24:8080/PasionesHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="REV'N Action (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",REV'N Action (720p) [Geo-blocked]
+https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Today's K-Pop (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Today's K-Pop (1080p)
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Swaraj Express SMBC (576p)" tvg-logo="" group-title="娱乐频道",Swaraj Express SMBC (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="De Pelicula Latin America (1080p)" tvg-logo="" group-title="娱乐频道",De Pelicula Latin America (1080p)
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery World Brazil (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",Discovery World Brazil (720p) [Geo-blocked]
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FX Latin America (1080p)" tvg-logo="" group-title="娱乐频道",FX Latin America (1080p)
 http://15.204.246.24:8080/FXHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TNT Latin America Brazil (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",TNT Latin America Brazil (720p) [Geo-blocked]
-http://15.204.246.24:8080/TNTHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sucremanta TV (1080p)" tvg-logo="" group-title="娱乐频道",Sucremanta TV (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Akaku 55 (1080p)" tvg-logo="" group-title="娱乐频道",Akaku 55 (1080p)
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LGTV (1080p)" tvg-logo="" group-title="娱乐频道",LGTV (1080p)
 https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RVTV Voices (720p)" tvg-logo="" group-title="娱乐频道",RVTV Voices (720p)
-https://livestream.telvue.com/roguevalleycmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Shalom World Europe (1080p)" tvg-logo="" group-title="娱乐频道",Shalom World Europe (1080p)
+https://broadcaster-1.cclouds.in/srt/channel1_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MTV Latin America (1080p)" tvg-logo="" group-title="娱乐频道",MTV Latin America (1080p)
 http://15.204.246.24:8080/MTVHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Warner Channel Mexico (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",Warner Channel Mexico (1080p) [Geo-blocked]
-http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="SMCTV Channel 24 (720p)" tvg-logo="" group-title="娱乐频道",SMCTV Channel 24 (720p)
-https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Natick Public Access Channel (720p)" tvg-logo="" group-title="娱乐频道",Natick Public Access Channel (720p)
-https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Radio Fx Net (720p)" tvg-logo="" group-title="娱乐频道",Radio Fx Net (720p)
+https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Swastik Stories (1080p)" tvg-logo="" group-title="娱乐频道",Swastik Stories (1080p)
+https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="China en Vivo (1080p)" tvg-logo="" group-title="娱乐频道",China en Vivo (1080p)
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sharnam TV (576p)" tvg-logo="" group-title="娱乐频道",Sharnam TV (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Classic Rock (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Classic Rock (1080p)
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TCM (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",TCM (720p) [Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Italiana (1080p)" tvg-logo="" group-title="娱乐频道",Italiana (1080p)
-https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Natick Public Access Channel (720p)" tvg-logo="" group-title="娱乐频道",Natick Public Access Channel (720p)
+https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Insync (576p)" tvg-logo="" group-title="娱乐频道",Insync (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Soul Storm (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Soul Storm (1080p)
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Kalaignar TV (396p)" tvg-logo="" group-title="娱乐频道",Kalaignar TV (396p)
-https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Beach TV Myrtle Beach & The Grand Strand (720p)" tvg-logo="" group-title="娱乐频道",Beach TV Myrtle Beach & The Grand Strand (720p)
-http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="APN (576p)" tvg-logo="" group-title="娱乐频道",APN (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Italiana (1080p)" tvg-logo="" group-title="娱乐频道",Italiana (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Adult Swim The Venture Bros (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",Adult Swim The Venture Bros (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Hit List (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Hit List (1080p)
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="APN (576p)" tvg-logo="" group-title="娱乐频道",APN (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Beach TV Myrtle Beach & The Grand Strand (720p)" tvg-logo="" group-title="娱乐频道",Beach TV Myrtle Beach & The Grand Strand (720p)
+http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kalaignar TV (396p)" tvg-logo="" group-title="娱乐频道",Kalaignar TV (396p)
+https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNC Santander de Quilichao (480p)" tvg-logo="" group-title="娱乐频道",CNC Santander de Quilichao (480p)
 https://movil.ejeserver.com/live/cncsantander.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="MasMusica FM (720p)" tvg-logo="" group-title="娱乐频道",MasMusica FM (720p)
-https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jeevan TV (576p)" tvg-logo="" group-title="娱乐频道",Jeevan TV (576p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Galavision West HD (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道",Galavision West HD (1080p) [Geo-blocked]
 https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Kappa TV (576p)" tvg-logo="" group-title="娱乐频道",Kappa TV (576p)
-https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jeevan TV (576p)" tvg-logo="" group-title="娱乐频道",Jeevan TV (576p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MasMusica FM (720p)" tvg-logo="" group-title="娱乐频道",MasMusica FM (720p)
+https://movil.ejeserver.com/live/masmusica.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DCC (1080p)" tvg-logo="" group-title="娱乐频道",DCC (1080p)
 https://video.oct.dc.gov/out/u/15_12.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kappa TV (576p)" tvg-logo="" group-title="娱乐频道",Kappa TV (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RVTV Grants Pass (720p)" tvg-logo="" group-title="娱乐频道",RVTV Grants Pass (720p)
+https://livestream.telvue.com/roguevalleycmttv4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Equidia (1080p)" tvg-logo="" group-title="娱乐频道",Equidia (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="NTV+" tvg-logo="" group-title="娱乐频道",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Easy Listening (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Easy Listening (1080p)
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telecyan (720p)" tvg-logo="" group-title="娱乐频道",Telecyan (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Disha TV (396p)" tvg-logo="" group-title="娱乐频道",Disha TV (396p)
 https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Jai Maharashtra (576p)" tvg-logo="" group-title="娱乐频道",Jai Maharashtra (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MBC Masr (1080p)" tvg-logo="" group-title="娱乐频道",MBC Masr (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SUMtv English (1080p)" tvg-logo="" group-title="娱乐频道",SUMtv English (1080p)
+https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="China Travel (1080p)" tvg-logo="" group-title="娱乐频道",China Travel (1080p)
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Naturescape (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Naturescape (1080p)
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CAN TV36 (1080p)" tvg-logo="" group-title="娱乐频道",CAN TV36 (1080p)
-https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RVTV Prime (720p)" tvg-logo="" group-title="娱乐频道",RVTV Prime (720p)
+https://livestream.telvue.com/roguevalleycmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="24 Horas Catalunya (720p)" tvg-logo="" group-title="娱乐频道",24 Horas Catalunya (720p)
 https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Romana TV Canal 42 (480p)" tvg-logo="" group-title="娱乐频道",Romana TV Canal 42 (480p)
-https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stingray Hot Country (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Hot Country (1080p)
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Tivibu Spor (1080p)" tvg-logo="" group-title="娱乐频道",Tivibu Spor (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CAN TV36 (1080p)" tvg-logo="" group-title="娱乐频道",CAN TV36 (1080p)
+https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Kalaignar Seithigal (576p)" tvg-logo="" group-title="娱乐频道",Kalaignar Seithigal (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
-# ---- 北欧 (13) ----
+#EXTINF:-1 tvg-id="" tvg-name="KSCE 38.3 (360p)" tvg-logo="" group-title="娱乐频道",KSCE 38.3 (360p)
+https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MBC Masr 2 (1080p)" tvg-logo="" group-title="娱乐频道",MBC Masr 2 (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WHOH-TV (360p)" tvg-logo="" group-title="娱乐频道",WHOH-TV (360p)
+https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Mediaset Italia (1080p)" tvg-logo="" group-title="娱乐频道",Mediaset Italia (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aire de Santa Fe (1080p)" tvg-logo="" group-title="娱乐频道",Aire de Santa Fe (1080p)
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MBC 4 (1080p)" tvg-logo="" group-title="娱乐频道",MBC 4 (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+# ---- 北欧 (17) ----
 #EXTINF:-1 tvg-id="" tvg-name="SiTV (1080p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",SiTV (1080p) [Not 24/7]
 http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV+ 2 (600p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",CCTV+ 2 (600p) [Not 24/7]
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SBTV (1080p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",SBTV (1080p) [Not 24/7]
 https://live.leveex.hr/hls/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV+ 2 (600p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",CCTV+ 2 (600p) [Not 24/7]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV+ 1 (600p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",CCTV+ 1 (600p) [Not 24/7]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV Cotui Canal 31 (1080p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",TV Cotui Canal 31 (1080p) [Not 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SUMtv Latino (1080p)" tvg-logo="" group-title="娱乐频道·北欧",SUMtv Latino (1080p)
+https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 8 (Costa Rica) (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",Canal 8 (Costa Rica) (720p) [Not 24/7]
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Nour Mariam (576p)" tvg-logo="" group-title="娱乐频道·北欧",Nour Mariam (576p)
 https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TVCARiB Gospel (480p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",TVCARiB Gospel (480p) [Not 24/7]
-https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CTT Canal 49 (1080p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",CTT Canal 49 (1080p) [Not 24/7]
 https://cdnfox.hostlagarto.com/cct49/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sur TV (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",Sur TV (720p) [Not 24/7]
-https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Romance Latino (1080p)" tvg-logo="" group-title="娱乐频道·北欧",Stingray Romance Latino (1080p)
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Controversia TV (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",Controversia TV (720p) [Not 24/7]
 https://live.obslivestream.com/controversiatv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noursat (576p)" tvg-logo="" group-title="娱乐频道·北欧",Noursat (576p)
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DKN (1080p)" tvg-logo="" group-title="娱乐频道·北欧",DKN (1080p)
 https://video.oct.dc.gov/out/u/DKN.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sur TV (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",Sur TV (720p) [Not 24/7]
+https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVCARiB Gospel (480p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",TVCARiB Gospel (480p) [Not 24/7]
+https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Nour El Shabeb (720p)" tvg-logo="" group-title="娱乐频道·北欧",Nour El Shabeb (720p)
 https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8
-# ---- 印度 (12) ----
+#EXTINF:-1 tvg-id="" tvg-name="MCN6 Music Channel (1080p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",MCN6 Music Channel (1080p) [Not 24/7]
+https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
+# ---- 印度 (10) ----
 #EXTINF:-1 tvg-id="" tvg-name="Star Vijay UK (396p)" tvg-logo="" group-title="娱乐频道·印度",Star Vijay UK (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Colors Tamil HD (720p)" tvg-logo="" group-title="娱乐频道·印度",Colors Tamil HD (720p)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Colors Cineplex (576p)" tvg-logo="" group-title="娱乐频道·印度",Colors Cineplex (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Colors Tamil HD (720p)" tvg-logo="" group-title="娱乐频道·印度",Colors Tamil HD (720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Colors MENA HD (720p)" tvg-logo="" group-title="娱乐频道·印度",Colors MENA HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Star Channel Latin America (1080p)" tvg-logo="" group-title="娱乐频道·印度",Star Channel Latin America (1080p)
-http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Colors (576p)" tvg-logo="" group-title="娱乐频道·印度",Colors (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zee Telugu HD (576p)" tvg-logo="" group-title="娱乐频道·印度",Zee Telugu HD (576p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zee TV Asia Pacific (720p)" tvg-logo="" group-title="娱乐频道·印度",Zee TV Asia Pacific (720p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ETV Plus (396p)" tvg-logo="" group-title="娱乐频道·印度",ETV Plus (396p)
 https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="" tvg-name="Colors Gujarati (396p)" tvg-logo="" group-title="娱乐频道·印度",Colors Gujarati (396p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Star Bharat (576p)" tvg-logo="" group-title="娱乐频道·印度",Star Bharat (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zee Bangla HD (720p)" tvg-logo="" group-title="娱乐频道·印度",Zee Bangla HD (720p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-# ---- 美国 (9) ----
+#EXTINF:-1 tvg-id="" tvg-name="Venevision Internacional (720p)" tvg-logo="" group-title="娱乐频道·印度",Venevision Internacional (720p)
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Colors Gujarati (396p)" tvg-logo="" group-title="娱乐频道·印度",Colors Gujarati (396p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CETV-3" tvg-logo="" group-title="娱乐频道·印度",CETV-3
+http://198.204.228.26/live/cetv3.m3u8
+# ---- 美国 (10) ----
+#EXTINF:-1 tvg-id="" tvg-name="Univision (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Univision WXTV-DT (1080p)" tvg-logo="" group-title="娱乐频道·美国",Univision WXTV-DT (1080p)
+https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Univision KMEX-DT (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision KMEX-DT (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Univision West (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision West (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Univision KUVN-DT (1080p)" tvg-logo="" group-title="娱乐频道·美国",Univision KUVN-DT (1080p)
+https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mediaset Italia USA (1080p)" tvg-logo="" group-title="娱乐频道·美国",Mediaset Italia USA (1080p)
 https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Discovery Turbo (Italy) (1080p)" tvg-logo="" group-title="娱乐频道·美国",Discovery Turbo (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="UniMas WFUT-DT (720p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",UniMas WFUT-DT (720p) [Geo-blocked]
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Univision KMEX-DT (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision KMEX-DT (1080p) [Geo-blocked]
-https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Univision West (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision West (1080p) [Geo-blocked]
-https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Univision WXTV-DT (1080p)" tvg-logo="" group-title="娱乐频道·美国",Univision WXTV-DT (1080p)
-https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Univision (1080p) [Geo-blocked]" tvg-logo="" group-title="娱乐频道·美国",Univision (1080p) [Geo-blocked]
-https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MBC Masr USA (1080p)" tvg-logo="" group-title="娱乐频道·美国",MBC Masr USA (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Univision KUVN-DT (1080p)" tvg-logo="" group-title="娱乐频道·美国",Univision KUVN-DT (1080p)
-https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
-# ---- 葡萄牙 (1) ----
+#EXTINF:-1 tvg-id="" tvg-name="W14DK-D 14.2 (720p)" tvg-logo="" group-title="娱乐频道·美国",W14DK-D 14.2 (720p)
+https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
+# ---- 葡萄牙 (3) ----
+#EXTINF:-1 tvg-id="" tvg-name="V+ TVI (720p)" tvg-logo="" group-title="娱乐频道·葡萄牙",V+ TVI (720p)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVI Reality (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·葡萄牙",TVI Reality (720p) [Not 24/7]
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TVI (720p)" tvg-logo="" group-title="娱乐频道·葡萄牙",TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8

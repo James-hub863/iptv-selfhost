@@ -10882,21 +10882,21 @@
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179869081.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179871223.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179869082.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179871224.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "未知",
     "logo": "",
     "group": "其他",
     "_source": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
-    "url": "ch1-179869083.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
+    "url": "ch1-179871225.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000"
   },
   {
     "name": "00s Replay",
@@ -12586,7 +12586,7 @@
     "url": "https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
   },
   {
-    "name": "ABC (720p)",
+    "name": "ABC (720p) [Not 24/7]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
@@ -14207,7 +14207,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8"
   },
   {
     "name": "Al Ghad TV (1080p)",
@@ -14420,11 +14420,11 @@
     "url": "https://streamer3.premio.link/alqamar/playlist.m3u8"
   },
   {
-    "name": "Al Quran Al Kareem TV (1080p)",
+    "name": "Al Quran Al Kareem TV (720p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
+    "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
   },
   {
     "name": "Al Rasheed TV (1080p) [Not 24/7]",
@@ -14466,7 +14466,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8"
   },
   {
     "name": "Al Saudiya Alaan (1080p)",
@@ -14504,11 +14504,11 @@
     "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8"
   },
   {
-    "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+    "name": "Al Sunnah Al Nabawiyah TV (720p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
+    "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
   },
   {
     "name": "Al Wafa Tarim (720p)",
@@ -18074,13 +18074,6 @@
     "url": "http://185.227.34.179:8080/axn-white/index.m3u8"
   },
   {
-    "name": "AXN White (United States) Portugal",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a"
-  },
-  {
     "name": "AXS TV (576p)",
     "logo": "",
     "group": "其他",
@@ -18877,6 +18870,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174"
+  },
+  {
+    "name": "BBC Earth Turkiye",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://one.st23.lol/hls/bbc/index.m3u8"
   },
   {
     "name": "BBC Earth US (1080p)",
@@ -21131,13 +21131,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8"
-  },
-  {
-    "name": "Box Hits (720p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034"
   },
   {
     "name": "BOX TV",
@@ -23562,13 +23555,6 @@
     "url": "https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8"
   },
   {
-    "name": "Canal J (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b"
-  },
-  {
     "name": "Canal Latino 54 (360p)",
     "logo": "",
     "group": "其他",
@@ -24437,11 +24423,11 @@
     "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
   },
   {
-    "name": "Cartoon Network (Turkiye)",
+    "name": "Cartoon Network (Turkiye) (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://176.65.153.40:6002/play/a013/index.m3u8"
+    "url": "https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8"
   },
   {
     "name": "Cartoon Network (United Kingdom) (1080p)",
@@ -26663,11 +26649,11 @@
     "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8"
   },
   {
-    "name": "Cine+ Classic (1080p)",
+    "name": "Cine+ Classic",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027"
+    "url": "http://99.27.51.147/CineClassic/index.m3u8"
   },
   {
     "name": "Cine.Ar (1080p)",
@@ -27900,13 +27886,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://85.117.61.84/cnnturk/index.m3u8"
-  },
-  {
-    "name": "CNNj (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
   },
   {
     "name": "CNT Mas TV (720p) [Not 24/7]",
@@ -31087,6 +31066,13 @@
     "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8"
   },
   {
+    "name": "Disney Channel (Israel)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8"
+  },
+  {
     "name": "Disney Channel (Japan)",
     "logo": "",
     "group": "其他",
@@ -31218,6 +31204,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8"
+  },
+  {
+    "name": "Disney Junior (Israel)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8"
   },
   {
     "name": "Disney Junior (Poland) (576p)",
@@ -33768,6 +33761,13 @@
     "url": "http://38.250.174.39:8199/play/a01a/index.m3u8"
   },
   {
+    "name": "ESPN 7 Latin America (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://190.60.32.178:8178/play/a0hs/index.m3u8"
+  },
+  {
     "name": "ESPN8: The Ocho (1080p)",
     "logo": "",
     "group": "其他",
@@ -35642,13 +35642,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://88.212.7.14/live/filmbox_hungary/index.m3u8"
-  },
-  {
-    "name": "FILMBOX+ One Nederland",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://46.149.191.219:9100/play/a015"
   },
   {
     "name": "FILMBOX+ One Romania (576p)",
@@ -39193,6 +39186,13 @@
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133"
   },
   {
+    "name": "HBO (United States) (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
+  },
+  {
     "name": "HBO Asia (720p)",
     "logo": "",
     "group": "其他",
@@ -40163,7 +40163,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8"
+    "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
   },
   {
     "name": "Holy Quran Radio Nablus (720p)",
@@ -44695,6 +44695,13 @@
     "url": "https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8"
   },
   {
+    "name": "KIX (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://136.239.159.20:6610/001/2/ch00000090990000001263/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqszdaNqmegxz2VkIuTd%2B31ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001583&contentid=ch00000000000000001583&videoid=ch00000090990000001263&recommendtype=0&userid=1319115127597&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=D4NMMH3RZQXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+  },
+  {
     "name": "KK TV (1080p)",
     "logo": "",
     "group": "其他",
@@ -45059,34 +45066,6 @@
     "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8"
   },
   {
-    "name": "KSA Sports 1 (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8"
-  },
-  {
-    "name": "KSA Sports 2 (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8"
-  },
-  {
-    "name": "KSA Sports 3 (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8"
-  },
-  {
-    "name": "KSA Sports 4 (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
-  },
-  {
     "name": "KSCE 38.1 (360p)",
     "logo": "",
     "group": "其他",
@@ -45288,13 +45267,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
-  },
-  {
-    "name": "Kurdistan TV (720p) [Not 24/7]",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"
   },
   {
     "name": "Kurdsat (1080p)",
@@ -48328,6 +48300,13 @@
     "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0"
   },
   {
+    "name": "Marla Vision (576p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8"
+  },
+  {
     "name": "Marosvasarhelyi Radio Romania (576p)",
     "logo": "",
     "group": "其他",
@@ -51352,13 +51331,6 @@
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622"
   },
   {
-    "name": "MTV (Japan)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun"
-  },
-  {
     "name": "MTV (Taiwan)",
     "logo": "",
     "group": "其他",
@@ -51973,13 +51945,6 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8"
-  },
-  {
-    "name": "Music Box SD (720p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588"
   },
   {
     "name": "Music Box Classic",
@@ -54418,6 +54383,13 @@
     "url": "http://88.212.7.14/live/nick_junior_hun/index.m3u8"
   },
   {
+    "name": "Nick Jr. (Israel)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8"
+  },
+  {
     "name": "Nick Jr. (Italy) (720p)",
     "logo": "",
     "group": "其他",
@@ -54558,18 +54530,18 @@
     "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8"
   },
   {
+    "name": "Nickelodeon (Israel)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8"
+  },
+  {
     "name": "Nickelodeon (Italy)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://185.227.34.104/stream/117/index.m3u8"
-  },
-  {
-    "name": "Nickelodeon (Netherlands) HD (1080i)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071"
   },
   {
     "name": "Nickelodeon (Romania) (576i)",
@@ -57855,6 +57827,13 @@
     "url": "https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8"
   },
   {
+    "name": "Paramount+ with Showtime (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test"
+  },
+  {
     "name": "Paranormal State",
     "logo": "",
     "group": "其他",
@@ -58107,11 +58086,18 @@
     "url": "https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8"
   },
   {
-    "name": "PBO (1080p)",
+    "name": "PBO (Peru) (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://190.93.224.42/PBO/index.m3u8"
+  },
+  {
+    "name": "PBO (Philippines) (576p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
   },
   {
     "name": "PBR RidePass (720p)",
@@ -61565,13 +61551,6 @@
     "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd"
   },
   {
-    "name": "Polsat Games HD (1080p)",
-    "logo": "",
-    "group": "其他",
-    "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697"
-  },
-  {
     "name": "Polsat JimJam (576p)",
     "logo": "",
     "group": "其他",
@@ -61985,11 +61964,11 @@
     "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
   },
   {
-    "name": "Premier Sports (1080p) [Geo-blocked]",
+    "name": "Premier Sports (1080p)",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+    "url": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
   },
   {
     "name": "Prensa Latina TV (1080p)",
@@ -62920,7 +62899,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+    "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
   },
   {
     "name": "Qatar TV The Holy Quran (1080p)",
@@ -62969,7 +62948,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8"
+    "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8"
   },
   {
     "name": "Qello Concerts by Stingray (1080p)",
@@ -65427,6 +65406,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8"
+  },
+  {
+    "name": "Red Social Codi TV (720p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://stream.procalive.com/red-social-codi/index.m3u8"
   },
   {
     "name": "Red TV Lebanon (1080p)",
@@ -68982,7 +68968,7 @@
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8"
   },
   {
     "name": "SBC TV (720p) [Not 24/7]",
@@ -69620,6 +69606,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://seb.sason.top/sc/sllive_fhd.m3u8"
+  },
+  {
+    "name": "Setanta Sports 1",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://45.195.139.56:8000/playlist.m3u8"
   },
   {
     "name": "Setanta Sports 3 (1080p)",
@@ -74795,6 +74788,13 @@
     "url": "https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8"
   },
   {
+    "name": "TeenNick",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8"
+  },
+  {
     "name": "TEF Eivissa i Formentera",
     "logo": "",
     "group": "其他",
@@ -77504,11 +77504,11 @@
     "url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8"
   },
   {
-    "name": "Thikrayat TV (1080p)",
+    "name": "Thikrayat TV (1080p) [Geo-blocked]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8"
   },
   {
     "name": "This is Bulgaria HD (1080p)",
@@ -80731,6 +80731,13 @@
     "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"
   },
   {
+    "name": "TV Daja (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8"
+  },
+  {
     "name": "TV das Artes (360p)",
     "logo": "",
     "group": "其他",
@@ -82705,11 +82712,11 @@
     "url": "https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY4MTg5NzQyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy90dm0zL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjNhZmJlZTIxMmU1NjUyODEiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjE5Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI1MyIsInNvdXJjZXMiOls0OF19.N29uj_Xo3YmdQUboW5e45wx4lUey-utXtC6RpbbCGgJ8uCl2ngejd8tu_S-3tv7s02OtkHo4Rkf7mitOx_7lcA==/live/eds/tvm3/browser-HLS8/tvm3.m3u8"
   },
   {
-    "name": "TVM (Malta) (720p)",
+    "name": "TVM (Malta) (720p) [Geo-blocked]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8"
+    "url": "http://stream.smashmalta.com:25461/smash/public/19"
   },
   {
     "name": "TVM (Mozambique) (480p)",
@@ -82803,11 +82810,11 @@
     "url": "http://186.33.57.100:8000/play/a27a/index.m3u8"
   },
   {
-    "name": "TVMnews+ (720p)",
+    "name": "TVMnews+ (720p) [Geo-blocked]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8"
+    "url": "http://stream.smashmalta.com:25461/smash/public/20"
   },
   {
     "name": "TVModum (720p)",
@@ -82817,11 +82824,11 @@
     "url": "https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8"
   },
   {
-    "name": "TVMsport+ (720p)",
+    "name": "TVMsport+ (720p) [Geo-blocked]",
     "logo": "",
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
-    "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8"
+    "url": "http://stream.smashmalta.com:25461/smash/public/29"
   },
   {
     "name": "TVN3 (1080p) [Geo-blocked]",
@@ -88422,6 +88429,13 @@
     "group": "其他",
     "_source": "https://iptv-org.github.io/iptv/index.m3u",
     "url": "http://185.57.68.33/40/index.m3u8"
+  },
+  {
+    "name": "Zagros 24 (1080p)",
+    "logo": "",
+    "group": "其他",
+    "_source": "https://iptv-org.github.io/iptv/index.m3u",
+    "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8"
   },
   {
     "name": "Zagros TV (Iran) (576p)",
