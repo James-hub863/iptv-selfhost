@@ -3108,11 +3108,11 @@ http://cdn.jdshipin.com:8880/huya.php?id=23824164
 #EXTINF:-1 tvg-name="射雕英雄传" group-title="其他",射雕英雄传
 https://live.ottiptv.cc/huya/23824164
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179875049.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179878869.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179875050.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179878870.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="未知" group-title="其他",未知
-ch1-179875051.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
+ch1-179878871.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000
 #EXTINF:-1 tvg-name="00s Replay" group-title="其他",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 tvg-name="1+1 International HD (720p)" group-title="其他",1+1 International HD (720p)
@@ -3207,14 +3207,10 @@ https://cdn.pishow.tv/ott/live/1007/master.m3u8
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="5AAB TV (720p) [Not 24/7]" group-title="其他",5AAB TV (720p) [Not 24/7]
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
-#EXTINF:-1 tvg-name="5Action (1080p)" group-title="其他",5Action (1080p)
-http://94.130.33.171:8089/54/index.m3u8
 #EXTINF:-1 tvg-name="5 Cops" group-title="其他",5 Cops
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 #EXTINF:-1 tvg-name="5Dias TV" group-title="其他",5Dias TV
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
-#EXTINF:-1 tvg-name="5Drama (1080p)" group-title="其他",5Drama (1080p)
-http://94.130.33.171:8089/33/index.m3u8
 #EXTINF:-1 tvg-name="5Gold (1080p)" group-title="其他",5Gold (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="5Live (1080p)" group-title="其他",5Live (1080p)
@@ -3231,14 +3227,10 @@ https://mmtvs.exliatycl.online/5plus/stream.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="5Sport" group-title="其他",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="5STAR (1080p)" group-title="其他",5STAR (1080p)
-http://94.130.33.171:8089/31/index.m3u8
 #EXTINF:-1 tvg-name="5Stars (1080p)" group-title="其他",5Stars (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="5tv (608p)" group-title="其他",5tv (608p)
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
-#EXTINF:-1 tvg-name="5USA (1080p)" group-title="其他",5USA (1080p)
-http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 tvg-name="6ter (720p)" group-title="其他",6ter (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="6 TV Gorlovka (720p) [Geo-blocked]" group-title="其他",6 TV Gorlovka (720p) [Geo-blocked]
@@ -3595,6 +3587,8 @@ https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-name="Abaza TV (1080p)" group-title="其他",Abaza TV (1080p)
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
+#EXTINF:-1 tvg-name="ABC (720p) [Not 24/7]" group-title="其他",ABC (720p) [Not 24/7]
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-name="ABC KAAL (1080p)" group-title="其他",ABC KAAL (1080p)
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="ABC KATC (1080p)" group-title="其他",ABC KATC (1080p)
@@ -3891,8 +3885,6 @@ srt://102.89.119.176:4001
 https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Aeolos TV (1080p)" group-title="其他",Aeolos TV (1080p)
 https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Afaq TV" group-title="其他",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Afarin Baxcha (1080p)" group-title="其他",Afarin Baxcha (1080p)
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Afarin TV (720p) [Not 24/7]" group-title="其他",Afarin TV (720p) [Not 24/7]
@@ -3973,12 +3965,10 @@ https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
 https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-name="Agro TV Moldova (1080p)" group-title="其他",Agro TV Moldova (1080p)
 https://live.agrotv.md/hls/agrotv/index.m3u8
-#EXTINF:-1 tvg-name="AgroBrasil TV (720p) [Not 24/7]" group-title="其他",AgroBrasil TV (720p) [Not 24/7]
-http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 #EXTINF:-1 tvg-name="AgroCanal (720p)" group-title="其他",AgroCanal (720p)
 http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-name="AgroMais (720p)" group-title="其他",AgroMais (720p)
-http://45.177.114.115/agromais/index.m3u8
+http://170.83.16.50/AGRO_MAIS/index.m3u8
 #EXTINF:-1 tvg-name="Agrotendencia TV (1080p)" group-title="其他",Agrotendencia TV (1080p)
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 #EXTINF:-1 tvg-name="Aguacate TV (1080p)" group-title="其他",Aguacate TV (1080p)
@@ -4291,8 +4281,6 @@ https://starmenajo.com/hls/almahriah/index.m3u8
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 #EXTINF:-1 tvg-name="Alpe d'Huez TV (720p) [Not 24/7]" group-title="其他",Alpe d'Huez TV (720p) [Not 24/7]
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
-#EXTINF:-1 tvg-name="Alpha Channel (720p)" group-title="其他",Alpha Channel (720p)
-https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 #EXTINF:-1 tvg-name="alpha Cinema (1080p)" group-title="其他",alpha Cinema (1080p)
 https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 #EXTINF:-1 tvg-name="Alpha Digital (480p)" group-title="其他",Alpha Digital (480p)
@@ -4539,8 +4527,6 @@ http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet (United States) (720p)" group-title="其他",Animal Planet (United States) (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-name="Animal Planet Europe Romania (1080i)" group-title="其他",Animal Planet Europe Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 #EXTINF:-1 tvg-name="Animal Planet Latin America HD (1080p)" group-title="其他",Animal Planet Latin America HD (1080p)
 http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-name="Animation+ (1080p) [Geo-blocked]" group-title="其他",Animation+ (1080p) [Geo-blocked]
@@ -4753,10 +4739,8 @@ https://araxhls.wns.live/hls/stream.m3u8
 https://az.tvstream.az/hls/stream5/stream.m3u8
 #EXTINF:-1 tvg-name="Archivos Forenses" group-title="其他",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
-#EXTINF:-1 tvg-name="ARD-alpha (720p)" group-title="其他",ARD-alpha (720p)
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="ARD-alpha HD (576p) [Geo-blocked]" group-title="其他",ARD-alpha HD (576p) [Geo-blocked]
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-name="ARD-alpha (720p) [Not 24/7]" group-title="其他",ARD-alpha (720p) [Not 24/7]
+https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-name="ARDB TV (1080p) [Not 24/7]" group-title="其他",ARDB TV (1080p) [Not 24/7]
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-name="Ardeal TV (1080p)" group-title="其他",Ardeal TV (1080p)
@@ -4834,7 +4818,7 @@ http://149.100.11.252:8000/play/a065/index.m3u8
 #EXTINF:-1 tvg-name="ART (576p)" group-title="其他",ART (576p)
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 tvg-name="Arte 1 (720p)" group-title="其他",Arte 1 (720p)
-http://45.177.114.115/ARTE1/index.m3u8
+http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-name="arte (France) (1080p)" group-title="其他",arte (France) (1080p)
 http://5.180.164.197:8080/ARTEFR/index.m3u8
 #EXTINF:-1 tvg-name="arte (Germany) (720p) [Geo-blocked]" group-title="其他",arte (Germany) (720p) [Geo-blocked]
@@ -5227,8 +5211,8 @@ https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 https://vdo.plathong.net/live8794/live8794/playlist.m3u8
 #EXTINF:-1 tvg-name="Bab Al Hara (1080p)" group-title="其他",Bab Al Hara (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 tvg-name="Baby" group-title="其他",Baby
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543
+#EXTINF:-1 tvg-name="Baby (1080p) [Geo-blocked]" group-title="其他",Baby (1080p) [Geo-blocked]
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Baby Shark TV (1080p)" group-title="其他",Baby Shark TV (1080p)
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Baby Time (576p)" group-title="其他",Baby Time (576p)
@@ -5305,14 +5289,12 @@ http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 https://video2.getstreamhosting.com:19360/8092/8092.m3u8
 #EXTINF:-1 tvg-name="Banat TV" group-title="其他",Banat TV
 https://www.btv.ro/hls/banat-tv.m3u8
-#EXTINF:-1 tvg-name="Band (720p)" group-title="其他",Band (720p)
-http://170.84.165.204/BAND_HD/index.m3u8
 #EXTINF:-1 tvg-name="Band Sports (720p)" group-title="其他",Band Sports (720p)
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Bandamax (1080p)" group-title="其他",Bandamax (1080p)
 http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 tvg-name="BandNews (720p)" group-title="其他",BandNews (720p)
-http://45.177.114.115/BAND_NEWS/index.m3u8
+http://170.83.16.50/BAND_NEWS/index.m3u8
 #EXTINF:-1 tvg-name="Bandung TV (360p)" group-title="其他",Bandung TV (360p)
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #EXTINF:-1 tvg-name="Bangla Jago (720p)" group-title="其他",Bangla Jago (720p)
@@ -5371,8 +5353,8 @@ https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Baywatch" group-title="其他",Baywatch
 https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
-#EXTINF:-1 tvg-name="BBC Alba [Geo-blocked]" group-title="其他",BBC Alba [Geo-blocked]
-https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="BBC Alba (1080p)" group-title="其他",BBC Alba (1080p)
+http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
 #EXTINF:-1 tvg-name="BBC America (1080p)" group-title="其他",BBC America (1080p)
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 tvg-name="BBC Arabic (720p)" group-title="其他",BBC Arabic (720p)
@@ -5387,14 +5369,12 @@ http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-name="BBC Earth Romania (576i)" group-title="其他",BBC Earth Romania (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
-#EXTINF:-1 tvg-name="BBC Earth Romania HD (1080i)" group-title="其他",BBC Earth Romania HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 #EXTINF:-1 tvg-name="BBC Earth Turkiye" group-title="其他",BBC Earth Turkiye
 https://one.st23.lol/hls/bbc/index.m3u8
 #EXTINF:-1 tvg-name="BBC Earth US (1080p)" group-title="其他",BBC Earth US (1080p)
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1 tvg-name="BBC First Romania (1080i)" group-title="其他",BBC First Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
+#EXTINF:-1 tvg-name="BBC First Romania (576i)" group-title="其他",BBC First Romania (576i)
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
 #EXTINF:-1 tvg-name="BBC First Turkiye" group-title="其他",BBC First Turkiye
 http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-name="BBC Food (1080p)" group-title="其他",BBC Food (1080p)
@@ -5403,6 +5383,8 @@ https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-name="BBC Home & Garden (1080p)" group-title="其他",BBC Home & Garden (1080p)
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC News (576p)" group-title="其他",BBC News (576p)
+http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
 #EXTINF:-1 tvg-name="BBC News Africa (1080p)" group-title="其他",BBC News Africa (1080p)
 https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-name="BBC News Europe" group-title="其他",BBC News Europe
@@ -5575,10 +5557,8 @@ https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8
 http://ivi.bupt.edu.cn/hls/btv1.m3u8
 #EXTINF:-1 tvg-name="Beijing Satellite TV HD (2160p)" group-title="其他",Beijing Satellite TV HD (2160p)
 http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
-#EXTINF:-1 tvg-name="beIN Sports 2 France" group-title="其他",beIN Sports 2 France
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-#EXTINF:-1 tvg-name="beIN Sports English 2" group-title="其他",beIN Sports English 2
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-name="beIN Sports (1080p)" group-title="其他",beIN Sports (1080p)
+http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS XTRA (1080p)" group-title="其他",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS XTRA en Espanol (1080p)" group-title="其他",beIN SPORTS XTRA en Espanol (1080p)
@@ -6267,8 +6247,6 @@ https://tv.ctvcamau.vn/live/tv/tv.m3u8
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
 #EXTINF:-1 tvg-name="Cablenoticias (1080p)" group-title="其他",Cablenoticias (1080p)
 http://181.78.211.244:8005/play/a09u/index.m3u8
-#EXTINF:-1 tvg-name="Cabo Frio TV (720p)" group-title="其他",Cabo Frio TV (720p)
-https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
 #EXTINF:-1 tvg-name="Caccia e Pesca (720p)" group-title="其他",Caccia e Pesca (720p)
 http://102.129.186.182:81/cacciapesca/index.m3u8
 #EXTINF:-1 tvg-name="CAD TV" group-title="其他",CAD TV
@@ -6591,8 +6569,6 @@ https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 25 Ayacucho (720p)" group-title="其他",Canal 25 Ayacucho (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal 25 Jundiai (404p) [Not 24/7]" group-title="其他",Canal 25 Jundiai (404p) [Not 24/7]
-https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-name="Canal 26 (Argentina) (1080p)" group-title="其他",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-name="Canal 26 (Mexico) (1080p)" group-title="其他",Canal 26 (Mexico) (1080p)
@@ -6691,8 +6667,6 @@ https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 #EXTINF:-1 tvg-name="Canal do Boi (720p)" group-title="其他",Canal do Boi (720p)
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-#EXTINF:-1 tvg-name="Canal do Criador (1080p)" group-title="其他",Canal do Criador (1080p)
-https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Donana (720p) [Not 24/7]" group-title="其他",Canal Donana (720p) [Not 24/7]
 https://secure5.todostreaming.es/live/division-alm.m3u8
 #EXTINF:-1 tvg-name="Canal Dos (720p)" group-title="其他",Canal Dos (720p)
@@ -6700,7 +6674,7 @@ http://131.221.41.94/hls/canal2.m3u8
 #EXTINF:-1 tvg-name="Canal DTV (720p)" group-title="其他",Canal DTV (720p)
 https://s.emisoras.tv:8081/dtv/index.m3u8
 #EXTINF:-1 tvg-name="Canal Educacao (720p)" group-title="其他",Canal Educacao (720p)
-http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
+https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-name="Canal Extremadura (1080p)" group-title="其他",Canal Extremadura (1080p)
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-name="Canal FDR (1080p)" group-title="其他",Canal FDR (1080p)
@@ -6708,7 +6682,7 @@ https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-name="Canal Futura (720p)" group-title="其他",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-name="Canal Gov (720p)" group-title="其他",Canal Gov (720p)
-http://45.177.114.115/TV_BRASIL_2/index.m3u8
+https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-name="Canal Guapa (1080p)" group-title="其他",Canal Guapa (1080p)
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 tvg-name="Canal Guia ABE (1080p)" group-title="其他",Canal Guia ABE (1080p)
@@ -6727,8 +6701,6 @@ http://187.102.210.46/IPE/index.m3u8
 https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Latino 54 (360p)" group-title="其他",Canal Latino 54 (360p)
 https://videostream.chileservidores.com:8081/latina/index.m3u8
-#EXTINF:-1 tvg-name="Canal Libras (720p)" group-title="其他",Canal Libras (720p)
-https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 #EXTINF:-1 tvg-name="Canal Local (720p)" group-title="其他",Canal Local (720p)
 https://v2.tustreaming.cl/canallocalcl/index.m3u8
 #EXTINF:-1 tvg-name="Canal Luz" group-title="其他",Canal Luz
@@ -6779,16 +6751,12 @@ https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal RCN (1080p)" group-title="其他",Canal RCN (1080p)
 http://38.134.250.110:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-name="Canal Ricos (480p)" group-title="其他",Canal Ricos (480p)
-https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Rural (720p)" group-title="其他",Canal Rural (720p)
 http://186.219.52.187/canal_rural/index.m3u8
 #EXTINF:-1 tvg-name="Canal San Roque (1080p) [Not 24/7]" group-title="其他",Canal San Roque (1080p) [Not 24/7]
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Santa Maria (360p)" group-title="其他",Canal Santa Maria (360p)
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
-#EXTINF:-1 tvg-name="Canal Saude" group-title="其他",Canal Saude
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 #EXTINF:-1 tvg-name="Canal Sete (1080p)" group-title="其他",Canal Sete (1080p)
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Showsport (720p)" group-title="其他",Canal Showsport (720p)
@@ -6977,8 +6945,8 @@ https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3
 https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (United Kingdom) (1080p)" group-title="其他",Cartoon Network (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
-#EXTINF:-1 tvg-name="Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]" group-title="其他",Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network (United States)" group-title="其他",Cartoon Network (United States)
+http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (United States) West (1080p) [Geo-blocked]" group-title="其他",Cartoon Network (United States) West (1080p) [Geo-blocked]
 http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network Arabic" group-title="其他",Cartoon Network Arabic
@@ -7517,8 +7485,6 @@ https://s.emisoras.tv:8081/cholutecatv/index.m3u8
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="Chosen TV English (360p)" group-title="其他",Chosen TV English (360p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8
-#EXTINF:-1 tvg-name="ChP info (576p)" group-title="其他",ChP info (576p)
-http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-name="Christian Youth Channel CYC (1080p)" group-title="其他",Christian Youth Channel CYC (1080p)
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Christmas Magic (720p)" group-title="其他",Christmas Magic (720p)
@@ -7627,8 +7593,6 @@ http://200.115.120.1:8000/play/ca129/index.m3u8
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
 #EXTINF:-1 tvg-name="Cinema (Russia)" group-title="其他",Cinema (Russia)
 http://catchup.videoline.ru/cinema/playlist.m3u8
-#EXTINF:-1 tvg-name="CineMaraton" group-title="其他",CineMaraton
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187
 #EXTINF:-1 tvg-name="Cinemaraton Plus (1080i)" group-title="其他",Cinemaraton Plus (1080i)
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 tvg-name="CinemaWorld Vietnam (720p)" group-title="其他",CinemaWorld Vietnam (720p)
@@ -7673,8 +7637,6 @@ https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
 https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
 #EXTINF:-1 tvg-name="CineWow (576i)" group-title="其他",CineWow (576i)
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
-#EXTINF:-1 tvg-name="Cinturao Verde" group-title="其他",Cinturao Verde
-https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-name="Cira TV (1080p)" group-title="其他",Cira TV (1080p)
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 #EXTINF:-1 tvg-name="Ciracu TV (720p) [Not 24/7]" group-title="其他",Ciracu TV (720p) [Not 24/7]
@@ -7878,7 +7840,7 @@ https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
 #EXTINF:-1 tvg-name="CNA (Albania) (1080p)" group-title="其他",CNA (Albania) (1080p)
 https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-name="CNA (Algeria) (360p) [Not 24/7]" group-title="其他",CNA (Algeria) (360p) [Not 24/7]
-https://live.creacast.com/cna/stream/playlist.m3u8
+https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="CNA (Singapore) (1080p) [Geo-blocked]" group-title="其他",CNA (Singapore) (1080p) [Geo-blocked]
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-name="CNA International (576p)" group-title="其他",CNA International (576p)
@@ -7937,8 +7899,8 @@ https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
 https://tvsen6.aynaott.com/cnn/index.m3u8
 #EXTINF:-1 tvg-name="CNN HD (720p) [Geo-blocked]" group-title="其他",CNN HD (720p) [Geo-blocked]
 http://212.5.144.156:8080/cnn/index.m3u8
-#EXTINF:-1 tvg-name="CNN Brasil (1080p)" group-title="其他",CNN Brasil (1080p)
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-name="CNN Brasil (720p)" group-title="其他",CNN Brasil (720p)
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 #EXTINF:-1 tvg-name="CNN en Espanol (1080p)" group-title="其他",CNN en Espanol (1080p)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CNN Headlines (1080p) [Geo-blocked]" group-title="其他",CNN Headlines (1080p) [Geo-blocked]
@@ -8007,8 +7969,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 #EXTINF:-1 tvg-name="Columna TV (720p)" group-title="其他",Columna TV (720p)
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
-#EXTINF:-1 tvg-name="COM Brasil (720p)" group-title="其他",COM Brasil (720p)
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+#EXTINF:-1 tvg-name="COM Brasil (1080p) [Not 24/7]" group-title="其他",COM Brasil (1080p) [Not 24/7]
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-name="Combate (1080p)" group-title="其他",Combate (1080p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 #EXTINF:-1 tvg-name="Comedia a lo bestia de Pluto TV" group-title="其他",Comedia a lo bestia de Pluto TV
@@ -8319,8 +8281,8 @@ http://41.180.140.146:4200/bysid/2106
 https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
 #EXTINF:-1 tvg-name="Cultura Fast (720p)" group-title="其他",Cultura Fast (720p)
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
-#EXTINF:-1 tvg-name="Cultura Para (720p)" group-title="其他",Cultura Para (720p)
-http://170.84.165.204/CANAL_21_HD/index.m3u8
+#EXTINF:-1 tvg-name="Cultura Para (480p) [Not 24/7]" group-title="其他",Cultura Para (480p) [Not 24/7]
+http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
 #EXTINF:-1 tvg-name="Cumbia Mix (720p)" group-title="其他",Cumbia Mix (720p)
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 tvg-name="Curiosity Channel (720p)" group-title="其他",Curiosity Channel (720p)
@@ -8739,28 +8701,14 @@ https://streaming.cloud.innovasur.es/mmj/index.m3u8
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 #EXTINF:-1 tvg-name="Digi 24 (720p)" group-title="其他",Digi 24 (720p)
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
-#EXTINF:-1 tvg-name="Digi 24 HD (1080i)" group-title="其他",Digi 24 HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046
-#EXTINF:-1 tvg-name="Digi Animal World HD (1080i)" group-title="其他",Digi Animal World HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178
-#EXTINF:-1 tvg-name="Digi Life HD (1080i)" group-title="其他",Digi Life HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180
 #EXTINF:-1 tvg-name="Digi Sport 1 (576i)" group-title="其他",Digi Sport 1 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
-#EXTINF:-1 tvg-name="Digi Sport 1 HD (1080i)" group-title="其他",Digi Sport 1 HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
 #EXTINF:-1 tvg-name="Digi Sport 2 (576i)" group-title="其他",Digi Sport 2 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
-#EXTINF:-1 tvg-name="Digi Sport 2 HD (1080i)" group-title="其他",Digi Sport 2 HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
 #EXTINF:-1 tvg-name="Digi Sport 3 (576i)" group-title="其他",Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
-#EXTINF:-1 tvg-name="Digi Sport 3 HD (1080i)" group-title="其他",Digi Sport 3 HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
 #EXTINF:-1 tvg-name="Digi Sport 4 (1080i)" group-title="其他",Digi Sport 4 (1080i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
-#EXTINF:-1 tvg-name="Digi World HD (1080i)" group-title="其他",Digi World HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179
 #EXTINF:-1 tvg-name="Digital 15 (1080p)" group-title="其他",Digital 15 (1080p)
 https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Digital Channel (480p)" group-title="其他",Digital Channel (480p)
@@ -8807,10 +8755,10 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel (Romania) (576i)" group-title="其他",Discovery Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel (Romania) HD (1080i)" group-title="其他",Discovery Channel (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
 #EXTINF:-1 tvg-name="Discovery Channel (Russia) (1080p)" group-title="其他",Discovery Channel (Russia) (1080p)
 http://217.113.17.129/Discovery/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel (Turkiye)" group-title="其他",Discovery Channel (Turkiye)
+https://one.st23.lol/hls/discovery/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel (United Kingdom) (720p)" group-title="其他",Discovery Channel (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel (United States) (1080p)" group-title="其他",Discovery Channel (United States) (1080p)
@@ -8881,10 +8829,8 @@ http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 #EXTINF:-1 tvg-name="Disney Channel (Romania) (576i)" group-title="其他",Disney Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
-#EXTINF:-1 tvg-name="Disney Channel (United States) (720p) [Geo-blocked]" group-title="其他",Disney Channel (United States) (720p) [Geo-blocked]
-http://212.5.144.156:8080/disney/index.m3u8
-#EXTINF:-1 tvg-name="Disney Channel EMEA (576p)" group-title="其他",Disney Channel EMEA (576p)
-http://5.57.74.130/Disney/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel (United States) (720p)" group-title="其他",Disney Channel (United States) (720p)
+https://sxcce.dpdns.org/live/31962.m3u8
 #EXTINF:-1 tvg-name="Disney Channel Latin America (1080p)" group-title="其他",Disney Channel Latin America (1080p)
 http://38.250.174.39:8199/play/a03h/index.m3u8
 #EXTINF:-1 tvg-name="Disney Channel Latin America Center (1080p)" group-title="其他",Disney Channel Latin America Center (1080p)
@@ -8931,8 +8877,6 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1 tvg-name="Dit is Helmond (480p)" group-title="其他",Dit is Helmond (480p)
 http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
-#EXTINF:-1 tvg-name="Diva (1080i)" group-title="其他",Diva (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
 #EXTINF:-1 tvg-name="Diva SD (576i)" group-title="其他",Diva SD (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 #EXTINF:-1 tvg-name="Divya Bhajan (1080p)" group-title="其他",Divya Bhajan (1080p)
@@ -9021,8 +8965,6 @@ https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
 https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 #EXTINF:-1 tvg-name="DocuBox" group-title="其他",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="DocuBox Romania (1080i)" group-title="其他",DocuBox Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
 #EXTINF:-1 tvg-name="DocuBox Russia" group-title="其他",DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-name="Documentary Humanities Channel (1080p)" group-title="其他",Documentary Humanities Channel (1080p)
@@ -9237,9 +9179,7 @@ http://85.237.89.70:9590/uk-s/E4/index.m3u8
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
 #EXTINF:-1 tvg-name="E40 (1080p)" group-title="其他",E40 (1080p)
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-name="E! (Romania) HD (1080i)" group-title="其他",E! (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
-#EXTINF:-1 tvg-name="E! (United States) East (1080p)" group-title="其他",E! (United States) East (1080p)
+#EXTINF:-1 tvg-name="E! East (1080p)" group-title="其他",E! East (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 tvg-name="E! Latin America (1080p)" group-title="其他",E! Latin America (1080p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
@@ -9440,7 +9380,7 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 #EXTINF:-1 tvg-name="El Watania 2 (1080i)" group-title="其他",El Watania 2 (1080i)
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 #EXTINF:-1 tvg-name="El-Heddaf TV (1080p)" group-title="其他",El-Heddaf TV (1080p)
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="El-Roi TV (720p)" group-title="其他",El-Roi TV (720p)
 https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8
 #EXTINF:-1 tvg-name="Elbeshara GTV (1080p) [Not 24/7]" group-title="其他",Elbeshara GTV (1080p) [Not 24/7]
@@ -9453,8 +9393,8 @@ https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
 https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8
 #EXTINF:-1 tvg-name="Elektrika TV (1080p)" group-title="其他",Elektrika TV (1080p)
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Elemental Channel (1080p)" group-title="其他",Elemental Channel (1080p)
-https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
+#EXTINF:-1 tvg-name="Elemental Channel" group-title="其他",Elemental Channel
+https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-name="Elevate TV (720p) [Not 24/7]" group-title="其他",Elevate TV (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8
 #EXTINF:-1 tvg-name="Elevation Church Network (1080p)" group-title="其他",Elevation Church Network (1080p)
@@ -9471,8 +9411,6 @@ https://rtmp.win:3603/live/ellinikosfmlive.m3u8
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 tvg-name="ElTR (480p) [Not 24/7]" group-title="其他",ElTR (480p) [Not 24/7]
 http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
-#EXTINF:-1 tvg-name="Elwatania TV (1080i)" group-title="其他",Elwatania TV (1080i)
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 #EXTINF:-1 tvg-name="Elyssa TV (1080p)" group-title="其他",Elyssa TV (1080p)
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-name="ElyTV (360p)" group-title="其他",ElyTV (360p)
@@ -9579,8 +9517,6 @@ https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Erfan Halgheh TV (720p)" group-title="其他",Erfan Halgheh TV (720p)
 https://hls.erfanhalgheh.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="ERi-TV 1 (576p)" group-title="其他",ERi-TV 1 (576p)
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-name="ERT Cosmos (1080p)" group-title="其他",ERT Cosmos (1080p)
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 #EXTINF:-1 tvg-name="ERT Cosmos Cyprus (1080p)" group-title="其他",ERT Cosmos Cyprus (1080p)
@@ -9627,14 +9563,10 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
 #EXTINF:-1 tvg-name="ESPN 2 Latin America Colombia (1080p)" group-title="其他",ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
-#EXTINF:-1 tvg-name="ESPN 3 (1080p)" group-title="其他",ESPN 3 (1080p)
-http://190.83.2.182:8090/ESPN3/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 3 Latin America (1080p)" group-title="其他",ESPN 3 Latin America (1080p)
 http://38.250.174.39:8199/play/a01l/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 3 Latin America Argentina" group-title="其他",ESPN 3 Latin America Argentina
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN 4 (1080p)" group-title="其他",ESPN 4 (1080p)
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 4 Latin America (1080p)" group-title="其他",ESPN 4 Latin America (1080p)
 http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 5 Latin America (720p)" group-title="其他",ESPN 5 Latin America (720p)
@@ -9645,11 +9577,9 @@ http://38.250.174.39:8199/play/a01a/index.m3u8
 http://190.60.32.178:8178/play/a0hs/index.m3u8
 #EXTINF:-1 tvg-name="ESPN8: The Ocho (1080p)" group-title="其他",ESPN8: The Ocho (1080p)
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 tvg-name="ESPN (Brazil) (1080p)" group-title="其他",ESPN (Brazil) (1080p)
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-name="ESPN (United States) (1080p)" group-title="其他",ESPN (United States) (1080p)
+#EXTINF:-1 tvg-name="ESPN (1080p)" group-title="其他",ESPN (1080p)
 http://23.237.104.27:8080/USA_ESPN1/index.m3u8
-#EXTINF:-1 tvg-name="ESPN (United States) HD (720p)" group-title="其他",ESPN (United States) HD (720p)
+#EXTINF:-1 tvg-name="ESPN HD (720p)" group-title="其他",ESPN HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-name="ESPN Deportes (1080p)" group-title="其他",ESPN Deportes (1080p)
 http://168.228.194.242:48002/play/a0of/index.m3u8
@@ -10121,6 +10051,8 @@ https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 tvg-name="Film4 (United Kingdom) (576p) [Geo-blocked]" group-title="其他",Film4 (United Kingdom) (576p) [Geo-blocked]
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
+#EXTINF:-1 tvg-name="Film4 (United Kingdom) HD (720p)" group-title="其他",Film4 (United Kingdom) HD (720p)
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
 #EXTINF:-1 tvg-name="Film & Arts (1080p)" group-title="其他",Film & Arts (1080p)
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-name="Film Cafe" group-title="其他",Film Cafe
@@ -10129,8 +10061,6 @@ http://88.212.7.14/live/film_cafe/index.m3u8
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
 #EXTINF:-1 tvg-name="Film Now (576i)" group-title="其他",Film Now (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
-#EXTINF:-1 tvg-name="Film Now HD (1080i)" group-title="其他",Film Now HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
 #EXTINF:-1 tvg-name="Film+ (Czech Republic)" group-title="其他",Film+ (Czech Republic)
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Film+ (Hungary)" group-title="其他",Film+ (Hungary)
@@ -10277,6 +10207,8 @@ http://88.212.7.14/live/fn_hungary/index.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Food Network (Romania) (576i)" group-title="其他",Food Network (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
+#EXTINF:-1 tvg-name="Food Network (United Kingdom) (576p)" group-title="其他",Food Network (United Kingdom) (576p)
+http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
 #EXTINF:-1 tvg-name="Food Network (United States) (720p)" group-title="其他",Food Network (United States) (720p)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-name="Food Network Latin America Brazil (720p)" group-title="其他",Food Network Latin America Brazil (720p)
@@ -10289,8 +10221,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3
 https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8
 #EXTINF:-1 tvg-name="For You TV" group-title="其他",For You TV
 https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
-#EXTINF:-1 tvg-name="Fora Tedio TV (720p)" group-title="其他",Fora Tedio TV (720p)
-https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 #EXTINF:-1 tvg-name="Forensic Files" group-title="其他",Forensic Files
 https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8
 #EXTINF:-1 tvg-name="Forever Kids" group-title="其他",Forever Kids
@@ -10657,8 +10587,6 @@ http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m
 https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8
 #EXTINF:-1 tvg-name="GEB Network KBPX-LD (1080p)" group-title="其他",GEB Network KBPX-LD (1080p)
 https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8
-#EXTINF:-1 tvg-name="Geekdot (720p)" group-title="其他",Geekdot (720p)
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Gem Shopping Network (720p)" group-title="其他",Gem Shopping Network (720p)
 https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Gem TV (720p)" group-title="其他",Gem TV (720p)
@@ -10699,8 +10627,6 @@ https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8
 https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8
 #EXTINF:-1 tvg-name="Ghost Hunters (1080p)" group-title="其他",Ghost Hunters (1080p)
 https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Ghost TV (712p) [Not 24/7]" group-title="其他",Ghost TV (712p) [Not 24/7]
-https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
 #EXTINF:-1 tvg-name="Gi Television (720p) [Not 24/7]" group-title="其他",Gi Television (720p) [Not 24/7]
 https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
 #EXTINF:-1 tvg-name="Gia Lai TV (720p)" group-title="其他",Gia Lai TV (720p)
@@ -10773,8 +10699,6 @@ http://79.127.238.228:14093
 http://79.127.238.228:14455
 #EXTINF:-1 tvg-name="Globovision (720p)" group-title="其他",Globovision (720p)
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
-#EXTINF:-1 tvg-name="Gloob (576p)" group-title="其他",Gloob (576p)
-http://45.235.0.78/Gloob/playlist.m3u8
 #EXTINF:-1 tvg-name="Glorious Times TV (1080p)" group-title="其他",Glorious Times TV (1080p)
 https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-name="Glory Kickboxing Poland (720p)" group-title="其他",Glory Kickboxing Poland (720p)
@@ -10795,24 +10719,18 @@ https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a8610
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
 #EXTINF:-1 tvg-name="Gnomi TV (1080p)" group-title="其他",Gnomi TV (1080p)
 https://live.streams.ovh:8081/gnomitv/index.m3u8
-#EXTINF:-1 tvg-name="GNT (1080p)" group-title="其他",GNT (1080p)
-http://170.82.202.31/GNT/index.m3u8
 #EXTINF:-1 tvg-name="GO TV (720p)" group-title="其他",GO TV (720p)
 https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
 #EXTINF:-1 tvg-name="GO-TV Canale 163 (720p)" group-title="其他",GO-TV Canale 163 (720p)
 https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="God Stands Kids Club TV" group-title="其他",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
-#EXTINF:-1 tvg-name="God Stands Kids Club TV Arabic" group-title="其他",God Stands Kids Club TV Arabic
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
 #EXTINF:-1 tvg-name="God Stands Kids Club TV Chinese" group-title="其他",God Stands Kids Club TV Chinese
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
 #EXTINF:-1 tvg-name="God Stands Kids Club TV Urdu" group-title="其他",God Stands Kids Club TV Urdu
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
 #EXTINF:-1 tvg-name="God Stands TV" group-title="其他",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
-#EXTINF:-1 tvg-name="God Stands TV Arabic" group-title="其他",God Stands TV Arabic
-https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
 #EXTINF:-1 tvg-name="God Stands TV Chinese" group-title="其他",God Stands TV Chinese
 https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
 #EXTINF:-1 tvg-name="God Stands TV English" group-title="其他",God Stands TV English
@@ -10937,8 +10855,6 @@ https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-name="GREAT! romance (1080p)" group-title="其他",GREAT! romance (1080p)
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-name="GREAT! tv (1080p)" group-title="其他",GREAT! tv (1080p)
-http://94.130.33.171:8089/60/index.m3u8
 #EXTINF:-1 tvg-name="Greater Love TV (720p)" group-title="其他",Greater Love TV (720p)
 https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
 #EXTINF:-1 tvg-name="Green Gold TV (1080p)" group-title="其他",Green Gold TV (1080p)
@@ -11122,7 +11038,7 @@ https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
 #EXTINF:-1 tvg-name="Happy Days CA" group-title="其他",Happy Days CA
 https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8
 #EXTINF:-1 tvg-name="Happy Radio TV (1080p)" group-title="其他",Happy Radio TV (1080p)
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
+https://tv.happyradio.fm/live/index.m3u8
 #EXTINF:-1 tvg-name="HappyKids (1080p)" group-title="其他",HappyKids (1080p)
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-name="Har Khabar (576p)" group-title="其他",Har Khabar (576p)
@@ -11167,8 +11083,6 @@ http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2 (Romania) (576i)" group-title="其他",HBO 2 (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
-#EXTINF:-1 tvg-name="HBO 2 (Romania) HD (1080i)" group-title="其他",HBO 2 (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
 #EXTINF:-1 tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" group-title="其他",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2 Latin America (720p)" group-title="其他",HBO 2 Latin America (720p)
@@ -11181,16 +11095,12 @@ http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:-1 tvg-name="HBO 3 (Romania) (576i)" group-title="其他",HBO 3 (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
-#EXTINF:-1 tvg-name="HBO 3 (Romania) HD (1080i)" group-title="其他",HBO 3 (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
 #EXTINF:-1 tvg-name="HBO 3 Central Europe HD (1080p) [Geo-blocked]" group-title="其他",HBO 3 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO3_HD/index.m3u8
 #EXTINF:-1 tvg-name="HBO (Czech Republic)" group-title="其他",HBO (Czech Republic)
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="HBO (Romania) (576i)" group-title="其他",HBO (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
-#EXTINF:-1 tvg-name="HBO (Romania) HD (1080i)" group-title="其他",HBO (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
 #EXTINF:-1 tvg-name="HBO (United States) (720p)" group-title="其他",HBO (United States) (720p)
 http://tvsen7.aynascope.net/hbo/index.m3u8
 #EXTINF:-1 tvg-name="HBO Asia (720p)" group-title="其他",HBO Asia (720p)
@@ -11345,10 +11255,8 @@ http://88.212.15.50/live/test_h2/playlist.m3u8
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-name="History 2 Latin America Brazil (720p)" group-title="其他",History 2 Latin America Brazil (720p)
 http://45.177.114.114/HISTORY_2/index.m3u8
-#EXTINF:-1 tvg-name="History2 Ukraine (360p)" group-title="其他",History2 Ukraine (360p)
-http://dtv.vol.net.ua/H2-HD/index.m3u8
 #EXTINF:-1 tvg-name="History (Brazil) (720p)" group-title="其他",History (Brazil) (720p)
-http://45.177.114.114/HISTORY/index.m3u8
+http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-name="History (Bulgaria)" group-title="其他",History (Bulgaria)
 http://213.91.179.28:8000/play/a0c1
 #EXTINF:-1 tvg-name="History (Czech Republic)" group-title="其他",History (Czech Republic)
@@ -11359,8 +11267,6 @@ http://88.212.7.14/live/history_hun/index.m3u8
 https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="History (Romania) (576i)" group-title="其他",History (Romania) (576i)
 http://91.235.165.117:8001/play/a08t/index.m3u8
-#EXTINF:-1 tvg-name="History (Romania) HD (1080i)" group-title="其他",History (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
 #EXTINF:-1 tvg-name="History (Slovenia) (1080p)" group-title="其他",History (Slovenia) (1080p)
 https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-name="History (United States) (720p)" group-title="其他",History (United States) (720p)
@@ -11373,8 +11279,6 @@ http://15.204.246.24:8080/HistoryHD/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1 tvg-name="History TV18 HD (1080p) [Geo-blocked]" group-title="其他",History TV18 HD (1080p) [Geo-blocked]
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-name="History Ukraine" group-title="其他",History Ukraine
-http://dtv.vol.net.ua/History_HD/index.m3u8
 #EXTINF:-1 tvg-name="Hit FM (1080p)" group-title="其他",Hit FM (1080p)
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Hit Mix Music" group-title="其他",Hit Mix Music
@@ -11465,8 +11369,6 @@ https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 https://bozztv.com/hwotta/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="Hollywood (1080p)" group-title="其他",Hollywood (1080p)
 http://31.148.48.15/MGM_HD/index.m3u8
-#EXTINF:-1 tvg-name="Hollywood Ukraine (576p)" group-title="其他",Hollywood Ukraine (576p)
-http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 #EXTINF:-1 tvg-name="Holvoet TV (720p) [Not 24/7]" group-title="其他",Holvoet TV (720p) [Not 24/7]
 https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Holy Quran Radio (1080p)" group-title="其他",Holy Quran Radio (1080p)
@@ -11937,8 +11839,8 @@ https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/insp_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Instant Saga" group-title="其他",Instant Saga
 https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
-#EXTINF:-1 tvg-name="Insula non stop (576i)" group-title="其他",Insula non stop (576i)
-https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
+#EXTINF:-1 tvg-name="Insula non stop (720p)" group-title="其他",Insula non stop (720p)
+https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8
 #EXTINF:-1 tvg-name="Insync (576p)" group-title="其他",Insync (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
 #EXTINF:-1 tvg-name="Inter TV (Italy) (1080p)" group-title="其他",Inter TV (Italy) (1080p)
@@ -12125,8 +12027,8 @@ http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 #EXTINF:-1 tvg-name="ITV3 (1080p)" group-title="其他",ITV3 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
-#EXTINF:-1 tvg-name="ITV4 (1080p)" group-title="其他",ITV4 (1080p)
-http://94.130.33.171:8089/25/index.m3u8
+#EXTINF:-1 tvg-name="ITV4 (720p)" group-title="其他",ITV4 (720p)
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-name="ITV (720p)" group-title="其他",ITV (720p)
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 tvg-name="ITV Deportes (720p)" group-title="其他",ITV Deportes (720p)
@@ -12135,10 +12037,8 @@ https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-name="ITV Patagonia (720p)" group-title="其他",ITV Patagonia (720p)
 https://redirector.dps.live/hls/itv/playlist.m3u8
-#EXTINF:-1 tvg-name="ITVN Europe" group-title="其他",ITVN Europe
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
-#EXTINF:-1 tvg-name="ITVN Extra" group-title="其他",ITVN Extra
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363
+#EXTINF:-1 tvg-name="ITV Quiz (720p)" group-title="其他",ITV Quiz (720p)
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 #EXTINF:-1 tvg-name="iUmor (576p)" group-title="其他",iUmor (576p)
 https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 #EXTINF:-1 tvg-name="Iunior TV (1080p)" group-title="其他",Iunior TV (1080p)
@@ -12287,12 +12187,10 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/i
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 #EXTINF:-1 tvg-name="Jimani TV (360p) [Geo-blocked]" group-title="其他",Jimani TV (360p) [Geo-blocked]
 https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8
-#EXTINF:-1 tvg-name="JimJam (Hungary)" group-title="其他",JimJam (Hungary)
+#EXTINF:-1 tvg-name="JimJam" group-title="其他",JimJam
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
-#EXTINF:-1 tvg-name="JimJam (Hungary) Czechia" group-title="其他",JimJam (Hungary) Czechia
+#EXTINF:-1 tvg-name="JimJam Czechia" group-title="其他",JimJam Czechia
 http://88.212.15.50/live/test_jim_jam/playlist.m3u8
-#EXTINF:-1 tvg-name="JimJam (Romania) (576i)" group-title="其他",JimJam (Romania) (576i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
 #EXTINF:-1 tvg-name="JimJam Europe (720p) [Geo-blocked]" group-title="其他",JimJam Europe (720p) [Geo-blocked]
 http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-name="JimJam MEA" group-title="其他",JimJam MEA
@@ -12525,12 +12423,8 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-name="Kanal D2 (1080i)" group-title="其他",Kanal D2 (1080i)
 https://stream2.kanald.ro/iphone/knd2-live.m3u8
-#EXTINF:-1 tvg-name="Kanal D2 HD (1080i)" group-title="其他",Kanal D2 HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011
 #EXTINF:-1 tvg-name="Kanal D (Romania) (480p)" group-title="其他",Kanal D (Romania) (480p)
 https://stream1.kanald.ro/iphone/knd-live.m3u8
-#EXTINF:-1 tvg-name="Kanal D (Romania) HD (1080i)" group-title="其他",Kanal D (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
 #EXTINF:-1 tvg-name="Kanal D (Turkiye) (1080p)" group-title="其他",Kanal D (Turkiye) (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-name="Kanal D Drama (1080p)" group-title="其他",Kanal D Drama (1080p)
@@ -13353,8 +13247,6 @@ https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0a
 https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
 #EXTINF:-1 tvg-name="LLBN His Word (720p)" group-title="其他",LLBN His Word (720p)
 https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
-#EXTINF:-1 tvg-name="LLBN TV Arabic (480p)" group-title="其他",LLBN TV Arabic (480p)
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
 #EXTINF:-1 tvg-name="LLBN TV Chinese (480p)" group-title="其他",LLBN TV Chinese (480p)
 https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 #EXTINF:-1 tvg-name="LLBN TV Korean (480p)" group-title="其他",LLBN TV Korean (480p)
@@ -13481,18 +13373,8 @@ https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8
 https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-name="LoveworldSAT (1080p)" group-title="其他",LoveworldSAT (1080p)
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
-#EXTINF:-1 tvg-name="LRT Klasika (1080p)" group-title="其他",LRT Klasika (1080p)
-https://stream-live.lrt.lt/klasika/master.m3u8
 #EXTINF:-1 tvg-name="LRT Lituanica (1080p) [Geo-blocked]" group-title="其他",LRT Lituanica (1080p) [Geo-blocked]
 https://stream-live.lrt.lt/lituanica/master.m3u8
-#EXTINF:-1 tvg-name="LRT Opus (1080p)" group-title="其他",LRT Opus (1080p)
-https://stream-live.lrt.lt/opus/master.m3u8
-#EXTINF:-1 tvg-name="LRT Plius (1080p) [Geo-blocked]" group-title="其他",LRT Plius (1080p) [Geo-blocked]
-https://stream-live.lrt.lt/plius/master.m3u8
-#EXTINF:-1 tvg-name="LRT Radijas (1080p)" group-title="其他",LRT Radijas (1080p)
-https://stream-live.lrt.lt/radijas/master.m3u8
-#EXTINF:-1 tvg-name="LRT TV (1080p) [Geo-blocked]" group-title="其他",LRT TV (1080p) [Geo-blocked]
-https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8
 #EXTINF:-1 tvg-name="LS TV (480p)" group-title="其他",LS TV (480p)
 https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="LTV1 (1080p)" group-title="其他",LTV1 (1080p)
@@ -13537,10 +13419,8 @@ https://jmp2.uk/plu-61c18f62f5acaf0007f83135.m3u8
 https://jmp2.uk/plu-61c19165decece0007e9b2f3.m3u8
 #EXTINF:-1 tvg-name="Lyxfallan Norge" group-title="其他",Lyxfallan Norge
 https://jmp2.uk/plu-67f7d328efc5473b6b4ac5f4.m3u8
-#EXTINF:-1 tvg-name="M1 (Hungary) HD" group-title="其他",M1 (Hungary) HD
+#EXTINF:-1 tvg-name="M1 HD" group-title="其他",M1 HD
 http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="M1 (Ukraine) (1080p)" group-title="其他",M1 (Ukraine) (1080p)
-http://dtv.vol.net.ua/M1-HD/index.m3u8
 #EXTINF:-1 tvg-name="M2 (1080p)" group-title="其他",M2 (1080p)
 http://88.212.7.14/live/m2_hun/index.m3u8
 #EXTINF:-1 tvg-name="m2o TV (1080p)" group-title="其他",m2o TV (1080p)
@@ -13555,8 +13435,6 @@ http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-name="M6 SD (1080p)" group-title="其他",M6 SD (1080p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="M6 International" group-title="其他",M6 International
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-name="M6 Music (1080p)" group-title="其他",M6 Music (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="M9TV Romania (576i)" group-title="其他",M9TV Romania (576i)
@@ -13633,8 +13511,6 @@ https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playli
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-name="Magic TV (Romania) (720p)" group-title="其他",Magic TV (Romania) (720p)
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
-#EXTINF:-1 tvg-name="Magic TV (Romania) HD (1080i)" group-title="其他",Magic TV (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
 #EXTINF:-1 tvg-name="Magna Channel (1080p)" group-title="其他",Magna Channel (1080p)
 http://202.150.172.59/MagnaChannel/index.m3u8
 #EXTINF:-1 tvg-name="Magnat (1080p)" group-title="其他",Magnat (1080p)
@@ -13771,8 +13647,6 @@ https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-name="Marga Marga TV (720p)" group-title="其他",Marga Marga TV (720p)
 https://v1.tustreaming.cl/margamargatv/index.m3u8
-#EXTINF:-1 tvg-name="Maria TV (576i)" group-title="其他",Maria TV (576i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196
 #EXTINF:-1 tvg-name="Maria Vision (360p) [Not 24/7]" group-title="其他",Maria Vision (360p) [Not 24/7]
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-name="Maria Vision Italia (1080p)" group-title="其他",Maria Vision Italia (1080p)
@@ -13781,8 +13655,6 @@ https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8
 #EXTINF:-1 tvg-name="Maria+Vision Medjugorje (720p)" group-title="其他",Maria+Vision Medjugorje (720p)
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
-#EXTINF:-1 tvg-name="Marina TV (1080p)" group-title="其他",Marina TV (1080p)
-https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 #EXTINF:-1 tvg-name="Mario Pinto TV (720p) [Not 24/7]" group-title="其他",Mario Pinto TV (720p) [Not 24/7]
 https://eu1.servers10.com:8081/8028/index.m3u8
 #EXTINF:-1 tvg-name="Marjaeyat TV Arabic (1080p)" group-title="其他",Marjaeyat TV Arabic (1080p)
@@ -13945,8 +13817,6 @@ http://185.9.2.18/chid_378/index.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
 #EXTINF:-1 tvg-name="MBC Bollywood (1080p) [Geo-blocked]" group-title="其他",MBC Bollywood (1080p) [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-name="MBC Brasil TV" group-title="其他",MBC Brasil TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-name="MBC Drama (South Korea) (480p) [Geo-blocked]" group-title="其他",MBC Drama (South Korea) (480p) [Geo-blocked]
 http://mytv.dothome.co.kr/ch/catv/26.php
 #EXTINF:-1 tvg-name="MBC Drama (United Arab Emirates) (1080p)" group-title="其他",MBC Drama (United Arab Emirates) (1080p)
@@ -14085,8 +13955,8 @@ https://593aed234297b.streamlock.net/meervandaag/meervandaag/playlist.m3u8
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-name="Mega (Chile) (1080p)" group-title="其他",Mega (Chile) (1080p)
 http://186.33.57.100:8000/play/a1h4/index.m3u8
-#EXTINF:-1 tvg-name="Mega (Ukraine) (1080p)" group-title="其他",Mega (Ukraine) (1080p)
-http://dtv.vol.net.ua/MEGA_HD/index.m3u8
+#EXTINF:-1 tvg-name="Mega (Ukraine) (720p)" group-title="其他",Mega (Ukraine) (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Mega Cine TV (1080p)" group-title="其他",Mega Cine TV (1080p)
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-name="Mega Extreno HD (720p)" group-title="其他",Mega Extreno HD (720p)
@@ -14389,8 +14259,6 @@ https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
 #EXTINF:-1 tvg-name="MK Six (576p)" group-title="其他",MK Six (576p)
 https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
-#EXTINF:-1 tvg-name="MKK Web TV (720p) [Not 24/7]" group-title="其他",MKK Web TV (720p) [Not 24/7]
-https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
 #EXTINF:-1 tvg-name="ML5 TV (480p)" group-title="其他",ML5 TV (480p)
 https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MLB (720p)" group-title="其他",MLB (720p)
@@ -14495,8 +14363,10 @@ http://91.235.165.117:8001/play/a06f/index.m3u8
 https://stream.moranettv.hu/live/index.m3u8
 #EXTINF:-1 tvg-name="Morazan TV (720p)" group-title="其他",Morazan TV (720p)
 http://45.167.2.138:8000/play/a0o4/index.m3u8
-#EXTINF:-1 tvg-name="More4 (1080p)" group-title="其他",More4 (1080p)
-http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-name="More4 (576p) [Geo-blocked]" group-title="其他",More4 (576p) [Geo-blocked]
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
+#EXTINF:-1 tvg-name="More4 HD (576p)" group-title="其他",More4 HD (576p)
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
 #EXTINF:-1 tvg-name="More Grace TV (410p) [Not 24/7]" group-title="其他",More Grace TV (410p) [Not 24/7]
 https://atechgroupuk.site/ETV.m3u8
 #EXTINF:-1 tvg-name="More Pluto TV Comedy" group-title="其他",More Pluto TV Comedy
@@ -14661,8 +14531,6 @@ https://ma.anixa.tv/clips/stream/mtv/playlist.php
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MTV (India) International (576p)" group-title="其他",MTV (India) International (576p)
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
-#EXTINF:-1 tvg-name="MTV (Italy)" group-title="其他",MTV (Italy)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-name="MTV (Taiwan)" group-title="其他",MTV (Taiwan)
 http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 #EXTINF:-1 tvg-name="MTV (United Kingdom) (720p)" group-title="其他",MTV (United Kingdom) (720p)
@@ -14689,6 +14557,8 @@ https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
 https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8
 #EXTINF:-1 tvg-name="MTV Chontales (720p) [Not 24/7]" group-title="其他",MTV Chontales (720p) [Not 24/7]
 https://altair.hostingnica.net/hls/mtv_stream/index.m3u8
+#EXTINF:-1 tvg-name="MTV Classic (480p)" group-title="其他",MTV Classic (480p)
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
 #EXTINF:-1 tvg-name="MTV Classic BR (720p)" group-title="其他",MTV Classic BR (720p)
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 #EXTINF:-1 tvg-name="MTV Classic CA (720p)" group-title="其他",MTV Classic CA (720p)
@@ -14739,6 +14609,8 @@ http://15.204.246.24:8080/MTVHD/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
 #EXTINF:-1 tvg-name="MTV Live (1080p)" group-title="其他",MTV Live (1080p)
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-name="MTV Live HD (720p)" group-title="其他",MTV Live HD (720p)
+http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
 #EXTINF:-1 tvg-name="MTV Originals" group-title="其他",MTV Originals
 https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
 #EXTINF:-1 tvg-name="MTV Pluto TV" group-title="其他",MTV Pluto TV
@@ -15055,10 +14927,8 @@ http://138.121.15.230:9002/NAT-GEO/index.m3u8
 http://46.32.176.50/NationalGeographicHD/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic (Romania) (576i)" group-title="其他",National Geographic (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-#EXTINF:-1 tvg-name="National Geographic (Romania) HD (1080i)" group-title="其他",National Geographic (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
-#EXTINF:-1 tvg-name="National Geographic (Russia) (1080p)" group-title="其他",National Geographic (Russia) (1080p)
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic (Turkiye)" group-title="其他",National Geographic (Turkiye)
+https://one.st23.lol/hls/natgeo/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic (United States) (1080p)" group-title="其他",National Geographic (United States) (1080p)
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic Latin America (1080p)" group-title="其他",National Geographic Latin America (1080p)
@@ -15075,8 +14945,12 @@ https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 tvg-name="National Geographic Wild (Russia) HD" group-title="其他",National Geographic Wild (Russia) HD
 http://178.76.68.60:7442/50/mpegts
-#EXTINF:-1 tvg-name="National Geographic Wild (Ukraine) (1080p)" group-title="其他",National Geographic Wild (Ukraine) (1080p)
-http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild (Turkiye)" group-title="其他",National Geographic Wild (Turkiye)
+https://one.st23.lol/hls/natgeowild/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild (Ukraine) (720p)" group-title="其他",National Geographic Wild (Ukraine) (720p)
+http://46.32.176.50/natgeowild/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild (United Kingdom) HD (720p)" group-title="其他",National Geographic Wild (United Kingdom) HD (720p)
+http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic Wild (United States) (1080p)" group-title="其他",National Geographic Wild (United States) (1080p)
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-name="National Iranian Congress TV" group-title="其他",National Iranian Congress TV
@@ -15657,6 +15531,8 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u
 https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
 #EXTINF:-1 tvg-name="Nika TV (576p) [Not 24/7]" group-title="其他",Nika TV (576p) [Not 24/7]
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Nile Cinema (576p)" group-title="其他",Nile Cinema (576p)
+http://185.9.2.18/chid_706/index.m3u8
 #EXTINF:-1 tvg-name="Nile Drama (576p)" group-title="其他",Nile Drama (576p)
 http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-name="Nim TV (720p) [Not 24/7]" group-title="其他",Nim TV (720p) [Not 24/7]
@@ -15865,8 +15741,6 @@ https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
 https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8
 #EXTINF:-1 tvg-name="NRK Tegnsprak (1080i) [Geo-blocked]" group-title="其他",NRK Tegnsprak (1080i) [Geo-blocked]
 https://nrk-live-no.akamaized.net/nrk_tegnspraak/muxed.m3u8
-#EXTINF:-1 tvg-name="NRT Sport" group-title="其他",NRT Sport
-https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="NRT TV (720p) [Not 24/7]" group-title="其他",NRT TV (720p) [Not 24/7]
 https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
 #EXTINF:-1 tvg-name="NRWision (1080p)" group-title="其他",NRWision (1080p)
@@ -15967,8 +15841,6 @@ https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 #EXTINF:-1 tvg-name="Nueve TV (720p)" group-title="其他",Nueve TV (720p)
 https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
-#EXTINF:-1 tvg-name="Nuevo Tiempo (720p) [Not 24/7]" group-title="其他",Nuevo Tiempo (720p) [Not 24/7]
-https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Nuevo Tiempo TV (1080p)" group-title="其他",Nuevo Tiempo TV (1080p)
 http://190.181.61.93:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Nuka TV (720p) [Not 24/7]" group-title="其他",Nuka TV (720p) [Not 24/7]
@@ -16239,8 +16111,6 @@ https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="One 31 (720p)" group-title="其他",One 31 (720p)
 https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
-#EXTINF:-1 tvg-name="One (Germany) HD (360p) [Geo-blocked]" group-title="其他",One (Germany) HD (360p) [Geo-blocked]
-https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 #EXTINF:-1 tvg-name="One (Israel) (1080p)" group-title="其他",One (Israel) (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="One (Malta) (720p)" group-title="其他",One (Malta) (720p)
@@ -16275,8 +16145,6 @@ https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8
 #EXTINF:-1 tvg-name="One Piece Spain" group-title="其他",One Piece Spain
 https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
-#EXTINF:-1 tvg-name="One Planet (1080p)" group-title="其他",One Planet (1080p)
-http://dtv.vol.net.ua/OnePlanet/index.m3u8
 #EXTINF:-1 tvg-name="One TV (1080p)" group-title="其他",One TV (1080p)
 https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 #EXTINF:-1 tvg-name="One TV E-School Cambodia (1080p)" group-title="其他",One TV E-School Cambodia (1080p)
@@ -16827,12 +16695,10 @@ https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Planeta Channel [Not 24/7]" group-title="其他",Planeta Channel [Not 24/7]
 https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
-#EXTINF:-1 tvg-name="Planete+ Canada" group-title="其他",Planete+ Canada
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-name="Platzi TV (1080p)" group-title="其他",Platzi TV (1080p)
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
 #EXTINF:-1 tvg-name="Play TV (Brazil) (720p)" group-title="其他",Play TV (Brazil) (720p)
-http://45.177.114.115/PLAY_TV/index.m3u8
+https://isaocorp.cloudecast.com/playtv/index.m3u8
 #EXTINF:-1 tvg-name="Play TV (Cameroon) (720p) [Not 24/7]" group-title="其他",Play TV (Cameroon) (720p) [Not 24/7]
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Play TV (Greece) (480p) [Not 24/7]" group-title="其他",Play TV (Greece) (480p) [Not 24/7]
@@ -17547,6 +17413,8 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
 #EXTINF:-1 tvg-name="PMI TV (720p) [Not 24/7]" group-title="其他",PMI TV (720p) [Not 24/7]
 https://cdn.live247stream.com/pmi/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="PNC Food (576p)" group-title="其他",PNC Food (576p)
+http://185.9.2.18/chid_367/index.m3u8
 #EXTINF:-1 tvg-name="Pobeda (576p)" group-title="其他",Pobeda (576p)
 https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1 tvg-name="Pocket Films" group-title="其他",Pocket Films
@@ -17592,19 +17460,11 @@ https://cdn-s-lb2.pluscdn.pl/lv/1517830/349/hls/f03a76f3/masterlist.m3u8
 #EXTINF:-1 tvg-name="Polsat News Polityka (1080p) [Geo-blocked]" group-title="其他",Polsat News Polityka (1080p) [Geo-blocked]
 https://cdn-s-lb2.pluscdn.pl/lv/1511888/322/hls/bd3b0bfe/masterlist.m3u8
 #EXTINF:-1 tvg-name="Polsat Rodzina (1080p)" group-title="其他",Polsat Rodzina (1080p)
-http://57.128.210.196:8080/197/index.m3u8
-#EXTINF:-1 tvg-name="Polsat Seriale (1080p)" group-title="其他",Polsat Seriale (1080p)
-http://57.128.210.196:8080/196/index.m3u8
-#EXTINF:-1 tvg-name="Polsat Sport 1 (1080p)" group-title="其他",Polsat Sport 1 (1080p)
-http://57.128.210.196:8080/193/index.m3u8
-#EXTINF:-1 tvg-name="Polsat Sport 2 (1080p)" group-title="其他",Polsat Sport 2 (1080p)
-http://57.128.210.196:8080/195/index.m3u8
-#EXTINF:-1 tvg-name="Polsat Sport 3 (1080p)" group-title="其他",Polsat Sport 3 (1080p)
-http://57.128.210.196:8080/192/index.m3u8
+http://92.5.166.217:3000/direct/4044346484
+#EXTINF:-1 tvg-name="Polsat Sport 1 (1080p) [Geo-blocked]" group-title="其他",Polsat Sport 1 (1080p) [Geo-blocked]
+http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
 #EXTINF:-1 tvg-name="Polsat Viasat History (1080p)" group-title="其他",Polsat Viasat History (1080p)
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
-#EXTINF:-1 tvg-name="Polsat X" group-title="其他",Polsat X
-https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-name="Pomona Internet Streaming Channel (720p)" group-title="其他",Pomona Internet Streaming Channel (720p)
 https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8
 #EXTINF:-1 tvg-name="PONTV (720p)" group-title="其他",PONTV (720p)
@@ -17613,8 +17473,10 @@ http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Pooya TV Plus (576p)" group-title="其他",Pooya TV Plus (576p)
 https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Pop (1080p)" group-title="其他",Pop (1080p)
+#EXTINF:-1 tvg-name="Pop (United Kingdom) (1080p)" group-title="其他",Pop (United Kingdom) (1080p)
 https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
+#EXTINF:-1 tvg-name="Pop (United States)" group-title="其他",Pop (United States)
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
 #EXTINF:-1 tvg-name="Pop Up (1080p) [Geo-blocked]" group-title="其他",Pop Up (1080p) [Geo-blocked]
 https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-name="POP World TV (720p)" group-title="其他",POP World TV (720p)
@@ -17717,8 +17579,6 @@ https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Prima (Russia) (1080p)" group-title="其他",Prima (Russia) (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-name="Prima Comedy" group-title="其他",Prima Comedy
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444022
 #EXTINF:-1 tvg-name="Prima Cool" group-title="其他",Prima Cool
 http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
 #EXTINF:-1 tvg-name="Prima Cool SK (1080p)" group-title="其他",Prima Cool SK (1080p)
@@ -17749,16 +17609,12 @@ http://91.235.165.117:8001/play/a07y/index.m3u8
 http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1 tvg-name="Prima Sport 4 (576p)" group-title="其他",Prima Sport 4 (576p)
 http://91.235.165.117:8001/play/a080/index.m3u8
-#EXTINF:-1 tvg-name="Prima Sport 5 HD (1080p)" group-title="其他",Prima Sport 5 HD (1080p)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
 #EXTINF:-1 tvg-name="Prima Sport Czechia" group-title="其他",Prima Sport Czechia
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 #EXTINF:-1 tvg-name="Prima Star (1080p)" group-title="其他",Prima Star (1080p)
 http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-name="Prima TV (Italy) (720p)" group-title="其他",Prima TV (Italy) (720p)
+#EXTINF:-1 tvg-name="Prima TV (720p)" group-title="其他",Prima TV (720p)
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Prima TV (Romania) HD" group-title="其他",Prima TV (Romania) HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
 #EXTINF:-1 tvg-name="Prima Zoom (1080p)" group-title="其他",Prima Zoom (1080p)
 http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="PrimAntenna TV (720p)" group-title="其他",PrimAntenna TV (720p)
@@ -17807,8 +17663,6 @@ https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
 #EXTINF:-1 tvg-name="PROFI 24 TV (720p)" group-title="其他",PROFI 24 TV (720p)
 https://live.ro24tv.ro/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Prokino (360p)" group-title="其他",Prokino (360p)
-http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 tvg-name="PromarTV (576p)" group-title="其他",PromarTV (576p)
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 #EXTINF:-1 tvg-name="Promovideo TV (486p)" group-title="其他",Promovideo TV (486p)
@@ -17908,7 +17762,7 @@ https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
 #EXTINF:-1 tvg-name="Puls 2 (1080p)" group-title="其他",Puls 2 (1080p)
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-name="Puls 2 HD (1080p)" group-title="其他",Puls 2 HD (1080p)
-http://193.24.244.60:1001/udp/239.254.4.122:6060
+https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-name="Pulse 24 (1080p)" group-title="其他",Pulse 24 (1080p)
 https://stream.ottlive.co.in/pulse24news/index.m3u8
 #EXTINF:-1 tvg-name="Pulse95 Radio (1080p)" group-title="其他",Pulse95 Radio (1080p)
@@ -18029,6 +17883,8 @@ https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playli
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
 #EXTINF:-1 tvg-name="Qudsuna TV (1080i)" group-title="其他",Qudsuna TV (1080i)
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+#EXTINF:-1 tvg-name="Quest Red (576p)" group-title="其他",Quest Red (576p)
+http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8
 #EXTINF:-1 tvg-name="Quest TV (240p) [Not 24/7]" group-title="其他",Quest TV (240p) [Not 24/7]
 https://media2.streambrothers.com:19360/8028/8028.m3u8
 #EXTINF:-1 tvg-name="Quince UCR (720p) [Not 24/7]" group-title="其他",Quince UCR (720p) [Not 24/7]
@@ -18593,8 +18449,6 @@ https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
 https://v10.siar.us/rctv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="RCTV (United States) (720p)" group-title="其他",RCTV (United States) (720p)
 https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="RCTV Brasil" group-title="其他",RCTV Brasil
-https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
 #EXTINF:-1 tvg-name="RCV TV (712p)" group-title="其他",RCV TV (712p)
 https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
 #EXTINF:-1 tvg-name="RDN (1080p) [Not 24/7]" group-title="其他",RDN (1080p) [Not 24/7]
@@ -18643,14 +18497,12 @@ https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
 https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 tvg-name="Reality Channel" group-title="其他",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
-#EXTINF:-1 tvg-name="Really (576p)" group-title="其他",Really (576p)
-http://94.130.33.171:8089/55/index.m3u8
 #EXTINF:-1 tvg-name="Recipe.TV (720p)" group-title="其他",Recipe.TV (720p)
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
-#EXTINF:-1 tvg-name="Record (720p)" group-title="其他",Record (720p)
-http://170.84.165.204/Record_HD/index.m3u8
+#EXTINF:-1 tvg-name="Record" group-title="其他",Record
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-name="Record News (720p)" group-title="其他",Record News (720p)
-http://45.177.114.115/RECORD_NEWS/index.m3u8
+http://170.83.16.50/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-name="RecordTV Interior SP" group-title="其他",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 #EXTINF:-1 tvg-name="RecordTV Sao Paulo (720p)" group-title="其他",RecordTV Sao Paulo (720p)
@@ -18690,7 +18542,7 @@ https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8
 #EXTINF:-1 tvg-name="Red Social Codi TV (720p)" group-title="其他",Red Social Codi TV (720p)
 https://stream.procalive.com/red-social-codi/index.m3u8
 #EXTINF:-1 tvg-name="Red TV Lebanon (1080p)" group-title="其他",Red TV Lebanon (1080p)
-https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+https://cdn.maythamserver.com/live/index.m3u8
 #EXTINF:-1 tvg-name="Red TV Shop (720p)" group-title="其他",Red TV Shop (720p)
 https://master.tucableip.com/redtvshop/index.m3u8
 #EXTINF:-1 tvg-name="Red TVE Ventanas (432p)" group-title="其他",Red TVE Ventanas (432p)
@@ -18708,13 +18560,9 @@ https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Brasil (1080p)" group-title="其他",Rede Brasil (1080p)
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro (720p)" group-title="其他",Rede CNT Rio de Janeiro (720p)
-http://170.84.165.204/CNT_HD/index.m3u8
-#EXTINF:-1 tvg-name="Rede CNT Salvador (576i)" group-title="其他",Rede CNT Salvador (576i)
-http://168.205.87.198:8555/live/1368/123456/150.m3u8
+http://186.219.52.187/cnt/index.m3u8
 #EXTINF:-1 tvg-name="Rede Familia (720p)" group-title="其他",Rede Familia (720p)
 http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF:-1 tvg-name="Rede Globo (1080p)" group-title="其他",Rede Globo (1080p)
-https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 #EXTINF:-1 tvg-name="Rede Gospel (1080p)" group-title="其他",Rede Gospel (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Impacto Gospel TV (720p)" group-title="其他",Rede Impacto Gospel TV (720p)
@@ -18725,8 +18573,6 @@ https://maystreaming.cloudecast.com/redemeio/index.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede NGT (1080p)" group-title="其他",Rede NGT (1080p)
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-name="Rede RC (720p) [Not 24/7]" group-title="其他",Rede RC (720p) [Not 24/7]
-http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 #EXTINF:-1 tvg-name="REDE SBC" group-title="其他",REDE SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Seculo 21 (720p)" group-title="其他",Rede Seculo 21 (720p)
@@ -18927,8 +18773,6 @@ https://video.rionitv.com/hls/live2/rioni2.m3u8
 https://video.rionitv.com/hls/live/rioni.m3u8
 #EXTINF:-1 tvg-name="RIT TV (1080p)" group-title="其他",RIT TV (1080p)
 https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-name="Ritmu TV" group-title="其他",Ritmu TV
-https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Ritoque TV (720p)" group-title="其他",Ritoque TV (720p)
 https://streaming.purum.cl/ritoquetv/index.m3u8
 #EXTINF:-1 tvg-name="Rivne 1 (720p)" group-title="其他",Rivne 1 (720p)
@@ -19449,6 +19293,8 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 tvg-name="S4C (1080p) [Geo-blocked]" group-title="其他",S4C (1080p) [Geo-blocked]
 https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+#EXTINF:-1 tvg-name="S4C HD (1080p)" group-title="其他",S4C HD (1080p)
+http://85.237.89.70:9590/uk-s/S4C/index.m3u8
 #EXTINF:-1 tvg-name="Saab TV (576p)" group-title="其他",Saab TV (576p)
 https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8
 #EXTINF:-1 tvg-name="Saam TV (576p)" group-title="其他",Saam TV (576p)
@@ -19651,8 +19497,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/in
 https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8
 #EXTINF:-1 tvg-name="Sanskar USA (1080p)" group-title="其他",Sanskar USA (1080p)
 https://d2netiedy8cz3x.cloudfront.net/out/v1/9bf6fa4ac8d6432cb98da13b121ba3c2/index.m3u8
-#EXTINF:-1 tvg-name="Santa Cecilia TV (1080p)" group-title="其他",Santa Cecilia TV (1080p)
-https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
 #EXTINF:-1 tvg-name="Santa Cruz TV (1080p) [Not 24/7]" group-title="其他",Santa Cruz TV (1080p) [Not 24/7]
 https://host.streamingnation.live/p/3345/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Santa Fe Canal (1080p)" group-title="其他",Santa Fe Canal (1080p)
@@ -19727,8 +19571,6 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 #EXTINF:-1 tvg-name="SBS6 Classics (1080p) [Geo-blocked]" group-title="其他",SBS6 Classics (1080p) [Geo-blocked]
 https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
-#EXTINF:-1 tvg-name="SBT Cuiaba (818p)" group-title="其他",SBT Cuiaba (818p)
-https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
 #EXTINF:-1 tvg-name="SBT Interior (720p)" group-title="其他",SBT Interior (720p)
 https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-name="SBT Kids (1080p) [Geo-blocked]" group-title="其他",SBT Kids (1080p) [Geo-blocked]
@@ -19739,8 +19581,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-name="SBT Nova Mutum (818p)" group-title="其他",SBT Nova Mutum (818p)
 https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
-#EXTINF:-1 tvg-name="SBT Rondonopolis (720p)" group-title="其他",SBT Rondonopolis (720p)
-https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
 #EXTINF:-1 tvg-name="SBT TV (720p)" group-title="其他",SBT TV (720p)
 http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
 #EXTINF:-1 tvg-name="SBTV (1080p) [Not 24/7]" group-title="其他",SBTV (1080p) [Not 24/7]
@@ -19819,8 +19659,6 @@ http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
 https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8
 #EXTINF:-1 tvg-name="SEA TV (1080p)" group-title="其他",SEA TV (1080p)
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-#EXTINF:-1 tvg-name="Sea TV (360p)" group-title="其他",Sea TV (360p)
-http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
 #EXTINF:-1 tvg-name="SEC Network (1080p)" group-title="其他",SEC Network (1080p)
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-name="Seenluft24 (1080p)" group-title="其他",Seenluft24 (1080p)
@@ -19887,8 +19725,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m
 https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8
 #EXTINF:-1 tvg-name="Series by Pluto TV" group-title="其他",Series by Pluto TV
 https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
-#EXTINF:-1 tvg-name="Sertao TV (720p)" group-title="其他",Sertao TV (720p)
-http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="ServusTV (1080p) [Geo-blocked]" group-title="其他",ServusTV (1080p) [Geo-blocked]
 https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8
 #EXTINF:-1 tvg-name="Ses TV [Geo-blocked]" group-title="其他",Ses TV [Geo-blocked]
@@ -20069,7 +19905,7 @@ https://streamunoapp.com:3809/live/siembratvlive.m3u8
 https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 tvg-name="Siglo XXI TV (720p)" group-title="其他",Siglo XXI TV (720p)
 https://edge.enhdtv.com/sigloxxi/index.m3u8
-#EXTINF:-1 tvg-name="Sigma TV (576p) [Not 24/7]" group-title="其他",Sigma TV (576p) [Not 24/7]
+#EXTINF:-1 tvg-name="Sigma TV (480p) [Not 24/7]" group-title="其他",Sigma TV (480p) [Not 24/7]
 https://sl2.sigmatv.com/hls/live.m3u8
 #EXTINF:-1 tvg-name="Sikh Spiritual Centre Rexdale (720p)" group-title="其他",Sikh Spiritual Centre Rexdale (720p)
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
@@ -20149,8 +19985,6 @@ https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-name="Skwad Play (1080p)" group-title="其他",Skwad Play (1080p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 tvg-name="Sky Arts (1080p)" group-title="其他",Sky Arts (1080p)
-http://94.130.33.171:8089/20/index.m3u8
 #EXTINF:-1 tvg-name="Sky Cinema Action" group-title="其他",Sky Cinema Action
 http://109.169.87.42:8080/stream/26/index.m3u8
 #EXTINF:-1 tvg-name="Sky Cinema Collection" group-title="其他",Sky Cinema Collection
@@ -20165,10 +19999,10 @@ http://109.169.87.42:8080/stream/30/index.m3u8
 http://109.169.87.42:8080/stream/2/index.m3u8
 #EXTINF:-1 tvg-name="Sky Folk TV (720p) [Not 24/7]" group-title="其他",Sky Folk TV (720p) [Not 24/7]
 https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-name="Sky Kids (720p)" group-title="其他",Sky Kids (720p)
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
-#EXTINF:-1 tvg-name="Sky Mix (1080p)" group-title="其他",Sky Mix (1080p)
-http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 tvg-name="Sky History (720p)" group-title="其他",Sky History (720p)
+http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
+#EXTINF:-1 tvg-name="Sky Nature (1080p)" group-title="其他",Sky Nature (1080p)
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 #EXTINF:-1 tvg-name="Sky News" group-title="其他",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia (1080p)" group-title="其他",Sky News Arabia (1080p)
@@ -20187,6 +20021,8 @@ https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac53583
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-name="Sky Racing 2 (720p) [Geo-blocked]" group-title="其他",Sky Racing 2 (720p) [Geo-blocked]
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sci-Fi (1080p)" group-title="其他",Sky Sci-Fi (1080p)
+http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
 #EXTINF:-1 tvg-name="Sky Sport F1" group-title="其他",Sky Sport F1
 http://94.130.48.67:8042/stream/51/index.m3u8
 #EXTINF:-1 tvg-name="Sky Sport Golf" group-title="其他",Sky Sport Golf
@@ -20201,12 +20037,26 @@ http://94.130.48.67:8042/stream/55/index.m3u8
 http://94.130.48.67:8042/stream/50/index.m3u8
 #EXTINF:-1 tvg-name="Sky Sports 2 (1080p)" group-title="其他",Sky Sports 2 (1080p)
 http://200.115.120.1:8000/play/ca82266/index.m3u8
-#EXTINF:-1 tvg-name="Sky Sports Main Event (1080p)" group-title="其他",Sky Sports Main Event (1080p)
-http://94.130.33.171:8089/115/index.m3u8
-#EXTINF:-1 tvg-name="SkyShowtime 1 (1080i)" group-title="其他",SkyShowtime 1 (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
-#EXTINF:-1 tvg-name="SkyShowtime 2 (1080i)" group-title="其他",SkyShowtime 2 (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
+#EXTINF:-1 tvg-name="Sky Sports Cricket" group-title="其他",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports F1" group-title="其他",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Football" group-title="其他",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Golf" group-title="其他",Sky Sports Golf
+http://15.204.22.117:80/stream/839/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports News" group-title="其他",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports NFL" group-title="其他",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Racing" group-title="其他",Sky Sports Racing
+http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports+" group-title="其他",Sky Sports+
+http://15.204.22.117/stream/1531/index.m3u8
+#EXTINF:-1 tvg-name="SkyShowtime 1" group-title="其他",SkyShowtime 1
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
+#EXTINF:-1 tvg-name="SkyShowtime 2" group-title="其他",SkyShowtime 2
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 tvg-name="SL 1" group-title="其他",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="SL 2" group-title="其他",SL 2
@@ -20364,7 +20214,7 @@ https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/
 #EXTINF:-1 tvg-name="Sony Max (720p)" group-title="其他",Sony Max (720p)
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-name="Sony Movies (Brazil) (720p)" group-title="其他",Sony Movies (Brazil) (720p)
-http://45.177.114.115/SONY_MOVIES/index.m3u8
+http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-name="Sony Movies (United States) (720p)" group-title="其他",Sony Movies (United States) (720p)
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony Movies Latin America (720p)" group-title="其他",Sony Movies Latin America (720p)
@@ -20585,10 +20435,6 @@ https://live.koryocdn.org/sports/index.m3u8
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="SportsMax News (1080p)" group-title="其他",SportsMax News (1080p)
 http://181.79.86.130:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-name="SporTV 2 (1080p)" group-title="其他",SporTV 2 (1080p)
-http://195.178.110.110/sportv2/index.m3u8
-#EXTINF:-1 tvg-name="SporTV 3 (1080p)" group-title="其他",SporTV 3 (1080p)
-http://195.178.110.110/sportv3/index.m3u8
 #EXTINF:-1 tvg-name="SPTV (360p)" group-title="其他",SPTV (360p)
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
 #EXTINF:-1 tvg-name="Sqala TV (720p)" group-title="其他",Sqala TV (720p)
@@ -20971,8 +20817,6 @@ https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
 https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
 #EXTINF:-1 tvg-name="Super! SpongeBob (720p)" group-title="其他",Super! SpongeBob (720p)
 https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
-#EXTINF:-1 tvg-name="Super+ (360p)" group-title="其他",Super+ (360p)
-http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1 tvg-name="SuperGeroi (1080p)" group-title="其他",SuperGeroi (1080p)
 http://31.148.48.15/Malish_TV/index.m3u8
 #EXTINF:-1 tvg-name="Supermusica TV (720p)" group-title="其他",Supermusica TV (720p)
@@ -21193,8 +21037,6 @@ https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
 http://cdn11.live247stream.com/tag/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Tagalized Movie Channel (576p)" group-title="其他",Tagalized Movie Channel (576p)
 http://136.239.159.20:6610/001/2/ch00000090990000001080/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrHx%2Fyl86rMkFVqtHp1NtQIytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001153&contentid=ch00000000000000001153&videoid=ch00000090990000001080&recommendtype=0&userid=1123674387331&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=OWFM2G9EILPXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
-#EXTINF:-1 tvg-name="tagesschau24 (720p)" group-title="其他",tagesschau24 (720p)
-https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-name="Taha TV (576p)" group-title="其他",Taha TV (576p)
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 #EXTINF:-1 tvg-name="Taino Live TV (1080p) [Not 24/7]" group-title="其他",Taino Live TV (1080p) [Not 24/7]
@@ -21755,8 +21597,6 @@ https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8
 https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8
 #EXTINF:-1 tvg-name="Telesol (1080p)" group-title="其他",Telesol (1080p)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
-#EXTINF:-1 tvg-name="Telestar1" group-title="其他",Telestar1
-https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 #EXTINF:-1 tvg-name="Telestense (720p)" group-title="其他",Telestense (720p)
 https://5e73cf528f404.streamlock.net/TeleEstense/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Telesucesos (720p) [Not 24/7]" group-title="其他",Telesucesos (720p) [Not 24/7]
@@ -21904,7 +21744,7 @@ http://31.148.48.15/Terra_HD/index.m3u8
 #EXTINF:-1 tvg-name="Terra Mater WILD (1080p)" group-title="其他",Terra Mater WILD (1080p)
 https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-name="Terra Viva (720p)" group-title="其他",Terra Viva (720p)
-http://45.177.114.115/TERRAVIVA/index.m3u8
+http://170.83.16.50/TERRA_VIVA/index.m3u8
 #EXTINF:-1 tvg-name="Teva (720p)" group-title="其他",Teva (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Teve Empresa (720p)" group-title="其他",Teve Empresa (720p)
@@ -22195,8 +22035,8 @@ https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-name="TiJi (576p)" group-title="其他",TiJi (576p)
 https://live-3.otcnet.ru/Tiji/index.m3u8
-#EXTINF:-1 tvg-name="TikTok Radio Brasil (1080p)" group-title="其他",TikTok Radio Brasil (1080p)
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
+#EXTINF:-1 tvg-name="TikTok Radio Brasil (720p)" group-title="其他",TikTok Radio Brasil (720p)
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
 #EXTINF:-1 tvg-name="Til julefrokost hos r8Dio" group-title="其他",Til julefrokost hos r8Dio
 https://jmp2.uk/plu-69256bd7db5cc2f81d8a1a08.m3u8
 #EXTINF:-1 tvg-name="Til Middag Hos" group-title="其他",Til Middag Hos
@@ -22266,7 +22106,7 @@ http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-name="TLC (Russia) (1080p)" group-title="其他",TLC (Russia) (1080p)
 http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 tvg-name="TLC (United Kingdom) (720p)" group-title="其他",TLC (United Kingdom) (720p)
-http://94.130.33.171:8089/37/index.m3u8
+http://85.237.89.70:9590/uk-s/TLC/index.m3u8
 #EXTINF:-1 tvg-name="TLC Latin America (1080p)" group-title="其他",TLC Latin America (1080p)
 http://38.134.250.110:8000/play/a00n/index.m3u8
 #EXTINF:-1 tvg-name="TLC Latin America Brazil (720p)" group-title="其他",TLC Latin America Brazil (720p)
@@ -22343,6 +22183,14 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
 https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 #EXTINF:-1 tvg-name="TNT Series Latin America South" group-title="其他",TNT Series Latin America South
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 1" group-title="其他",TNT Sports 1
+http://57.128.184.116:80/stream/729/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 2" group-title="其他",TNT Sports 2
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 3" group-title="其他",TNT Sports 3
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 4" group-title="其他",TNT Sports 4
+http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 tvg-name="TNT Sports (480p)" group-title="其他",TNT Sports (480p)
 http://205.235.6.29:8000/play/a0xa/index.m3u8
 #EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="其他",TNT Sports Premium ArgentinaHD (1080p)
@@ -22656,7 +22504,7 @@ https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="True4U (720p)" group-title="其他",True4U (720p)
 https://lb1-live-mv.v2h-cdn.com/hls/ffca/mifainp/mifainp.m3u8
 #EXTINF:-1 tvg-name="True Crime (1080p)" group-title="其他",True Crime (1080p)
-http://94.130.33.171:8089/49/index.m3u8
+https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-name="True Crime by Pluto TV" group-title="其他",True Crime by Pluto TV
 https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 #EXTINF:-1 tvg-name="True crime fran Viaplay" group-title="其他",True crime fran Viaplay
@@ -22771,6 +22619,8 @@ https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
 http://88.212.7.14/live/tv2_kids/index.m3u8
 #EXTINF:-1 tvg-name="TV2 Sef" group-title="其他",TV2 Sef
 http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TV 2 Sport" group-title="其他",TV 2 Sport
+http://57.128.184.116/stream/2586/index.m3u8
 #EXTINF:-1 tvg-name="TV3 (Ghana) (1080p)" group-title="其他",TV3 (Ghana) (1080p)
 https://cdn.adesaplus.com/TV3/index.m3u8
 #EXTINF:-1 tvg-name="TV3 (Samoa) (720p) [Not 24/7]" group-title="其他",TV3 (Samoa) (720p) [Not 24/7]
@@ -22779,8 +22629,6 @@ https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa6
 https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
 #EXTINF:-1 tvg-name="TV3CAT (1080p) [Geo-blocked]" group-title="其他",TV3CAT (1080p) [Geo-blocked]
 https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
-#EXTINF:-1 tvg-name="TV 3 Curitiba (720p)" group-title="其他",TV 3 Curitiba (720p)
-https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 #EXTINF:-1 tvg-name="TV3 La Plata (480p)" group-title="其他",TV3 La Plata (480p)
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="TV3V (720p)" group-title="其他",TV3V (720p)
@@ -22829,8 +22677,6 @@ https://cdn.pishow.tv/ott/live/387/master.m3u8
 http://23.133.220.149/TV5/index.m3u8
 #EXTINF:-1 tvg-name="TV5 Unis" group-title="其他",TV5 Unis
 http://23.133.220.149/Unis_TV/index.m3u8
-#EXTINF:-1 tvg-name="TV6 (1080p)" group-title="其他",TV6 (1080p)
-http://57.128.210.196:8080/160/index.m3u8
 #EXTINF:-1 tvg-name="TV7+" group-title="其他",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8
 #EXTINF:-1 tvg-name="TV 7 Albania" group-title="其他",TV 7 Albania
@@ -22940,7 +22786,7 @@ https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Andes (720p) [Not 24/7]" group-title="其他",TV Andes (720p) [Not 24/7]
 https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Aparecida (720p)" group-title="其他",TV Aparecida (720p)
-http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
+http://170.83.16.50/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-name="TV Arad (576i)" group-title="其他",TV Arad (576i)
 https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
 #EXTINF:-1 tvg-name="TV Arapuan (720p)" group-title="其他",TV Arapuan (720p)
@@ -22959,26 +22805,18 @@ https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 https://stream.toobimedia.org/public/assabac.m3u8
 #EXTINF:-1 tvg-name="TV Asahi [Not 24/7]" group-title="其他",TV Asahi [Not 24/7]
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-name="TV Assembleia Ceara (720p)" group-title="其他",TV Assembleia Ceara (720p)
-https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Assembleia Piaui" group-title="其他",TV Assembleia Piaui
-https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 tvg-name="TV ASTA (720p)" group-title="其他",TV ASTA (720p)
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Bahia (1080i)" group-title="其他",TV Bahia (1080i)
-http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-name="TV Bahoriston (1080p)" group-title="其他",TV Bahoriston (1080p)
 https://live.teleradiocom.tj/3/3m.m3u8
 #EXTINF:-1 tvg-name="TV Barrandov" group-title="其他",TV Barrandov
 http://88.212.15.50/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Bella Asuncion" group-title="其他",TV Bella Asuncion
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="TV Birigui (640p)" group-title="其他",TV Birigui (640p)
-https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Bozsike Hamburg HD (1080p)" group-title="其他",TV Bozsike Hamburg HD (1080p)
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 tvg-name="TV Brasil (720p)" group-title="其他",TV Brasil (720p)
-http://45.177.114.115/TV_BRASIL/index.m3u8
+http://186.219.52.187/tv_brasil/index.m3u8
 #EXTINF:-1 tvg-name="TV Brasil Oeste (720p)" group-title="其他",TV Brasil Oeste (720p)
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Breizh (720p)" group-title="其他",TV Breizh (720p)
@@ -22999,8 +22837,6 @@ http://185.23.80.23:8080/TVBRICS/index.m3u8
 https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Brno 1 (1080p)" group-title="其他",TV Brno 1 (1080p)
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Brusque (720p)" group-title="其他",TV Brusque (720p)
-https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-name="TV BUAP (1080p)" group-title="其他",TV BUAP (1080p)
 https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 #EXTINF:-1 tvg-name="TV Budakalasz (1080p) [Not 24/7]" group-title="其他",TV Budakalasz (1080p) [Not 24/7]
@@ -23011,8 +22847,6 @@ http://78.96.33.89:8080
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-name="TV Camara (Paraguay) (1080p)" group-title="其他",TV Camara (Paraguay) (1080p)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-#EXTINF:-1 tvg-name="TV Camara Salvador (288p) [Not 24/7]" group-title="其他",TV Camara Salvador (288p) [Not 24/7]
-https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Campane 1 (720p)" group-title="其他",TV Campane 1 (720p)
 https://eu1.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 tvg-name="TV Canal 72" group-title="其他",TV Canal 72
@@ -23072,27 +22906,19 @@ https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8
 #EXTINF:-1 tvg-name="TV Cuatro 4.4 (1080p)" group-title="其他",TV Cuatro 4.4 (1080p)
 https://5ca3e84a76d30.streamlock.net/tv44gto/tv44gto.smil/.m3u8
 #EXTINF:-1 tvg-name="TV Cultura (720p)" group-title="其他",TV Cultura (720p)
-http://45.177.114.115/TV_CULTURA/index.m3u8
+http://170.83.16.50/CULTURA/index.m3u8
 #EXTINF:-1 tvg-name="TV Curuca (360p)" group-title="其他",TV Curuca (360p)
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Daja (1080p)" group-title="其他",TV Daja (1080p)
 https://stream1.28tv.online/DajaTVCanal48/index.m3u8
-#EXTINF:-1 tvg-name="TV das Artes (360p)" group-title="其他",TV das Artes (360p)
-http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Den (576p) [Not 24/7]" group-title="其他",TV Den (576p) [Not 24/7]
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-name="TV Derana (576p) [Geo-blocked]" group-title="其他",TV Derana (576p) [Geo-blocked]
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
-#EXTINF:-1 tvg-name="TV Destak (360p)" group-title="其他",TV Destak (360p)
-http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
-#EXTINF:-1 tvg-name="TV Diario Macapa (1080p) [Not 24/7]" group-title="其他",TV Diario Macapa (1080p) [Not 24/7]
-https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Dielli (720p) [Not 24/7]" group-title="其他",TV Dielli (720p) [Not 24/7]
 http://stream.tvdielli.com:8081/dielli/index.m3u8
 #EXTINF:-1 tvg-name="TV Difusao (720p)" group-title="其他",TV Difusao (720p)
 https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Digital Birigui (640p)" group-title="其他",TV Digital Birigui (640p)
-http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Direct 13 (480p) [Not 24/7]" group-title="其他",TV Direct 13 (480p) [Not 24/7]
 https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="TV DK (486p) [Not 24/7]" group-title="其他",TV DK (486p) [Not 24/7]
@@ -23103,10 +22929,6 @@ http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 http://stream.tveger.hu:8010/live.m3u8
 #EXTINF:-1 tvg-name="TV Ellef (1080p)" group-title="其他",TV Ellef (1080p)
 http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Empire (720p)" group-title="其他",TV Empire (720p)
-https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Encontro das Aguas" group-title="其他",TV Encontro das Aguas
-https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
 #EXTINF:-1 tvg-name="TV ERA [Geo-blocked]" group-title="其他",TV ERA [Geo-blocked]
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(ERA)/index.m3u8
 #EXTINF:-1 tvg-name="TV Estrella (720p)" group-title="其他",TV Estrella (720p)
@@ -23129,12 +22951,10 @@ https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7q
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-name="TV Getsemani (720p)" group-title="其他",TV Getsemani (720p)
 https://serversv.com:8080/hls/tvgetsemani.m3u8
-#EXTINF:-1 tvg-name="TV Gideoes (1080p) [Not 24/7]" group-title="其他",TV Gideoes (1080p) [Not 24/7]
-https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Globo Brasilia (1080p)" group-title="其他",TV Globo Brasilia (1080p)
 http://79.127.238.228:14173
 #EXTINF:-1 tvg-name="TV Globo Sao Paulo (720p)" group-title="其他",TV Globo Sao Paulo (720p)
-http://170.84.165.204/Globo_HD/index.m3u8
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 tvg-name="TV Golfo Uraba" group-title="其他",TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 #EXTINF:-1 tvg-name="TV GRANDE NATAL HDTV BRASIL (1080p)" group-title="其他",TV GRANDE NATAL HDTV BRASIL (1080p)
@@ -23155,8 +22975,6 @@ https://vod1.laki.eu/live/hram/index.m3u8
 https://stream.oursnetworktv.com/latin/tvindependencia/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Ingolstadt (1080p)" group-title="其他",TV Ingolstadt (1080p)
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Interlagos (360p)" group-title="其他",TV Interlagos (360p)
-https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Ipiales (720p)" group-title="其他",TV Ipiales (720p)
 https://server.asilivehd.com/live/tvipiale.m3u8
 #EXTINF:-1 tvg-name="TV ITN" group-title="其他",TV ITN
@@ -23211,8 +23029,6 @@ https://stream.tvlux.sk/lux/ngrp:lux.stream_all/playlist.m3u8
 https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8
 #EXTINF:-1 tvg-name="TV Maanaim (720p) [Not 24/7]" group-title="其他",TV Maanaim (720p) [Not 24/7]
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
-#EXTINF:-1 tvg-name="TV Mackenzie (480p)" group-title="其他",TV Mackenzie (480p)
-https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Mainfranken (1080p) [Not 24/7]" group-title="其他",TV Mainfranken (1080p) [Not 24/7]
 https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Mais Marica (1080p)" group-title="其他",TV Mais Marica (1080p)
@@ -23271,8 +23087,6 @@ https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Myjava (540p)" group-title="其他",TV Myjava (540p)
 http://95.105.193.219:88/hls/tvm.m3u8
-#EXTINF:-1 tvg-name="TV Natal (1080p)" group-title="其他",TV Natal (1080p)
-http://185.228.163.146:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-name="TV Niksic (720p)" group-title="其他",TV Niksic (720p)
 https://tv.rtv-niksic.me/hls/stream.m3u8
 #EXTINF:-1 tvg-name="TV Nitricka" group-title="其他",TV Nitricka
@@ -23345,8 +23159,6 @@ https://dash3.antik.sk/live/test_povazie/playlist.m3u8
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
 #EXTINF:-1 tvg-name="TV PRO" group-title="其他",TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:-1 tvg-name="TV Profissao" group-title="其他",TV Profissao
-https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Publica Fueguina (1080p)" group-title="其他",TV Publica Fueguina (1080p)
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
 #EXTINF:-1 tvg-name="TV Publica Marcos Paz (720p)" group-title="其他",TV Publica Marcos Paz (720p)
@@ -23360,7 +23172,7 @@ https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Quisqueya (720p)" group-title="其他",TV Quisqueya (720p)
 https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8
 #EXTINF:-1 tvg-name="TV Ra Tim Bum (720p)" group-title="其他",TV Ra Tim Bum (720p)
-http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
+http://186.219.52.187/ratimbum/index.m3u8
 #EXTINF:-1 tvg-name="TV Rain (1080p) [Geo-blocked]" group-title="其他",TV Rain (1080p) [Geo-blocked]
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Raj (720p) [Not 24/7]" group-title="其他",TV Raj (720p) [Not 24/7]
@@ -23655,18 +23467,6 @@ https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 tvg-name="TVMarineret (1080p)" group-title="其他",TVMarineret (1080p)
 http://sdream.info:8080/hls/livestream/index.m3u8
-#EXTINF:-1 tvg-name="TVMatic Comedy (720p)" group-title="其他",TVMatic Comedy (720p)
-http://cdn.tvmatic.net/comedy.m3u8
-#EXTINF:-1 tvg-name="TVMatic Crafts (720p)" group-title="其他",TVMatic Crafts (720p)
-http://cdn.tvmatic.net/crafts.m3u8
-#EXTINF:-1 tvg-name="TVMatic Facebook (720p)" group-title="其他",TVMatic Facebook (720p)
-http://cdn.tvmatic.net/facebook.m3u8
-#EXTINF:-1 tvg-name="TVMatic Fight (720p)" group-title="其他",TVMatic Fight (720p)
-http://cdn.tvmatic.net/fight.m3u8
-#EXTINF:-1 tvg-name="TVMatic Funny (720p)" group-title="其他",TVMatic Funny (720p)
-http://cdn.tvmatic.net/funny.m3u8
-#EXTINF:-1 tvg-name="TVMatic TikTok (720p)" group-title="其他",TVMatic TikTok (720p)
-http://cdn.tvmatic.net/tiktok.m3u8
 #EXTINF:-1 tvg-name="TVMax (1080p)" group-title="其他",TVMax (1080p)
 http://186.33.57.100:8000/play/a27a/index.m3u8
 #EXTINF:-1 tvg-name="TVMnews+ (720p) [Geo-blocked]" group-title="其他",TVMnews+ (720p) [Geo-blocked]
@@ -23743,30 +23543,22 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 tvg-name="TVP1 (1080p)" group-title="其他",TVP1 (1080p)
 http://91.226.96.110:5555/tvp1/index.m3u8
-#EXTINF:-1 tvg-name="TVP2" group-title="其他",TVP2
-https://tvpi.bartek.lol/tvp2.m3u8
 #EXTINF:-1 tvg-name="TVP Culiacan (720p) [Not 24/7]" group-title="其他",TVP Culiacan (720p) [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TVP Dokument" group-title="其他",TVP Dokument
-https://tvpi.bartek.lol/tvpdokument.m3u8
-#EXTINF:-1 tvg-name="TVP Historia (1080p)" group-title="其他",TVP Historia (1080p)
-https://tvpi.bartek.lol/tvphistoria.m3u8
-#EXTINF:-1 tvg-name="TVP Info (1080p)" group-title="其他",TVP Info (1080p)
-https://tvpi.bartek.lol/tvpinfo.m3u8
+#EXTINF:-1 tvg-name="TVP Info" group-title="其他",TVP Info
+https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 #EXTINF:-1 tvg-name="TVP Los Mochis (720p) [Not 24/7]" group-title="其他",TVP Los Mochis (720p) [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TVP Mazatlan (720p) [Not 24/7]" group-title="其他",TVP Mazatlan (720p) [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TVP Nauka (1080p)" group-title="其他",TVP Nauka (1080p)
-https://tvpi.bartek.lol/tvpnauka.m3u8
 #EXTINF:-1 tvg-name="TVP Obregon (720p) [Not 24/7]" group-title="其他",TVP Obregon (720p) [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TVP Polonia (576p)" group-title="其他",TVP Polonia (576p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="TVP Rozrywka (1080p)" group-title="其他",TVP Rozrywka (1080p)
-https://tvpi.bartek.lol/tvprozrywka.m3u8
-#EXTINF:-1 tvg-name="TVP Sport (1080p)" group-title="其他",TVP Sport (1080p)
-https://tvpi.bartek.lol/tvpsport.m3u8
+#EXTINF:-1 tvg-name="TVP Rozrywka (576p)" group-title="其他",TVP Rozrywka (576p)
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+#EXTINF:-1 tvg-name="TVP Sport (720p)" group-title="其他",TVP Sport (720p)
+http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-name="TVP World" group-title="其他",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-name="TVPlus Suceava (576p)" group-title="其他",TVPlus Suceava (576p)
@@ -24025,16 +23817,16 @@ https://srs.u-channel.tv/live/uchannel-tv.m3u8
 http://tv.ulagos.cl/web/live.m3u8
 #EXTINF:-1 tvg-name="U Travel" group-title="其他",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-name="U&Alibi (1080p)" group-title="其他",U&Alibi (1080p)
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 #EXTINF:-1 tvg-name="U&Dave (1080p)" group-title="其他",U&Dave (1080p)
 http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
-#EXTINF:-1 tvg-name="U&Drama (1080p)" group-title="其他",U&Drama (1080p)
-http://94.130.33.171:8089/61/index.m3u8
 #EXTINF:-1 tvg-name="U&Eden (1080p)" group-title="其他",U&Eden (1080p)
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+#EXTINF:-1 tvg-name="U&Gold (576p)" group-title="其他",U&Gold (576p)
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 #EXTINF:-1 tvg-name="U&W (1080p)" group-title="其他",U&W (1080p)
-http://94.130.33.171:8089/30/index.m3u8
-#EXTINF:-1 tvg-name="U&Yesterday (1080p)" group-title="其他",U&Yesterday (1080p)
-http://94.130.33.171:8089/44/index.m3u8
+http://94.130.33.171:8089/46/index.m3u8
 #EXTINF:-1 tvg-name="UAA TV (1080p)" group-title="其他",UAA TV (1080p)
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-name="UACJ-TV [Not 24/7]" group-title="其他",UACJ-TV [Not 24/7]
@@ -24169,8 +23961,6 @@ https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-name="UniTV (720p)" group-title="其他",UniTV (720p)
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
-#EXTINF:-1 tvg-name="UniTV Porto Alegre (480p)" group-title="其他",UniTV Porto Alegre (480p)
-http://unitvaovivo.ufrgs.br:8080/live.ogg
 #EXTINF:-1 tvg-name="Univalle Television (1080p)" group-title="其他",Univalle Television (1080p)
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-name="Univer TV (1080p)" group-title="其他",Univer TV (1080p)
@@ -24235,8 +24025,6 @@ http://45.122.122.61:8080/UPNOW/video.m3u8
 http://190.181.61.93:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-name="Upin & Ipin Channel (360p)" group-title="其他",Upin & Ipin Channel (360p)
 https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
-#EXTINF:-1 tvg-name="UPL.TV" group-title="其他",UPL.TV
-http://dtv.vol.net.ua/UPL-TV/index.m3u8
 #EXTINF:-1 tvg-name="Uppera Balkan (720p) [Geo-blocked]" group-title="其他",Uppera Balkan (720p) [Geo-blocked]
 http://89.187.168.245:8080/live/sUPPERchannel2/index.m3u8
 #EXTINF:-1 tvg-name="Ural 24 (1080p)" group-title="其他",Ural 24 (1080p)
@@ -24499,8 +24287,8 @@ http://88.212.7.14/live/viasat3/index.m3u8
 http://88.212.7.14/live/viasat6/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Epic Drama Czechia" group-title="其他",Viasat Epic Drama Czechia
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Viasat Epic Drama Romania (1080i)" group-title="其他",Viasat Epic Drama Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
+#EXTINF:-1 tvg-name="Viasat Epic Drama Romania (576i)" group-title="其他",Viasat Epic Drama Romania (576i)
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-name="Viasat Epic Drama Ukraine (576p)" group-title="其他",Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Explore (Bulgaria) (1080p)" group-title="其他",Viasat Explore (Bulgaria) (1080p)
@@ -24509,10 +24297,6 @@ https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat Explore (Romania) (576i)" group-title="其他",Viasat Explore (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
-#EXTINF:-1 tvg-name="Viasat Explore (Romania) HD (1080i)" group-title="其他",Viasat Explore (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
-#EXTINF:-1 tvg-name="Viasat Explore (Ukraine) (576p)" group-title="其他",Viasat Explore (Ukraine) (576p)
-http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Explore Classic (720p)" group-title="其他",Viasat Explore Classic (720p)
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat History (Bulgaria) (1080p)" group-title="其他",Viasat History (Bulgaria) (1080p)
@@ -24521,8 +24305,6 @@ https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat History (Romania) (576i)" group-title="其他",Viasat History (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
-#EXTINF:-1 tvg-name="Viasat History (Romania) HD (1080i)" group-title="其他",Viasat History (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
 #EXTINF:-1 tvg-name="Viasat Kino (Romania) (576i)" group-title="其他",Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino (Ukraine)" group-title="其他",Viasat Kino (Ukraine)
@@ -24531,8 +24313,6 @@ http://138.201.201.47/playlist.php?id=viasat_kino
 http://176.61.157.250/TV1000/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino (Ukraine) Bulgaria" group-title="其他",Viasat Kino (Ukraine) Bulgaria
 http://85.14.32.26:8800/udp/239.100.10.100:5000
-#EXTINF:-1 tvg-name="Viasat Kino (Ukraine) Romania (576i)" group-title="其他",Viasat Kino (Ukraine) Romania (576i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 tvg-name="Viasat Kino Action" group-title="其他",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-name="Viasat Kino Comedy" group-title="其他",Viasat Kino Comedy
@@ -24545,8 +24325,6 @@ https://shift03.isp.bg/ViasatNature_HD/index.m3u8
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat Nature (Romania) (576i)" group-title="其他",Viasat Nature (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
-#EXTINF:-1 tvg-name="Viasat Nature (Romania) HD (1080i)" group-title="其他",Viasat Nature (Romania) HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
 #EXTINF:-1 tvg-name="Viasat True Crime Czechia" group-title="其他",Viasat True Crime Czechia
 http://176.65.153.99:3001/play/a00j/index.m3u8
 #EXTINF:-1 tvg-name="viaTelePaese (720p)" group-title="其他",viaTelePaese (720p)
@@ -24735,8 +24513,6 @@ http://media1.skifnet.by/voentv/index.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
 #EXTINF:-1 tvg-name="Vremya (720p)" group-title="其他",Vremya (720p)
 https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
-#EXTINF:-1 tvg-name="VRT Channel (720p)" group-title="其他",VRT Channel (720p)
-https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 #EXTINF:-1 tvg-name="VSCTV (1080p)" group-title="其他",VSCTV (1080p)
 https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8
 #EXTINF:-1 tvg-name="VSiN (720p)" group-title="其他",VSiN (720p)
@@ -24831,9 +24607,7 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 tvg-name="Warner Channel South" group-title="其他",Warner Channel South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
-#EXTINF:-1 tvg-name="Warner TV (Czech Republic)" group-title="其他",Warner TV (Czech Republic)
-http://88.212.15.50/live/warner_tv/index.m3u8
-#EXTINF:-1 tvg-name="Warner TV (Romania) (576i)" group-title="其他",Warner TV (Romania) (576i)
+#EXTINF:-1 tvg-name="Warner TV (576i)" group-title="其他",Warner TV (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-name="Warner TV Asia (720p)" group-title="其他",Warner TV Asia (720p)
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
@@ -25469,6 +25243,8 @@ https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
 #EXTINF:-1 tvg-name="DF1 HD" group-title="其他",DF1 HD
 https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/index.m3u8
+#EXTINF:-1 tvg-name="ARD-alpha" group-title="其他",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="one HD" group-title="其他",one HD
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1 tvg-name="ZDFneo HD" group-title="其他",ZDFneo HD
@@ -25477,6 +25253,8 @@ https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-name="phoenix" group-title="其他",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-name="tagesschau24" group-title="其他",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-name="WELT" group-title="其他",WELT
 https://welt.personalstream.tv/v1/master.m3u8
 #EXTINF:-1 tvg-name="Bild" group-title="其他",Bild
